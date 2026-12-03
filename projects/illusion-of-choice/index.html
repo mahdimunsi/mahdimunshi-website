@@ -1,0 +1,110 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The illusion of choice</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"><span>INTERACTIVE ESSAY / 01</span><span id="status" aria-live="polite">01 / 04</span>
+</div>
+<div class="track">
+<div id="bar">
+</div>
+</div>
+<main>
+<header>
+<div class="kicker">A data story about video games</div>
+<h1>The illusion<br>of <span style="color:var(--yellow)">choice.</span>
+</h1>
+<p>Video games invite us to shape our own stories. But how much of the story is actually ours to shape?</p><a class="cta" href="#choose" id="start">Enter Night City ↓</a>
+<p style="font-size:13px">An interactive prototype · No major story spoilers</p>
+</header>
+<section id="choose">
+<div class="kicker">01 / Your story begins</div>
+<h2>Who will you become?</h2>
+<p>In Cyberpunk 2077, you play as V, a mercenary in a futuristic city. Before your adventure begins, you must choose your past.</p>
+<div class="choices" role="group" aria-label="Choose a lifepath">
+<button class="choice" data-path="nomad" aria-pressed="false"><span>01 / OUTSIDER</span><b>Nomad</b><small>Leave the Badlands behind. Make a new life in the city.</small>
+</button>
+<button class="choice" data-path="street" aria-pressed="false"><span>02 / LOCAL</span><b>Street Kid</b><small>You know the streets, the gangs and the rules of survival.</small>
+</button>
+<button class="choice" data-path="corpo" aria-pressed="false"><span>03 / INSIDER</span><b>Corpo</b><small>Navigate the ruthless world of corporate power.</small>
+</button>
+</div>
+<div id="opening" class="panel" hidden tabindex="-1">
+<div class="kicker" id="pathlabel">
+</div>
+<h3 id="pathheading">
+</h3>
+<p id="pathstory">
+</p>
+<p class="muted" id="pathdetail">
+</p>
+<button id="advance">Continue your story →</button>
+</div>
+</section>
+<section id="arrival" hidden tabindex="-1">
+<div class="kicker">02 / Six months later</div>
+<h2>Welcome to Night City.</h2>
+<div class="panel">
+<div class="tag">MAIN JOB / THE RESCUE</div>
+<p>You and Jackie Welles are working together as mercenaries. Your next job is to find and rescue a missing woman.</p>
+<p id="arrivalnote" class="muted">
+</p>
+</div>
+<p>Your past felt important. Now imagine another player choosing a completely different background. Where would their story take them?</p>
+<button id="reveal">See the other paths →</button>
+</section>
+<section id="evidence" hidden tabindex="-1">
+<div class="kicker">03 / Behind the narrative</div>
+<h2>Three beginnings.<br>One shared main story.</h2>
+<p>All three lifepaths converge after their distinct opening missions. The highlighted line is the route you chose.</p>
+<div class="graph"><svg viewBox="0 0 660 330" role="img" aria-labelledby="graph-title graph-desc"><title id="graph-title">Three lifepaths converge</title><desc id="graph-desc">Nomad, Street Kid and Corpo each have a separate opening mission. All merge at the shared mission The Rescue and continue into the main story.</desc><text x="24" y="25" class="sub">LIFEPATH</text><text x="246" y="25" class="sub">CONVERGENCE</text><text x="490" y="25" class="sub">MAIN STORY</text><path id="line-nomad" class="branch" d="M174 75 C235 75 218 165 294 165"/><path id="line-street" class="branch" d="M174 165 H294"/><path id="line-corpo" class="branch" d="M174 255 C235 255 218 165 294 165"/><path d="M454 165 H510" stroke="#76dfd8" stroke-width="4"/><g id="node-nomad"><rect class="node" x="24" y="47" width="150" height="56" rx="4"/><text x="36" y="70">Nomad</text><text x="36" y="88" class="sub">The Nomad</text></g><g id="node-street"><rect class="node" x="24" y="137" width="150" height="56" rx="4"/><text x="36" y="160">Street Kid</text><text x="36" y="178" class="sub">The Streetkid</text></g><g id="node-corpo"><rect class="node" x="24" y="227" width="150" height="56" rx="4"/><text x="36" y="250">Corpo</text><text x="36" y="268" class="sub">The Corpo-Rat</text></g><rect class="shared" x="294" y="137" width="160" height="56" rx="4"/><text x="374" y="160" text-anchor="middle">The Rescue</text><text x="374" y="178" text-anchor="middle" class="sub">Shared mission</text><rect class="shared" x="510" y="137" width="130" height="56" rx="4"/><text x="575" y="160" text-anchor="middle">Main story</text><text x="575" y="178" text-anchor="middle" class="sub">Later choices</text></svg>
+<p class="muted" style="font-size:13px;margin:8px 12px">Structural diagram, not a complete quest map. Line widths do not represent player counts.</p>
+</div>
+<div class="numbers">
+<div class="stat"><strong>3</strong><span>Starting backgrounds</span>
+</div>
+<div class="stat"><strong>3</strong><span>Distinct opening missions</span>
+</div>
+<div class="stat"><strong>1</strong><span>Shared next main mission</span>
+</div>
+</div>
+<p class="muted">Explore the alternatives without restarting:</p>
+<div class="actions" id="alternatives">
+<button class="secondary" data-alt="nomad">Nomad</button>
+<button class="secondary" data-alt="street">Street Kid</button>
+<button class="secondary" data-alt="corpo">Corpo</button>
+</div>
+<p id="compare" aria-live="polite" class="panel">
+</p>
+<button id="meaning">What does this choice actually change? →</button>
+</section>
+<section id="interpret" hidden tabindex="-1">
+<div class="kicker">04 / What counts as choice?</div>
+<h2>A different experience is not necessarily a different story.</h2>
+<div class="tablewrap">
+<table><thead><tr><th>Dimension of choice</th><th>Effect of lifepath</th></tr></thead><tbody><tr><td>Character backstory</td><td>Different</td></tr><tr><td>Opening mission</td><td>Different</td></tr><tr><td>Some dialogue and optional content</td><td>Different</td></tr><tr><td>Next main mission</td><td>Shared</td></tr><tr><td>Core main-story progression</td><td>Shared framework</td></tr></tbody>
+</table>
+</div>
+<p>Choosing a lifepath gives you meaningful control over V’s identity and some experiences. But it does not create three independent main campaigns. Later decisions can still lead to different outcomes.</p>
+<div class="panel">
+<h3>The bigger question</h3>
+<p>When games offer us choices, are we changing what happens, how it happens, or simply how we understand what happens?</p>
+</div>
+<h3>Did your choice feel meaningful?</h3>
+<div class="actions" id="poll">
+<button class="secondary" data-vote="yes">Yes</button>
+<button class="secondary" data-vote="some">Somewhat</button>
+<button class="secondary" data-vote="no">Not really</button>
+</div>
+<p id="vote" aria-live="polite" class="muted">
+</p>
+<button id="restart">↻ Try another lifepath</button>
+</section>
+<footer>
+<div class="kicker">About the prototype</div>
+<p>Created as a data storytelling demonstration. Narrative summaries are paraphrased, not actual game dialogue. Counts describe the opening structure only; no player survey or full-game dataset is implied. Personal reflection stays in this browser session and is not collected.</p>
+<p>Sources: <a href="https://www.powerpyx.com/cyberpunk-2077-story-choices-guide/">PowerPyx: Story Choices Guide</a> · <a href="https://www.gamesatlas.com/cyberpunk-2077/main-quests-jobs-mission-walkthrough/the-rescue">Games Atlas: The Rescue</a> · <a href="https://senseos.gg/guides/cyberpunk-2077/which-lifepath/">Lifepath comparison</a> · Interactive format inspired by <a href="https://www.bbc.com/news/world-middle-east-32057601">BBC: Syrian Journey (2015)</a>. Unofficial fan analysis; no game assets used.</p>
+</footer>
+</main>
+<script src="script.js">
+</script>
+</body></html>
