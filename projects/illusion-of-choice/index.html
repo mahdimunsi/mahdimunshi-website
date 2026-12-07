@@ -49,9 +49,10 @@
           ><svg class="icon"><use href="#i-branch" /></svg>Narrative Agency</a
         >
         <nav aria-label="Sections">
-          <a href="#essay" data-nav="essay" aria-current="page">Essay</a
-          ><a href="#analysis" data-nav="analysis">Analysis</a><a href="#atlas" data-nav="atlas">Atlas</a
-          ><a href="#research" data-nav="research">Research</a>
+            <a href="#essay" data-nav="essay" aria-current="page">Essay</a>
+            <a href="#analysis" data-nav="analysis" hidden>Analysis</a>
+            <a href="#atlas" data-nav="atlas">Atlas</a>
+            <a href="#research" data-nav="research" hidden>Research</a>
         </nav>
         <button id="spoiler-toggle" class="shield" aria-pressed="false">
           <svg class="icon"><use href="#i-shield" /></svg><span>Spoilers off</span>
@@ -119,9 +120,9 @@
                 to ask what a choice means to someone. This essay records documented outcomes. The
                 prediction you make here belongs to you.
               </p>
-              <a class="text-link" href="#literature"
-                >Read the research behind the distinction <span>↗</span></a
-              >
+              <a class="text-link" href="#literature" hidden>
+                Read the research behind the distinction <span>↗</span>
+              </a>
             </div>
           </section>
           <section class="dark-band" id="beyond">
@@ -142,7 +143,9 @@
                   anyone, we would also need to ask what people expected when they clicked. The same
                   question applies to the two games in this study.
                 </p>
-                <a class="text-link" href="#analysis">Compare the coded decisions <span>→</span></a>
+                <a class="text-link" href="#atlas">
+                  Explore the alternative narrative paths <span>→</span>
+                </a>
               </div>
             </div>
           </section>
@@ -188,17 +191,14 @@
         <div id="research" class="wrap block tool-page"></div>
       </div>
       <p class="wrap error" id="load-error" hidden role="alert"></p>
-      <noscript
-        ><div class="wrap block">
+      <noscript>
+        <div class="wrap block">
           <p>
-            The decision player and atlas need JavaScript. You can read the
-            <a href="read/methodology.html">methodology</a>,
-            <a href="read/literature-review.html">literature review</a> and
-            <a href="read/analysis.html">comparative report (contains spoilers)</a> as ordinary web
-            pages.
+            The interactive essay and narrative atlas require JavaScript.
+            Please enable JavaScript in your browser to explore the project.
           </p>
-        </div></noscript
-      >
+        </div>
+      </noscript>
     </main>
     <footer class="footer">
       <div class="wrap foot-inner">
@@ -206,7 +206,8 @@
           <strong>The Illusion of Choice</strong
           ><small>Mahdi Munshi · University of Helsinki · 2026</small>
         </div>
-        <a href="#downloads">Open research resources ↗</a><a href="#essay">Back to the essay ↑</a>
+        <a href="#downloads" hidden>Open research resources ↗</a>
+        <a href="#essay">Back to the essay ↑</a>
       </div>
     </footer>
     <dialog id="spoiler-dialog" aria-labelledby="spoiler-title">
