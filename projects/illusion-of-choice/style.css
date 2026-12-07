@@ -247,11 +247,11 @@ small,
   z-index: -1;
 }
 .cover-art {
-  background: url(assets/night-city.webp) no-repeat center 52% / cover;
+  background: url(assets/night-city.png) no-repeat center 52% / cover;
   left: 21%;
 }
 .cover-art.commonwealth {
-  background-image: url(assets/commonwealth.webp);
+  background-image: url(assets/commonwealth.png);
   background-position: 55% 55%;
 }
 .cover::after {
@@ -690,10 +690,10 @@ input[type='checkbox'] {
   inset: 0;
 }
 .case-banner.cp {
-  background-image: url(assets/night-city.webp);
+  background-image: url(assets/night-city.png);
 }
 .case-banner.fo {
-  background-image: url(assets/commonwealth.webp);
+  background-image: url(assets/commonwealth.png);
 }
 .case-banner .micro {
   color: #fff0aa;
