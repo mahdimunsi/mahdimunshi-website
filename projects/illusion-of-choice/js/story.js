@@ -612,7 +612,17 @@ if (stage === 'choose') {
       return;
     } else return;
     render();
-    flash(byId('case-content'));
+
+    const sceneContent = byId('case-content');
+    
+    flash(sceneContent);
+    
+    requestAnimationFrame(() => {
+      sceneContent.scrollIntoView({
+        behavior: 'instant',
+        block: 'start'
+      });
+    });
   });
   host.addEventListener('change', (ev) => {
     if (ev.target.matches('[data-counter]')) {
