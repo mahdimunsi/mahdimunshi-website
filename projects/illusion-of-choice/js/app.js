@@ -4,6 +4,11 @@ import { createAnalysis } from './analysis.js';
 import { createAtlas } from './atlas.js';
 import { createResearch } from './research.js';
 
+// Controls which sections are currently available.
+const FEATURES = {
+  analysis: false,
+  research: false
+};
 const routeGroups = {
   essay: 'essay',
   play: 'essay',
@@ -75,6 +80,15 @@ async function init() {
     atlas = createAtlas(app),
     research = createResearch(app);
   const dialog = byId('spoiler-dialog');
+  // Show or hide optional sections.
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  const key = link.hash.slice(1).split('/')[0];
+  const group = routeGroups[key];
+
+  if (Object.hasOwn(FEATURES, group)) {
+    link.hidden = !FEATURES[group];
+  }
+});
   let lastTrigger = null,
     previousPage = '';
   function navigate(scroll = true) {
@@ -90,7 +104,15 @@ async function init() {
       byId('content-start').focus();
       return;
     }
-    const page = routeGroups[key] || 'essay';
+    let page = routeGroups[key] || 'essay';
+
+    // Redirect disabled sections to the essay.
+    if (FEATURES[page] === false) {
+      key = 'essay';
+      detail = undefined;
+      page = 'essay';
+      history.replaceState(null, '', '#essay');
+    }
     document.querySelectorAll('[data-page]').forEach((x) => {
       x.hidden = x.dataset.page !== page;
     });
