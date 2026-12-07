@@ -1,0 +1,2129 @@
+[
+  {
+    "id": "CP01",
+    "game": "cp",
+    "title": "Choose V’s background",
+    "quest": "Lifepath selection",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "Start a new base-game campaign. Follow each origin to the first required main job after the montage with Jackie Welles. The optional training simulation can be skipped.",
+    "prompt": "Which life did V lead before becoming a mercenary?",
+    "tags": [
+      "V",
+      "Jackie Welles",
+      "identity",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S01",
+      "CP-S02",
+      "CP-S03",
+      "CP-S04"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The later dialogue probe identifies a class of available lines. It does not count lines or assume that players use them.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Nomad",
+        "immediate": "You cross the border with Jackie on a smuggling job.",
+        "later": "You and Jackie take the same rescue contract. V can still draw on a nomad background in later dialogue."
+      },
+      {
+        "id": "b",
+        "label": "Streetkid",
+        "immediate": "A car theft in Night City brings you into contact with Jackie.",
+        "later": "You and Jackie take the same rescue contract. Later conversations can recognise V’s street upbringing."
+      },
+      {
+        "id": "c",
+        "label": "Corpo",
+        "immediate": "You start inside Arasaka and turn to Jackie, who is already a friend, when your corporate career collapses.",
+        "later": "You and Jackie take the same rescue contract. Some later exchanges let V speak as a former insider."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Playable introductory job",
+        "values": [
+          [
+            "The Nomad"
+          ],
+          [
+            "The Streetkid"
+          ],
+          [
+            "The Corpo-Rat"
+          ]
+        ],
+        "sources": [
+          "CP-S01",
+          "CP-S02",
+          "CP-S04"
+        ]
+      },
+      {
+        "dimension": "identity",
+        "horizon": "now",
+        "label": "V’s established social background",
+        "values": [
+          [
+            "Former nomad"
+          ],
+          [
+            "Night City street upbringing"
+          ],
+          [
+            "Former Arasaka employee"
+          ]
+        ],
+        "sources": [
+          "CP-S01",
+          "CP-S02"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "First required main job after the origin montage",
+        "values": [
+          [
+            "The Rescue"
+          ],
+          [
+            "The Rescue"
+          ],
+          [
+            "The Rescue"
+          ]
+        ],
+        "sources": [
+          "CP-S03",
+          "CP-S04"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Class of origin-specific responses available",
+        "values": [
+          [
+            "Nomad dialogue"
+          ],
+          [
+            "Streetkid dialogue"
+          ],
+          [
+            "Corpo dialogue"
+          ]
+        ],
+        "sources": [
+          "CP-S01",
+          "CP-S02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP02",
+    "game": "cp",
+    "title": "Open Brick’s cell",
+    "quest": "The Pickup",
+    "phase": "early",
+    "visibility": "implicit",
+    "context": "Royce and Dum Dum do not survive the factory encounter in either version. V can access Brick and later undertakes Second Conflict. These fixed conditions matter because another gang leader can otherwise appear.",
+    "prompt": "Do you free the gang’s former leader before you leave?",
+    "tags": [
+      "Brick",
+      "Maelstrom",
+      "Nancy",
+      "delayed"
+    ],
+    "sources": [
+      "CP-S06",
+      "CP-S07",
+      "CP-S08"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Leaving Brick behind establishes his absence at the club. His offscreen fate is unobserved in that alternative.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Free Brick",
+        "immediate": "V releases Brick. He offers to return the favour.",
+        "later": "When V later seeks Nancy at the gang’s club, Brick recognises V and lets both leave peacefully."
+      },
+      {
+        "id": "b",
+        "label": "Leave him behind",
+        "immediate": "V leaves the factory without releasing Brick.",
+        "later": "Patricia receives V at the club and the visit becomes a fight. Nancy can still get out."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Brick’s custody when V leaves",
+        "values": [
+          [
+            "Released"
+          ],
+          [
+            "Left captive"
+          ]
+        ],
+        "sources": [
+          "CP-S06",
+          "CP-S08"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "later",
+        "label": "Leader receiving V at the Totentanz",
+        "values": [
+          [
+            "Brick"
+          ],
+          [
+            "Patricia"
+          ]
+        ],
+        "sources": [
+          "CP-S06",
+          "CP-S07"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Availability of a peaceful release for Nancy",
+        "values": [
+          [
+            "Leave with Nancy peacefully"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S06",
+          "CP-S07"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Checkpoint after the club encounter",
+        "values": [
+          [
+            "Leave the club with Nancy"
+          ],
+          [
+            "Leave the club with Nancy"
+          ]
+        ],
+        "sources": [
+          "CP-S06",
+          "CP-S07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP03",
+    "game": "cp",
+    "title": "Tell the fixer about Evelyn",
+    "quest": "The Heist",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "Evelyn has proposed working around Dex, the fixer who assembled the team. Compare disclosing that proposal with staying silent in the briefing. Hold other pay negotiations fixed.",
+    "prompt": "Do you tell Dex what his client proposed?",
+    "tags": [
+      "Dexter DeShawn",
+      "Evelyn Parker",
+      "expression",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S09",
+      "CP-S10"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Silence does not establish a private motive. The guide reports a promised cut, and the story never pays it out.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Tell Dex",
+        "immediate": "Dex acknowledges the warning and promises a larger share.",
+        "later": "The team goes ahead with the Konpeki Plaza job; the promise never turns into a payment."
+      },
+      {
+        "id": "b",
+        "label": "Keep it to yourself",
+        "immediate": "V lets the briefing proceed without reporting Evelyn’s proposal.",
+        "later": "The team still goes to Konpeki Plaza. Evelyn does not replace Dex as the fixer for this job."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Dex’s acknowledgement of V’s disclosure",
+        "values": [
+          [
+            "Dex rewards disclosure with a promise"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S09",
+          "CP-S10"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Heist undertaken after the briefing",
+        "values": [
+          [
+            "Konpeki Plaza robbery"
+          ],
+          [
+            "Konpeki Plaza robbery"
+          ]
+        ],
+        "sources": [
+          "CP-S09",
+          "CP-S10"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Can V switch to a competing Evelyn-only heist?",
+        "values": [
+          [],
+          []
+        ],
+        "sources": [
+          "CP-S09",
+          "CP-S10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP04",
+    "game": "cp",
+    "title": "Give the taxi a destination",
+    "quest": "The Heist",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "Jackie has died in the taxi after the robbery. Compare all three instructions to Delamain. Accept the family’s invitation if offered; for the endgame probe, follow Hanako’s route.",
+    "prompt": "Where should Delamain take Jackie?",
+    "tags": [
+      "Jackie Welles",
+      "Mama Welles",
+      "Viktor",
+      "delayed",
+      "memorial"
+    ],
+    "sources": [
+      "CP-S11",
+      "CP-S12",
+      "CP-S15"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Walkthroughs describe the clinic follow-up as either an abbreviated Heroes job or the absence of the full side job. The observed probe is access to the memorial itself.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Send him to his family",
+        "immediate": "Delamain takes Jackie to his family.",
+        "later": "His mother invites V to the ofrenda, a gathering in Jackie’s memory."
+      },
+      {
+        "id": "b",
+        "label": "Ask the taxi to wait",
+        "immediate": "V leaves Jackie in the waiting cab. Delamain later takes him to his family.",
+        "later": "V can attend the same memorial as on the family route."
+      },
+      {
+        "id": "c",
+        "label": "Send him to Viktor’s clinic",
+        "immediate": "Delamain takes Jackie to the doctor’s clinic.",
+        "later": "V cannot attend the family memorial. On the Arasaka ending route, a digital trace of Jackie can appear."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Taxi’s immediate instruction",
+        "values": [
+          [
+            "Family home"
+          ],
+          [
+            "Wait in place"
+          ],
+          [
+            "Viktor’s clinic"
+          ]
+        ],
+        "sources": [
+          "CP-S11",
+          "CP-S12"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Access to the family’s memorial",
+        "values": [
+          [
+            "Attend the ofrenda"
+          ],
+          [
+            "Attend the ofrenda"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S11",
+          "CP-S12"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "end",
+        "label": "Encounter with a digital trace of Jackie on the Arasaka route",
+        "values": [
+          [],
+          [],
+          [
+            "See Jackie’s digital trace"
+          ]
+        ],
+        "sources": [
+          "CP-S12",
+          "CP-S15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP05",
+    "game": "cp",
+    "title": "Choose a speaker at Clouds",
+    "quest": "Automatic Love",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "At Clouds, a service matches V with two people. V is looking for a lead on Evelyn. Ask the same investigative questions in either booth.",
+    "prompt": "Who do you ask to meet?",
+    "tags": [
+      "Angel",
+      "Skye",
+      "Evelyn Parker",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S13",
+      "CP-S14"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Only the speaker, investigative lead and next investigation step are probed. Players may read the two performances differently.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Angel",
+        "immediate": "V meets Angel in booth six.",
+        "later": "Angel can give V the information needed to continue the search for Evelyn."
+      },
+      {
+        "id": "b",
+        "label": "Skye",
+        "immediate": "V meets Skye in booth nine.",
+        "later": "Skye can give V the same investigative lead."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Consultation scene",
+        "values": [
+          [
+            "Angel’s booth"
+          ],
+          [
+            "Skye’s booth"
+          ]
+        ],
+        "sources": [
+          "CP-S13",
+          "CP-S14"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "now",
+        "label": "Lead available through the consultation",
+        "values": [
+          [
+            "Question a colleague about Evelyn"
+          ],
+          [
+            "Question a colleague about Evelyn"
+          ]
+        ],
+        "sources": [
+          "CP-S13",
+          "CP-S14"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Investigation after the consultation",
+        "values": [
+          [
+            "Continue the search inside Clouds"
+          ],
+          [
+            "Continue the search inside Clouds"
+          ]
+        ],
+        "sources": [
+          "CP-S13",
+          "CP-S14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP06",
+    "game": "cp",
+    "title": "Obtain Woodman’s lead",
+    "quest": "Automatic Love",
+    "phase": "middle",
+    "visibility": "implicit",
+    "context": "Reach Woodman’s office without putting Clouds on alert. A peaceful line is available. If V starts a fight, assume Woodman dies and V checks his computer. Later undertake Judy’s Ex-Factor job.",
+    "prompt": "How do you get the next lead on Evelyn?",
+    "tags": [
+      "Woodman",
+      "Evelyn Parker",
+      "Judy Alvarez",
+      "delayed"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S16"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Selected resolutions omit nonlethal combat and several background or stat-dependent lines. Woodman’s later appearance is an opportunity, conditional on pursuing Judy’s quest.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Talk him into answering",
+        "immediate": "V obtains the lead while leaving Woodman alive.",
+        "later": "Woodman can appear again in Ex-Factor. The search for Evelyn continues."
+      },
+      {
+        "id": "b",
+        "label": "Fight and check his computer",
+        "immediate": "Woodman dies in the encounter. His computer supplies the lead.",
+        "later": "The search continues, and Ex-Factor can still take place without a later encounter with Woodman."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Woodman after the office encounter",
+        "values": [
+          [
+            "Alive"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S16"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Next link in the main investigation",
+        "values": [
+          [
+            "Follow the Fingers lead"
+          ],
+          [
+            "Follow the Fingers lead"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S16"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Possible later encounter with Woodman",
+        "values": [
+          [
+            "Encounter Woodman in Ex-Factor"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S15"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP07",
+    "game": "cp",
+    "title": "Answer the NetWatch agent",
+    "quest": "I Walk the Line",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "Placide has sent V to a shopping mall. The NetWatch agent offers to remove malware in exchange for cooperation. Continue through Transmission and refrain from starting a fight if a peaceful exit is available.",
+    "prompt": "Whose plan do you follow in the mall?",
+    "tags": [
+      "NetWatch",
+      "Voodoo Boys",
+      "Brigitte",
+      "Placide",
+      "delayed"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S17",
+      "CP-S18"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The probe tracks the runners in the ice bath and the chapel exit. It makes no claim about every Voodoo Boys member in Night City.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Take the agent’s deal",
+        "immediate": "The agent removes the malware and is allowed to leave with the data.",
+        "later": "After V contacts Alt, Brigitte and the other connected runners are dead. The remaining defenders are hostile."
+      },
+      {
+        "id": "b",
+        "label": "Carry out Placide’s instructions",
+        "immediate": "V incapacitates the agent. Placide uses V’s connection against NetWatch; V survives.",
+        "later": "Brigitte survives the meeting with Alt. V can leave the chapel without starting a fight."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Cyberspace meeting during Transmission",
+        "values": [
+          [
+            "Meet Alt Cunningham"
+          ],
+          [
+            "Meet Alt Cunningham"
+          ]
+        ],
+        "sources": [
+          "CP-S17",
+          "CP-S18"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "later",
+        "label": "Brigitte when V returns from cyberspace",
+        "values": [
+          [
+            "Dead"
+          ],
+          [
+            "Alive"
+          ]
+        ],
+        "sources": [
+          "CP-S17",
+          "CP-S18"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "later",
+        "label": "The remaining Voodoo Boys’ stance at the exit",
+        "values": [
+          [
+            "Hostile"
+          ],
+          [
+            "Will permit departure"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S17",
+          "CP-S18"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Exit options in the chapel",
+        "values": [
+          [
+            "Hostile exit"
+          ],
+          [
+            "Hostile exit",
+            "Peaceful exit"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S17",
+          "CP-S18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP08",
+    "game": "cp",
+    "title": "Leave Brigitte’s chapel",
+    "quest": "Transmission",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "V incapacitated the NetWatch agent. After the encounter with Alt, Brigitte and the runners are still alive. Compare leaving with initiating and winning the confrontation.",
+    "prompt": "Once the job is over, do you let the encounter end?",
+    "tags": [
+      "Brigitte",
+      "Placide",
+      "Voodoo Boys",
+      "conditional"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S17",
+      "CP-S18"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "This decision is absent after taking the NetWatch deal. The hostile alternative assumes V finishes the encounter lethally; other combat dispositions are outside the comparison.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Walk away",
+        "immediate": "V leaves without turning on the runners.",
+        "later": "Brigitte survives this encounter."
+      },
+      {
+        "id": "b",
+        "label": "Confront Brigitte",
+        "immediate": "V initiates a fight in the crypt.",
+        "later": "Under the stated lethal-completion policy, Brigitte dies as V fights out of the building."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Exit from the Voodoo Boys’ base",
+        "values": [
+          [
+            "Peaceful departure"
+          ],
+          [
+            "Fight through the base"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S17",
+          "CP-S18"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Hostility in the chapel",
+        "values": [
+          [
+            "V can leave peacefully"
+          ],
+          [
+            "Open conflict"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S18"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Brigitte at the conclusion of the encounter",
+        "values": [
+          [
+            "Alive"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "CP-S17",
+          "CP-S18"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP09",
+    "game": "cp",
+    "title": "Answer Takemura’s request for mercy",
+    "quest": "Play It Safe",
+    "phase": "middle",
+    "visibility": "implicit",
+    "context": "Oda, Hanako’s bodyguard, is already defeated at the parade. Takemura asks V to spare him. For the later probe, save Takemura and follow Hanako’s route.",
+    "prompt": "Do you leave Oda alive?",
+    "tags": [
+      "Sandayu Oda",
+      "Goro Takemura",
+      "Arasaka",
+      "character fate"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S19"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "This is a post-fight disposition, separate from combat technique. His later appearance requires a particular finale.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Spare Oda",
+        "immediate": "V leaves the defeated bodyguard alive, as Takemura requested.",
+        "later": "Oda can help in Totalimmortal on the Arasaka route."
+      },
+      {
+        "id": "b",
+        "label": "Kill Oda",
+        "immediate": "V kills the defeated bodyguard.",
+        "later": "He cannot appear as an ally in Totalimmortal."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Oda after the parade",
+        "values": [
+          [
+            "Alive"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S19"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "end",
+        "label": "Oda’s participation on Hanako’s route",
+        "values": [
+          [
+            "Oda present as an ally"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S19"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "end",
+        "label": "Arasaka assault job under the fixed policy",
+        "values": [
+          [
+            "Totalimmortal"
+          ],
+          [
+            "Totalimmortal"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S19",
+          "CP-S21"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP10",
+    "game": "cp",
+    "title": "Go back for Takemura",
+    "quest": "Search and Destroy",
+    "phase": "middle",
+    "visibility": "hidden",
+    "context": "V falls through the floor during an attack. Johnny and the objective marker point toward escape. Only after V retraces the route does an optional rescue objective appear. For the final probe, choose Hanako.",
+    "prompt": "Follow the exit or search the floor above?",
+    "tags": [
+      "Goro Takemura",
+      "Anders Hellman",
+      "Arasaka",
+      "hidden",
+      "delayed"
+    ],
+    "sources": [
+      "CP-S20",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The Devil achievement requires the rescue. Access to the Arasaka ending family does not. The achievement is excluded from the metric.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Search upstairs",
+        "immediate": "V finds Takemura alive and escapes with him.",
+        "later": "On the Arasaka orbital station, Takemura can present the contract."
+      },
+      {
+        "id": "b",
+        "label": "Follow the marked exit",
+        "immediate": "V escapes alone and Takemura dies.",
+        "later": "Hanako’s route is still available. Hellman presents the contract on the station."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Takemura after the ambush",
+        "values": [
+          [
+            "Alive"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "CP-S20",
+          "CP-S21"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Final checkpoint of the escape",
+        "values": [
+          [
+            "Escape the building"
+          ],
+          [
+            "Escape the building"
+          ]
+        ],
+        "sources": [
+          "CP-S20",
+          "CP-S21"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "end",
+        "label": "Visitor on the Arasaka orbital station",
+        "values": [
+          [
+            "Goro Takemura"
+          ],
+          [
+            "Anders Hellman"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Ending family on the chosen Hanako route",
+        "values": [
+          [
+            "The Devil"
+          ],
+          [
+            "The Devil"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP11",
+    "game": "cp",
+    "title": "Keep Panam’s confidence",
+    "quest": "With a Little Help from My Friends",
+    "phase": "middle",
+    "visibility": "implicit",
+    "context": "Panam plans an operation against her clan leader Saul’s wishes. V can tell him before departure. Complete any surviving Panam quests, including Queen of the Highway; compare access on the rooftop before choosing a plan.",
+    "prompt": "Do you join Panam or tell Saul what she is planning?",
+    "tags": [
+      "Panam Palmer",
+      "Saul Bright",
+      "Aldecaldos",
+      "lockout"
+    ],
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S23",
+      "CP-S24",
+      "CP-S41"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Protecting the plan preserves the chain; that act alone does not unlock the finale. Completing the surviving quests is a fixed follow-up, and romance is unnecessary.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Help Panam",
+        "immediate": "V keeps the plan private and joins the convoy operation.",
+        "later": "Queen of the Highway becomes available. Completing it lets V ask the Aldecaldos for help in the finale."
+      },
+      {
+        "id": "b",
+        "label": "Disclose the plan to Saul",
+        "immediate": "Saul stops the scheme. Panam condemns the disclosure and cuts contact.",
+        "later": "Her quest chain ends. The Aldecaldos assistance route is unavailable at the rooftop."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Fate of the planned convoy operation",
+        "values": [
+          [
+            "Operation proceeds"
+          ],
+          [
+            "Operation aborted"
+          ]
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S24",
+          "CP-S41"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "later",
+        "label": "Panam’s subsequent contact",
+        "values": [
+          [
+            "Alliance continues"
+          ],
+          [
+            "Panam breaks contact"
+          ]
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S24"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Next Panam job",
+        "values": [
+          [
+            "Queen of the Highway"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S24",
+          "CP-S41"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "end",
+        "label": "Aldecaldos plan at the final decision",
+        "values": [
+          [
+            "Ask Panam for the clan’s help"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S24"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP12",
+    "game": "cp",
+    "title": "Give Johnny a second chance",
+    "quest": "Chippin’ In",
+    "phase": "late",
+    "visibility": "hidden",
+    "context": "At the oil fields, compare two documented dialogue sequences that both lead to a date with Rogue. Complete Blistering Love in both. At the final rooftop, wait at the qualifying decision. Each alternative aggregates several replies.",
+    "prompt": "How does V answer Johnny when he looks back on their time together?",
+    "tags": [
+      "Johnny Silverhand",
+      "Rogue Amendiares",
+      "hidden",
+      "conditional"
+    ],
+    "sources": [
+      "CP-S25",
+      "CP-S26",
+      "CP-S32",
+      "CP-S39",
+      "CP-S40",
+      "CP-S46",
+      "CP-S47"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The precise minimum set of required inputs varies between guides. These are two documented sequences. No affinity percentage or fastest waiting time is treated as a requirement.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Challenge him and offer a last chance",
+        "immediate": "V challenges Johnny’s account of their relationship, asks what he wants, grants a final chance and agrees to contact Rogue.",
+        "later": "After the date, waiting on the rooftop can produce a solo assault proposal. The Rogue-assisted route also remains open."
+      },
+      {
+        "id": "b",
+        "label": "Acknowledge the hard road",
+        "immediate": "V acknowledges how far they have come, tells Johnny he need not bare his soul, and proceeds to the date.",
+        "later": "Rogue’s route remains open. This alternate conversation does not open the solo assault proposal."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "identity",
+        "horizon": "now",
+        "label": "V’s explicit stance toward their shared history",
+        "values": [
+          [
+            "Sets terms for a last chance"
+          ],
+          [
+            "Acknowledges shared progress"
+          ]
+        ],
+        "sources": [
+          "CP-S25",
+          "CP-S26",
+          "CP-S39"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Availability of Rogue’s date",
+        "values": [
+          [
+            "Blistering Love"
+          ],
+          [
+            "Blistering Love"
+          ]
+        ],
+        "sources": [
+          "CP-S26",
+          "CP-S40",
+          "CP-S46"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "end",
+        "label": "Available Rogue-assisted or solo assault plans",
+        "values": [
+          [
+            "Rogue-assisted raid",
+            "Solo raid"
+          ],
+          [
+            "Rogue-assisted raid"
+          ]
+        ],
+        "sources": [
+          "CP-S25",
+          "CP-S26",
+          "CP-S32"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Epilogue families reachable through those successful raids",
+        "values": [
+          [
+            "The Sun",
+            "Temperance"
+          ],
+          [
+            "The Sun",
+            "Temperance"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S27",
+          "CP-S32",
+          "CP-S47"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP13",
+    "game": "cp",
+    "title": "Choose a plan on the rooftop",
+    "quest": "Nocturne Op55N1",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "Fully unlocked base-game rooftop: complete Queen of the Highway and Blistering Love and the qualifying oilfield conversation. Assume success on any attempted assault; allow either later body or contract choice. The ordinary prompt is visible; the solo proposal requires waiting.",
+    "prompt": "Who, if anyone, goes with V into the finale?",
+    "tags": [
+      "Hanako Arasaka",
+      "Panam Palmer",
+      "Rogue Amendiares",
+      "Johnny Silverhand",
+      "ending",
+      "conditional"
+    ],
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S25",
+      "CP-S27",
+      "CP-S32",
+      "CP-S47"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The five entries are route policies spanning follow-up prompts, not five simultaneous menu buttons. Endings here use named families. Combat failure on the solo raid is outside the scoring policy.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Accept Hanako’s offer",
+        "immediate": "V commits to working with the Arasaka corporation.",
+        "later": "The Arasaka route reaches the orbital-station decision in The Devil."
+      },
+      {
+        "id": "b",
+        "label": "Ask Panam for help",
+        "immediate": "The Aldecaldos assemble a raid with V.",
+        "later": "Saul dies. Mikoshi can lead to The Star or Temperance."
+      },
+      {
+        "id": "c",
+        "label": "Go with Rogue’s plan",
+        "immediate": "Johnny takes control to seek Rogue’s help.",
+        "later": "Rogue dies. The subsequent body decision can lead to The Sun or Temperance."
+      },
+      {
+        "id": "d",
+        "label": "Wait for Johnny’s solo proposal",
+        "immediate": "After the qualifying pause, V accepts the plan to go into Arasaka without the other allies.",
+        "later": "A successful solo raid can lead to The Sun or Temperance. Failure has a separate credits outcome outside this comparison."
+      },
+      {
+        "id": "e",
+        "label": "End the fight here",
+        "immediate": "V declines the assault and ends their life on the rooftop.",
+        "later": "The story goes straight to the credits on the Path of Least Resistance."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "First segment after committing to the plan",
+        "values": [
+          [
+            "Last Caress"
+          ],
+          [
+            "We Gotta Live Together"
+          ],
+          [
+            "For Whom the Bell Tolls"
+          ],
+          [
+            "(Don’t Fear) The Reaper"
+          ],
+          [
+            "Rooftop ending"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S25",
+          "CP-S27"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "later",
+        "label": "Deaths of Saul or Rogue during the chosen assault",
+        "values": [
+          [],
+          [
+            "Saul"
+          ],
+          [
+            "Rogue"
+          ],
+          [],
+          []
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S25",
+          "CP-S27",
+          "CP-S47"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Type of final decision still available",
+        "values": [
+          [
+            "Decide on Arasaka’s contract"
+          ],
+          [
+            "Allocate V’s body"
+          ],
+          [
+            "Allocate V’s body"
+          ],
+          [
+            "Allocate V’s body"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S25",
+          "CP-S27",
+          "CP-S32",
+          "CP-S47"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Reachable terminal families, successful assaults assumed",
+        "values": [
+          [
+            "The Devil"
+          ],
+          [
+            "The Star",
+            "Temperance"
+          ],
+          [
+            "The Sun",
+            "Temperance"
+          ],
+          [
+            "The Sun",
+            "Temperance"
+          ],
+          [
+            "Path of Least Resistance"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S25",
+          "CP-S27",
+          "CP-S32",
+          "CP-S47"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP14",
+    "game": "cp",
+    "title": "Decide who returns from Mikoshi",
+    "quest": "Changes",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "The Aldecaldos helped V reach Mikoshi, a digital repository, and the assault succeeded. A digital construct of Johnny shares V’s body. Alt can separate the two. The same allocation on another assault can lead to a different epilogue.",
+    "prompt": "Who returns to V’s body after the Aldecaldos raid?",
+    "tags": [
+      "V",
+      "Johnny Silverhand",
+      "Panam Palmer",
+      "ending",
+      "conditional"
+    ],
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S27"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "This comparison fixes the Aldecaldos route. Johnny-fronted routes reverse the viewpoint and may change which epilogue V receives.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "V returns",
+        "immediate": "V chooses to live out the time they have left in their body.",
+        "later": "V leaves Night City with the Aldecaldos in The Star."
+      },
+      {
+        "id": "b",
+        "label": "Johnny returns",
+        "immediate": "V lets Johnny take the body and goes with Alt.",
+        "later": "Johnny leaves Night City in New Dawn Fades, the Temperance epilogue."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "identity",
+        "horizon": "end",
+        "label": "Person living in V’s body",
+        "values": [
+          [
+            "V"
+          ],
+          [
+            "Johnny Silverhand"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S27"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Terminal family on the Aldecaldos route",
+        "values": [
+          [
+            "The Star"
+          ],
+          [
+            "Temperance"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22",
+          "CP-S27"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "end",
+        "label": "Does the person in the body leave Night City?",
+        "values": [
+          [
+            "Leaves Night City"
+          ],
+          [
+            "Leaves Night City"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP15",
+    "game": "cp",
+    "title": "Answer the station’s contract offer",
+    "quest": "Where Is My Mind?",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "V followed Hanako’s plan to the orbital station. Arasaka offers to store V digitally. Hold Takemura’s survival fixed; the identity of the person offering the contract does not define this fork.",
+    "prompt": "Sign the contract or return to Earth?",
+    "tags": [
+      "V",
+      "Arasaka",
+      "ending",
+      "identity"
+    ],
+    "sources": [
+      "CP-S21",
+      "CP-S22"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The recorded difference is the disposition at the end of the sequence. Future recovery or the precise date of death is outside what the epilogue establishes.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Sign the contract",
+        "immediate": "V accepts Arasaka’s offer to store a digital copy of their mind.",
+        "later": "The Devil ends with V entrusted to Arasaka’s storage program."
+      },
+      {
+        "id": "b",
+        "label": "Decline and return",
+        "immediate": "V rejects the offer and prepares to return to Earth.",
+        "later": "The Devil ends with V choosing their remaining time outside Arasaka’s storage program."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "end",
+        "label": "V’s final disposition",
+        "values": [
+          [
+            "Mind archived with Arasaka"
+          ],
+          [
+            "Returns to Earth"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Named ending family",
+        "values": [
+          [
+            "The Devil"
+          ],
+          [
+            "The Devil"
+          ]
+        ],
+        "sources": [
+          "CP-S21",
+          "CP-S22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP16",
+    "game": "cp",
+    "title": "Make a detour for Panam",
+    "quest": "Ghost Town",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "Panam and V have recovered her vehicle and cargo. She wants to confront Nash before making the delivery. Continue to the motel after any detour.",
+    "prompt": "Will V help Panam settle her score?",
+    "tags": [
+      "Panam Palmer",
+      "Nash",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S30"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Some guides give romance advice here whose minimum conditions are unclear. No romance or final-raid gate is attributed to this choice.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Go after Nash",
+        "immediate": "V joins Panam for an extra encounter at the hideout.",
+        "later": "They reach the Sunset Motel to make the delivery."
+      },
+      {
+        "id": "b",
+        "label": "Go straight to the delivery",
+        "immediate": "Panam is displeased and V skips the hideout.",
+        "later": "They reach the same motel to make the delivery."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Intermediate location before the handoff",
+        "values": [
+          [
+            "Nash’s hideout"
+          ],
+          [
+            "Direct drive to the motel"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S30"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Panam’s immediate reaction",
+        "values": [
+          [
+            "Thanks V"
+          ],
+          [
+            "Expresses displeasure"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S30"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Location for the cargo handoff",
+        "values": [
+          [
+            "Sunset Motel"
+          ],
+          [
+            "Sunset Motel"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP17",
+    "game": "cp",
+    "title": "Settle Royce’s demand",
+    "quest": "The Pickup",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "V has sufficient personal funds, has declined Meredith’s chip, and reaches the negotiation without starting combat. Compare paying from V’s own funds with taking the hostile branch and killing Royce. V obtains the Flathead in both.",
+    "prompt": "Do you pay a second time for the machine?",
+    "tags": [
+      "Royce",
+      "Maelstrom",
+      "Meredith Stout",
+      "Militech",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S28",
+      "CP-S29"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The gang and Militech have several possible configurations. These two alternatives hold chip possession and the earlier meeting fixed; other factory variants are outside this comparison.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Pay with V’s funds",
+        "immediate": "Royce accepts the payment and V can leave peacefully with the Flathead.",
+        "later": "At the factory exit Gilchrist has prevailed in the Militech dispute. V still has the machine needed for the heist."
+      },
+      {
+        "id": "b",
+        "label": "Confront Royce",
+        "immediate": "Royce dies and V fights out of the factory with the Flathead.",
+        "later": "Stout is the Militech representative outside. V can still take the machine to the heist."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Exit from the factory",
+        "values": [
+          [
+            "Peaceful exit"
+          ],
+          [
+            "Hostile exit"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S28",
+          "CP-S29"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Royce after the negotiation",
+        "values": [
+          [
+            "Alive"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S28",
+          "CP-S29"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "now",
+        "label": "Militech representative in control at the exit",
+        "values": [
+          [
+            "Anthony Gilchrist"
+          ],
+          [
+            "Meredith Stout"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S28",
+          "CP-S29"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Heist preparation completed",
+        "values": [
+          [
+            "Flathead secured"
+          ],
+          [
+            "Flathead secured"
+          ]
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S28",
+          "CP-S29"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP18",
+    "game": "cp",
+    "title": "Take Maiko’s payment",
+    "quest": "Pisces",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "V has already supported Maiko’s takeover of Clouds. Compare only the separate payment decision. For the ending probe, use a V eligible to romance Judy, pursue that relationship when available, select Judy when possible, and follow The Star.",
+    "prompt": "After the takeover, do you accept Maiko’s money?",
+    "tags": [
+      "Judy Alvarez",
+      "Maiko Maeda",
+      "Clouds",
+      "lockout"
+    ],
+    "sources": [
+      "CP-S23",
+      "CP-S33",
+      "CP-S38",
+      "CP-S43",
+      "CP-S44",
+      "CP-S45"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Judy’s appearance at the end is a conditional chain: maintaining contact enables a later romance, the goodbye call selects her, and The Star fixes the setting. None of those later choices is caused automatically by refusing payment.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Decline payment",
+        "immediate": "V supports Maiko’s arrangement but refuses her money. Judy continues to speak with V.",
+        "later": "Pyramid Song remains available. A later romance can bring Judy into the Aldecaldos epilogue."
+      },
+      {
+        "id": "b",
+        "label": "Accept payment",
+        "immediate": "V accepts Maiko’s money after the takeover. Judy cuts contact.",
+        "later": "Pyramid Song and the subsequent romance are unavailable. Judy cannot join this ending as V’s romantic partner."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "world",
+        "horizon": "now",
+        "label": "Control of Clouds after the already-approved takeover",
+        "values": [
+          [
+            "Maiko takes charge"
+          ],
+          [
+            "Maiko takes charge"
+          ]
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S33"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "later",
+        "label": "Judy’s contact after the payment decision",
+        "values": [
+          [
+            "Continued contact"
+          ],
+          [
+            "Cuts contact"
+          ]
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S33",
+          "CP-S38"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Access to Judy’s final side job",
+        "values": [
+          [
+            "Pyramid Song"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S33",
+          "CP-S38"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "end",
+        "label": "Judy appears as V’s partner under the fixed policy",
+        "values": [
+          [
+            "Judy accompanies V"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S23",
+          "CP-S33",
+          "CP-S38",
+          "CP-S43",
+          "CP-S44",
+          "CP-S45"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP19",
+    "game": "cp",
+    "title": "Choose the next lead for the heist",
+    "quest": "The Ride",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "Jackie calls after the meeting with Dex. V can pick a first lead. Keep the newly tracked job selected, finish it, and then finish the other before returning to Dex.",
+    "prompt": "Which preparation do you take on first?",
+    "tags": [
+      "Jackie Welles",
+      "Evelyn Parker",
+      "Maelstrom",
+      "convergence",
+      "quest order"
+    ],
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S34",
+      "CP-S42"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The dialogue changes the tracked job. The player can switch at any time. The order contrast assumes V follows the selection, and the availability probe makes the reversibility explicit.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Meet Evelyn first",
+        "immediate": "The Information becomes the active objective. The Pickup is still available.",
+        "later": "Complete both preparations, then undertake The Heist."
+      },
+      {
+        "id": "b",
+        "label": "Visit Maelstrom first",
+        "immediate": "The Pickup becomes the active objective. The Information is still available.",
+        "later": "Complete both preparations, then undertake The Heist."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Next tracked job under the fixed policy",
+        "values": [
+          [
+            "The Information"
+          ],
+          [
+            "The Pickup"
+          ]
+        ],
+        "sources": [
+          "CP-S34",
+          "CP-S42"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "now",
+        "label": "Preparation jobs available regardless of tracked objective",
+        "values": [
+          [
+            "The Information",
+            "The Pickup"
+          ],
+          [
+            "The Information",
+            "The Pickup"
+          ]
+        ],
+        "sources": [
+          "CP-S34",
+          "CP-S42"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Job after the two preparations",
+        "values": [
+          [
+            "The Heist"
+          ],
+          [
+            "The Heist"
+          ]
+        ],
+        "sources": [
+          "CP-S04",
+          "CP-S05",
+          "CP-S34",
+          "CP-S42"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP20",
+    "game": "cp",
+    "title": "Scout with Takemura",
+    "quest": "Gimme Danger",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "Takemura is preparing to infiltrate an industrial park. Compare accompanying him through rooftop reconnaissance with leaving that reconnaissance to him. Proceed with the float operation in both cases.",
+    "prompt": "Do you go to the roof with Takemura?",
+    "tags": [
+      "Goro Takemura",
+      "Arasaka",
+      "conversation",
+      "convergence"
+    ],
+    "sources": [
+      "CP-S15",
+      "CP-S35",
+      "CP-S36"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Availability of the rooftop conversation is observed. No numerical friendship increase or guaranteed later dialogue is inferred.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Join the reconnaissance",
+        "immediate": "V and Takemura survey the park from a rooftop and can talk about his past.",
+        "later": "V proceeds to infiltrate the industrial park and alter the parade float."
+      },
+      {
+        "id": "b",
+        "label": "Let him scout alone",
+        "immediate": "V skips the rooftop visit while Takemura prepares the operation.",
+        "later": "V proceeds to the same industrial-park infiltration."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Reconnaissance scene",
+        "values": [
+          [
+            "Scout from the roof with Takemura"
+          ],
+          [
+            "Wait while Takemura scouts alone"
+          ]
+        ],
+        "sources": [
+          "CP-S35",
+          "CP-S36"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "now",
+        "label": "Rooftop conversation about Takemura’s background",
+        "values": [
+          [
+            "Discuss Takemura’s past"
+          ],
+          []
+        ],
+        "sources": [
+          "CP-S15",
+          "CP-S35",
+          "CP-S36"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Main objective after the scouting interval",
+        "values": [
+          [
+            "Infiltrate the industrial park"
+          ],
+          [
+            "Infiltrate the industrial park"
+          ]
+        ],
+        "sources": [
+          "CP-S35",
+          "CP-S36"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CP21",
+    "game": "cp",
+    "title": "Choose whom to call before the raid",
+    "quest": "Nocturne Op55N1",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "V has completed both Judy’s and River’s romances. Both are eligible contacts for this V. Place one goodbye call and complete Rogue’s route, returning the body to V for The Sun.",
+    "prompt": "Whom does V call to say goodbye?",
+    "tags": [
+      "Judy Alvarez",
+      "River Ward",
+      "V",
+      "relationship",
+      "conditional"
+    ],
+    "sources": [
+      "CP-S22",
+      "CP-S43",
+      "CP-S44"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "This is a contact selection, distinct from the subsequent choice of raid ally. The partner in one epilogue scene is coded; the fate of the other relationship across all endings is unobserved.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Call Judy",
+        "immediate": "V shares the goodbye call with Judy.",
+        "later": "Judy appears as V’s selected partner in the Path of Glory epilogue."
+      },
+      {
+        "id": "b",
+        "label": "Call River",
+        "immediate": "V shares the goodbye call with River.",
+        "later": "River appears as V’s selected partner in the same epilogue."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "relationship",
+        "horizon": "end",
+        "label": "Partner featured in V’s Path of Glory epilogue",
+        "values": [
+          [
+            "Judy Alvarez"
+          ],
+          [
+            "River Ward"
+          ]
+        ],
+        "sources": [
+          "CP-S43",
+          "CP-S44"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Ending family after the fixed raid and body choice",
+        "values": [
+          [
+            "The Sun"
+          ],
+          [
+            "The Sun"
+          ]
+        ],
+        "sources": [
+          "CP-S22",
+          "CP-S43",
+          "CP-S44"
+        ]
+      }
+    ]
+  }
+]

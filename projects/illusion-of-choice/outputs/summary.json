@@ -1,0 +1,1199 @@
+{
+  "cp": {
+    "decisions": 21,
+    "alternatives": 47,
+    "alternativePairs": 34,
+    "registeredCells": 70,
+    "possibleCells": 441,
+    "validation": {
+      "cross-checked": 21
+    },
+    "visibility": {
+      "explicit": 15,
+      "implicit": 4,
+      "hidden": 2
+    },
+    "mean": {
+      "lower": 0.10332577475434618,
+      "upper": 0.9445956160241874,
+      "coverage": 0.15873015873015883
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.15873015873015872,
+        "upper": 0.8095238095238095,
+        "coverage": 0.3492063492063492
+      },
+      "ending": {
+        "lower": 0.029100529100529102,
+        "upper": 0.9338624338624338,
+        "coverage": 0.09523809523809523
+      },
+      "world": {
+        "lower": 0.031746031746031744,
+        "upper": 0.9841269841269842,
+        "coverage": 0.04761904761904756
+      },
+      "character": {
+        "lower": 0.16984126984126982,
+        "upper": 0.9793650793650793,
+        "coverage": 0.19047619047619047
+      },
+      "opportunity": {
+        "lower": 0.15925925925925924,
+        "upper": 0.9052910052910053,
+        "coverage": 0.25396825396825395
+      },
+      "relationship": {
+        "lower": 0.12698412698412698,
+        "upper": 1.0,
+        "coverage": 0.12698412698412698
+      },
+      "identity": {
+        "lower": 0.047619047619047616,
+        "upper": 1.0,
+        "coverage": 0.04761904761904767
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.1564625850340136,
+        "upper": 0.9727891156462585,
+        "coverage": 0.18367346938775508
+      },
+      "later": {
+        "lower": 0.08548752834467119,
+        "upper": 0.9086167800453515,
+        "coverage": 0.1768707482993197
+      },
+      "end": {
+        "lower": 0.06802721088435375,
+        "upper": 0.9523809523809523,
+        "coverage": 0.11564625850340138
+      }
+    },
+    "byPhase": {
+      "early": {
+        "decisions": 6,
+        "alternatives": 14,
+        "alternativePairs": 10,
+        "registeredCells": 21,
+        "possibleCells": 126,
+        "validation": {
+          "cross-checked": 6
+        },
+        "visibility": {
+          "explicit": 5,
+          "implicit": 1
+        },
+        "mean": {
+          "lower": 0.10582010582010581,
+          "upper": 0.9391534391534391,
+          "coverage": 0.16666666666666674
+        }
+      },
+      "middle": {
+        "decisions": 10,
+        "alternatives": 20,
+        "alternativePairs": 10,
+        "registeredCells": 34,
+        "possibleCells": 210,
+        "validation": {
+          "cross-checked": 10
+        },
+        "visibility": {
+          "explicit": 6,
+          "implicit": 3,
+          "hidden": 1
+        },
+        "mean": {
+          "lower": 0.11190476190476191,
+          "upper": 0.95,
+          "coverage": 0.161904761904762
+        }
+      },
+      "late": {
+        "decisions": 5,
+        "alternatives": 13,
+        "alternativePairs": 14,
+        "registeredCells": 15,
+        "possibleCells": 105,
+        "validation": {
+          "cross-checked": 5
+        },
+        "visibility": {
+          "hidden": 1,
+          "explicit": 4
+        },
+        "mean": {
+          "lower": 0.08317460317460316,
+          "upper": 0.9403174603174602,
+          "coverage": 0.1428571428571429
+        }
+      }
+    },
+    "byVisibility": {
+      "explicit": {
+        "decisions": 15,
+        "alternatives": 35,
+        "alternativePairs": 28,
+        "registeredCells": 48,
+        "possibleCells": 315,
+        "validation": {
+          "cross-checked": 15
+        },
+        "visibility": {
+          "explicit": 15
+        },
+        "mean": {
+          "lower": 0.09862433862433861,
+          "upper": 0.9462433862433862,
+          "coverage": 0.1523809523809524
+        }
+      },
+      "implicit": {
+        "decisions": 4,
+        "alternatives": 8,
+        "alternativePairs": 4,
+        "registeredCells": 14,
+        "possibleCells": 84,
+        "validation": {
+          "cross-checked": 4
+        },
+        "visibility": {
+          "implicit": 4
+        },
+        "mean": {
+          "lower": 0.13095238095238093,
+          "upper": 0.9642857142857142,
+          "coverage": 0.16666666666666674
+        }
+      },
+      "hidden": {
+        "decisions": 2,
+        "alternatives": 4,
+        "alternativePairs": 2,
+        "registeredCells": 8,
+        "possibleCells": 42,
+        "validation": {
+          "cross-checked": 2
+        },
+        "visibility": {
+          "hidden": 2
+        },
+        "mean": {
+          "lower": 0.08333333333333333,
+          "upper": 0.8928571428571428,
+          "coverage": 0.19047619047619058
+        }
+      }
+    },
+    "thresholds": [
+      {
+        "threshold": 0.1,
+        "decisions": 21,
+        "atLeast": 9,
+        "below": 0,
+        "unresolved": 12,
+        "shareLower": 0.42857142857142855,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.25,
+        "decisions": 21,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 21,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.5,
+        "decisions": 21,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 21,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.75,
+        "decisions": 21,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 21,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      }
+    ],
+    "convergence": {
+      "allPairs": 34,
+      "knownBoth": 8,
+      "divergentWithFollowup": 8,
+      "divergentMissingFollowup": 15,
+      "merged": 8,
+      "rate": 1.0,
+      "mergedDecisionIDs": [
+        "CP01",
+        "CP05",
+        "CP16",
+        "CP17",
+        "CP19",
+        "CP20"
+      ],
+      "pairs": [
+        {
+          "id": "CP01",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP01",
+          "a": "a",
+          "b": "c",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP01",
+          "a": "b",
+          "b": "c",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP02",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "CP03",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "CP04",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP04",
+          "a": "a",
+          "b": "c",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP04",
+          "a": "b",
+          "b": "c",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP05",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP06",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "CP07",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "CP08",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP09",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "CP10",
+          "a": "a",
+          "b": "b",
+          "now": 0.0,
+          "later": null
+        },
+        {
+          "id": "CP11",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP12",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "a",
+          "b": "c",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "a",
+          "b": "d",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "a",
+          "b": "e",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "b",
+          "b": "c",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "b",
+          "b": "d",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "b",
+          "b": "e",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "c",
+          "b": "d",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "c",
+          "b": "e",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP13",
+          "a": "d",
+          "b": "e",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "CP14",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "CP15",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "CP16",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP17",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP18",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "CP19",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP20",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "CP21",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        }
+      ]
+    },
+    "knownContrasts": {
+      "route": {
+        "now": {
+          "equal": 1,
+          "different": 23,
+          "missing": 10
+        },
+        "later": {
+          "equal": 12,
+          "different": 0,
+          "missing": 22
+        },
+        "end": {
+          "equal": 1,
+          "different": 0,
+          "missing": 33
+        }
+      },
+      "ending": {
+        "now": {
+          "equal": 0,
+          "different": 0,
+          "missing": 34
+        },
+        "later": {
+          "equal": 0,
+          "different": 0,
+          "missing": 34
+        },
+        "end": {
+          "equal": 5,
+          "different": 10,
+          "missing": 19
+        }
+      },
+      "world": {
+        "now": {
+          "equal": 1,
+          "different": 1,
+          "missing": 32
+        },
+        "later": {
+          "equal": 0,
+          "different": 1,
+          "missing": 33
+        },
+        "end": {
+          "equal": 0,
+          "different": 0,
+          "missing": 34
+        }
+      },
+      "character": {
+        "now": {
+          "equal": 0,
+          "different": 6,
+          "missing": 28
+        },
+        "later": {
+          "equal": 3,
+          "different": 8,
+          "missing": 23
+        },
+        "end": {
+          "equal": 1,
+          "different": 3,
+          "missing": 30
+        }
+      },
+      "opportunity": {
+        "now": {
+          "equal": 2,
+          "different": 1,
+          "missing": 31
+        },
+        "later": {
+          "equal": 6,
+          "different": 17,
+          "missing": 11
+        },
+        "end": {
+          "equal": 1,
+          "different": 4,
+          "missing": 29
+        }
+      },
+      "relationship": {
+        "now": {
+          "equal": 0,
+          "different": 3,
+          "missing": 31
+        },
+        "later": {
+          "equal": 0,
+          "different": 3,
+          "missing": 31
+        },
+        "end": {
+          "equal": 0,
+          "different": 2,
+          "missing": 32
+        }
+      },
+      "identity": {
+        "now": {
+          "equal": 0,
+          "different": 4,
+          "missing": 30
+        },
+        "later": {
+          "equal": 0,
+          "different": 0,
+          "missing": 34
+        },
+        "end": {
+          "equal": 0,
+          "different": 1,
+          "missing": 33
+        }
+      }
+    },
+    "sharedLaterRouteWithOtherDivergence": [
+      {
+        "id": "CP01",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "opportunity/later"
+        ]
+      },
+      {
+        "id": "CP01",
+        "a": "a",
+        "b": "c",
+        "differences": [
+          "opportunity/later"
+        ]
+      },
+      {
+        "id": "CP01",
+        "a": "b",
+        "b": "c",
+        "differences": [
+          "opportunity/later"
+        ]
+      },
+      {
+        "id": "CP02",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "world/later",
+          "opportunity/later"
+        ]
+      },
+      {
+        "id": "CP06",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "opportunity/later"
+        ]
+      },
+      {
+        "id": "CP07",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "character/later",
+          "opportunity/later",
+          "relationship/later"
+        ]
+      }
+    ],
+    "indexedQuests": 56,
+    "codedQuestRows": 17,
+    "gameSources": 47
+  },
+  "fo": {
+    "decisions": 16,
+    "alternatives": 34,
+    "alternativePairs": 20,
+    "registeredCells": 57,
+    "possibleCells": 336,
+    "validation": {
+      "cross-checked": 16
+    },
+    "visibility": {
+      "explicit": 13,
+      "implicit": 2,
+      "hidden": 1
+    },
+    "mean": {
+      "lower": 0.1121031746031746,
+      "upper": 0.9424603174603174,
+      "coverage": 0.1696428571428572
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.20833333333333331,
+        "upper": 0.8333333333333333,
+        "coverage": 0.375
+      },
+      "ending": {
+        "lower": 0.041666666666666664,
+        "upper": 0.9375,
+        "coverage": 0.10416666666666663
+      },
+      "world": {
+        "lower": 0.0625,
+        "upper": 0.9166666666666666,
+        "coverage": 0.14583333333333337
+      },
+      "character": {
+        "lower": 0.125,
+        "upper": 0.9791666666666666,
+        "coverage": 0.14583333333333337
+      },
+      "opportunity": {
+        "lower": 0.1875,
+        "upper": 0.9583333333333334,
+        "coverage": 0.22916666666666663
+      },
+      "relationship": {
+        "lower": 0.09722222222222221,
+        "upper": 0.9930555555555556,
+        "coverage": 0.10416666666666663
+      },
+      "identity": {
+        "lower": 0.0625,
+        "upper": 0.9791666666666666,
+        "coverage": 0.08333333333333337
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.1875,
+        "upper": 1.0,
+        "coverage": 0.1875
+      },
+      "later": {
+        "lower": 0.08630952380952381,
+        "upper": 0.8720238095238095,
+        "coverage": 0.2142857142857143
+      },
+      "end": {
+        "lower": 0.0625,
+        "upper": 0.9553571428571429,
+        "coverage": 0.1071428571428571
+      }
+    },
+    "byPhase": {
+      "early": {
+        "decisions": 3,
+        "alternatives": 6,
+        "alternativePairs": 3,
+        "registeredCells": 10,
+        "possibleCells": 63,
+        "validation": {
+          "cross-checked": 3
+        },
+        "visibility": {
+          "explicit": 2,
+          "implicit": 1
+        },
+        "mean": {
+          "lower": 0.06349206349206349,
+          "upper": 0.9047619047619047,
+          "coverage": 0.15873015873015883
+        }
+      },
+      "middle": {
+        "decisions": 4,
+        "alternatives": 9,
+        "alternativePairs": 6,
+        "registeredCells": 12,
+        "possibleCells": 84,
+        "validation": {
+          "cross-checked": 4
+        },
+        "visibility": {
+          "explicit": 2,
+          "hidden": 1,
+          "implicit": 1
+        },
+        "mean": {
+          "lower": 0.09523809523809523,
+          "upper": 0.9523809523809523,
+          "coverage": 0.1428571428571429
+        }
+      },
+      "late": {
+        "decisions": 9,
+        "alternatives": 19,
+        "alternativePairs": 11,
+        "registeredCells": 35,
+        "possibleCells": 189,
+        "validation": {
+          "cross-checked": 9
+        },
+        "visibility": {
+          "explicit": 9
+        },
+        "mean": {
+          "lower": 0.13580246913580246,
+          "upper": 0.9506172839506173,
+          "coverage": 0.18518518518518512
+        }
+      }
+    },
+    "byVisibility": {
+      "explicit": {
+        "decisions": 13,
+        "alternatives": 28,
+        "alternativePairs": 17,
+        "registeredCells": 47,
+        "possibleCells": 273,
+        "validation": {
+          "cross-checked": 13
+        },
+        "visibility": {
+          "explicit": 13
+        },
+        "mean": {
+          "lower": 0.11965811965811965,
+          "upper": 0.9474969474969475,
+          "coverage": 0.17216117216117222
+        }
+      },
+      "implicit": {
+        "decisions": 2,
+        "alternatives": 4,
+        "alternativePairs": 2,
+        "registeredCells": 7,
+        "possibleCells": 42,
+        "validation": {
+          "cross-checked": 2
+        },
+        "visibility": {
+          "implicit": 2
+        },
+        "mean": {
+          "lower": 0.07142857142857142,
+          "upper": 0.9047619047619047,
+          "coverage": 0.16666666666666674
+        }
+      },
+      "hidden": {
+        "decisions": 1,
+        "alternatives": 2,
+        "alternativePairs": 1,
+        "registeredCells": 3,
+        "possibleCells": 21,
+        "validation": {
+          "cross-checked": 1
+        },
+        "visibility": {
+          "hidden": 1
+        },
+        "mean": {
+          "lower": 0.09523809523809523,
+          "upper": 0.9523809523809523,
+          "coverage": 0.1428571428571429
+        }
+      }
+    },
+    "thresholds": [
+      {
+        "threshold": 0.1,
+        "decisions": 16,
+        "atLeast": 6,
+        "below": 0,
+        "unresolved": 10,
+        "shareLower": 0.375,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.25,
+        "decisions": 16,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 16,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.5,
+        "decisions": 16,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 16,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      },
+      {
+        "threshold": 0.75,
+        "decisions": 16,
+        "atLeast": 0,
+        "below": 0,
+        "unresolved": 16,
+        "shareLower": 0.0,
+        "shareUpper": 1.0
+      }
+    ],
+    "convergence": {
+      "allPairs": 20,
+      "knownBoth": 7,
+      "divergentWithFollowup": 7,
+      "divergentMissingFollowup": 3,
+      "merged": 7,
+      "rate": 1.0,
+      "mergedDecisionIDs": [
+        "FO02",
+        "FO03",
+        "FO04",
+        "FO09",
+        "FO16"
+      ],
+      "pairs": [
+        {
+          "id": "FO01",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "FO02",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO03",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO04",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO04",
+          "a": "a",
+          "b": "c",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO04",
+          "a": "b",
+          "b": "c",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO05",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "FO06",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "FO06",
+          "a": "a",
+          "b": "c",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "FO06",
+          "a": "b",
+          "b": "c",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "FO07",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "FO08",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "FO09",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        },
+        {
+          "id": "FO10",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "FO11",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 0.0
+        },
+        {
+          "id": "FO12",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 1.0
+        },
+        {
+          "id": "FO13",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": null
+        },
+        {
+          "id": "FO14",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": null
+        },
+        {
+          "id": "FO15",
+          "a": "a",
+          "b": "b",
+          "now": null,
+          "later": 1.0
+        },
+        {
+          "id": "FO16",
+          "a": "a",
+          "b": "b",
+          "now": 1.0,
+          "later": 0.0
+        }
+      ]
+    },
+    "knownContrasts": {
+      "route": {
+        "now": {
+          "equal": 0,
+          "different": 10,
+          "missing": 10
+        },
+        "later": {
+          "equal": 12,
+          "different": 2,
+          "missing": 6
+        },
+        "end": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        }
+      },
+      "ending": {
+        "now": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        },
+        "later": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        },
+        "end": {
+          "equal": 3,
+          "different": 2,
+          "missing": 15
+        }
+      },
+      "world": {
+        "now": {
+          "equal": 0,
+          "different": 1,
+          "missing": 19
+        },
+        "later": {
+          "equal": 2,
+          "different": 0,
+          "missing": 18
+        },
+        "end": {
+          "equal": 2,
+          "different": 2,
+          "missing": 16
+        }
+      },
+      "character": {
+        "now": {
+          "equal": 0,
+          "different": 7,
+          "missing": 13
+        },
+        "later": {
+          "equal": 1,
+          "different": 0,
+          "missing": 19
+        },
+        "end": {
+          "equal": 0,
+          "different": 1,
+          "missing": 19
+        }
+      },
+      "opportunity": {
+        "now": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        },
+        "later": {
+          "equal": 4,
+          "different": 7,
+          "missing": 9
+        },
+        "end": {
+          "equal": 0,
+          "different": 2,
+          "missing": 18
+        }
+      },
+      "relationship": {
+        "now": {
+          "equal": 0,
+          "different": 4,
+          "missing": 16
+        },
+        "later": {
+          "equal": 1,
+          "different": 2,
+          "missing": 17
+        },
+        "end": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        }
+      },
+      "identity": {
+        "now": {
+          "equal": 0,
+          "different": 3,
+          "missing": 17
+        },
+        "later": {
+          "equal": 1,
+          "different": 0,
+          "missing": 19
+        },
+        "end": {
+          "equal": 0,
+          "different": 0,
+          "missing": 20
+        }
+      }
+    },
+    "sharedLaterRouteWithOtherDivergence": [
+      {
+        "id": "FO06",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "relationship/later"
+        ]
+      },
+      {
+        "id": "FO06",
+        "a": "a",
+        "b": "c",
+        "differences": [
+          "relationship/later"
+        ]
+      },
+      {
+        "id": "FO09",
+        "a": "a",
+        "b": "b",
+        "differences": [
+          "ending/end",
+          "world/end",
+          "opportunity/later"
+        ]
+      }
+    ],
+    "indexedQuests": 58,
+    "codedQuestRows": 13,
+    "gameSources": 44
+  }
+}

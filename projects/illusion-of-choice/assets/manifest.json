@@ -1,0 +1,58 @@
+{
+  "title": "Multimedia asset manifest",
+  "paths_relative_to": "assets/",
+  "images": [
+    {
+      "id": "illustration-night-city",
+      "path": "night-city.webp",
+      "title": "Rails at dusk",
+      "alt": "Elevated tracks curve through a rain-dark coastal city toward a distant train and a coral-lit skyline.",
+      "scene": "A fictional megacity used to introduce the Cyberpunk 2077 case.",
+      "type": "image/webp",
+      "width": 1440,
+      "height": 810,
+      "purpose": "Editorial atmosphere. The scene depicts an imagined setting and supplies no evidence about the games.",
+      "credit": "Original AI-generated illustration commissioned for The Illusion of Choice using OpenAI image generation.",
+      "source": "Generated from text for this edition. The generation used no reference images, in-game screenshots, publisher art, gameplay footage, or third-party image files.",
+      "generation_prompt": "Use case: illustration-story. Create an original editorial architectural landscape, a cinematic establishing illustration for a research essay on choices in games. Widescreen ~16:9 horizontal, full bleed. Distant anonymous coastal megacity at the violet-blue hour seen from the elevated service platform of an old station, looking down along branching rail viaducts that curve into one dense avenue. Atmospheric deep petrol and midnight navy, small electric amber, hot coral and cyan light sources, rain-stained concrete, faint berry fog in the city, silhouettes of closely nested brutalist and utilitarian skyscrapers, detailed machinery layered into the foreground. An unmarked tram deep in the scene. The brightest weather and ochre window light concentrated near centre and upper right, subdued dark foreground left. Render like a prestige printed architectural travel-poster illustration with bold flat shapes, delicate incised details and a subtle analog halftone/grain texture, visually rich and readable at a thumbnail, moody evening light with visible detail and depth. No readable text or marks, no logo, no characters, no signs of an actual game or specific franchise, no game UI, no letters, no decorative border, no watermark.",
+      "rights": "Included as original project artwork. Game names identify the subjects of the essay. Credit for the games belongs to their respective creators.",
+      "bytes": 274634,
+      "sha256": "33ae4fb73e72754fcc2213a085918b8400edfc42609e3434f940a5659840481d"
+    },
+    {
+      "id": "illustration-commonwealth",
+      "path": "commonwealth.webp",
+      "title": "Roads through the Commonwealth",
+      "alt": "Cracked roads fork beside an abandoned diner and a rusting water tower, with a distant New England skyline.",
+      "scene": "An imagined New England suburb used to introduce the Fallout 4 case.",
+      "type": "image/webp",
+      "width": 1440,
+      "height": 810,
+      "purpose": "Editorial atmosphere. The scene depicts an imagined setting and supplies no evidence about the games.",
+      "credit": "Original AI-generated illustration commissioned for The Illusion of Choice using OpenAI image generation.",
+      "source": "Generated from text for this edition. The generation used no reference images, in-game screenshots, publisher art, gameplay footage, or third-party image files.",
+      "generation_prompt": "Use case: illustration-story. Create an original cinematic editorial architectural landscape, a widescreen ~16:9 full-bleed illustration for a research essay on narrative choices in games. View along a forked, cracked suburban roadway in a fictional retrofuturist postwar New England landscape. In the midground a rusted spherical water tower on spindly legs and broken utility poles with sagging lines. A low diner with rounded overhang and a small cluster of ruined pitched-roof houses, skeletal elm trees, weeds breaking through the worn asphalt. In the distance, a hazy Boston-like city skyline beyond a wooded ridge, untouched greenish sky diffusing pale gold sunlight. Sun-bleached ochre, faded olive and petrol green shadows, oxidized copper, deep charcoal along the foreground. Focal emphasis in the central and right part of the landscape. Layered silhouettes and delicate incised architectural details; an evocative prestige travel-poster screenprint illustration on slightly textured paper with subtle halftone and aged grain. Same considered visual language as a printed architectural cover art series. Clear and luminous at a thumbnail. No people, game characters, logos, text, letters, billboards, insignia, game UI, recognizable game props, decorative border, or watermark.",
+      "rights": "Included as original project artwork. Game names identify the subjects of the essay. Credit for the games belongs to their respective creators.",
+      "bytes": 327452,
+      "sha256": "e079ac2a88e2beb26d21aacd3dda1d114e7b6b6b7a27712bfaba0ee3b23ec95a"
+    }
+  ],
+  "optional_media": [
+    {
+      "id": "gameplay-footage",
+      "type": "video",
+      "status": "unfilled",
+      "file": null,
+      "purpose": "An optional future addition could document a game build, save state and event in a coded decision.",
+      "replacement_requirements": "Record or obtain a rights-cleared clip, remove licensed music, record the game build and exact event, give the source and permission terms, supply captions and a transcript, and label spoilers. Keep illustrative artwork separate from verification evidence."
+    },
+    {
+      "id": "audio",
+      "type": "audio",
+      "status": "unfilled",
+      "file": null,
+      "purpose": "The current edition is fully usable in silence.",
+      "replacement_requirements": "Use an original recording or a source with documented reuse terms, provide a transcript and a user-operated playback control."
+    }
+  ]
+}

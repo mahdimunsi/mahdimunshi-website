@@ -1,0 +1,442 @@
+[
+  {
+    "id": "FO-S01",
+    "title": "Quests: A big table",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/quests-a-big-table",
+    "kind": "quest index",
+    "locator": "Base game rows and faction classifications",
+    "claim": "Names shared-story and faction quests. Its classification of Shattered differs from some player-facing logs."
+  },
+  {
+    "id": "FO-S02",
+    "title": "Fallout 4: List of all quests",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/list-of-all-quests/z9113a3",
+    "kind": "quest index",
+    "locator": "Main, Minutemen, Brotherhood, Railroad and Institute lists",
+    "claim": "Independent inventory and grouping. Some entries are guide chapters rather than separate quests."
+  },
+  {
+    "id": "FO-S03",
+    "title": "Nora’s dialogue",
+    "author": "The Vault contributors",
+    "site": "The Vault Fallout Wiki",
+    "url": "https://fallout-archive.fandom.com/wiki/Nora%27s_dialogue",
+    "kind": "community-hosted dialogue transcription",
+    "locator": "Pre-War Vault-Tec visit, responses to the notice of pre-selection",
+    "claim": "Two distinct replies to the same invitation welcome the offer or ask the representative to leave. Transcription viewed in search excerpts."
+  },
+  {
+    "id": "FO-S04",
+    "title": "Fallout 4: Prologue",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/prologue/z67ee5",
+    "kind": "walkthrough",
+    "locator": "Vault-Tec registration and reaching Vault 111",
+    "claim": "Normal progression completes registration, then sends the family to the vault."
+  },
+  {
+    "id": "FO-S05",
+    "title": "Unlikely Valentine",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/main-quests-act-1/unlikely-valentine",
+    "kind": "walkthrough",
+    "locator": "Escape the vault and speak to Nick",
+    "claim": "Persuasion can prevent the gang confrontation. Nick returns to his office after the escape."
+  },
+  {
+    "id": "FO-S06",
+    "title": "Darla (Fallout 4)",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Darla_(Fallout_4)",
+    "kind": "community reference",
+    "locator": "Interactions with the player character, Unlikely Valentine",
+    "claim": "Darla can go home after a speech check. The confrontation also admits violent resolutions."
+  },
+  {
+    "id": "FO-S07",
+    "title": "Reunions",
+    "author": "Gamer Guides",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/guide/walkthrough/setting-the-stage/reunions/killing-kellogg",
+    "kind": "walkthrough",
+    "locator": "Killing Kellogg and checking his terminal",
+    "claim": "The player can hear Kellogg out or bypass the conversation. His terminal supplies an investigative lead in either case."
+  },
+  {
+    "id": "FO-S08",
+    "title": "Fallout 4: Reunions",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/reunions/z28154",
+    "kind": "walkthrough",
+    "locator": "Confronting Kellogg in Fort Hagen",
+    "claim": "The initial conversation is possible, but completing the encounter requires his death."
+  },
+  {
+    "id": "FO-S09",
+    "title": "The Molecular Level",
+    "author": "Gamer Guides",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/database/main-quests/act-two/the-molecular-level",
+    "kind": "quest reference",
+    "locator": "Walkthrough, signal interceptor helpers and holotape",
+    "claim": "Three faction contacts can help build the interceptor. The first journey leads to the Institute."
+  },
+  {
+    "id": "FO-S10",
+    "title": "Fallout 4: The Molecular Level – selecting faction",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/the-molecular-level-slecting-faction/zf8241",
+    "kind": "walkthrough",
+    "locator": "Three construction partners",
+    "claim": "Conditions and faction contacts for the same construction job."
+  },
+  {
+    "id": "FO-S11",
+    "title": "Fallout 4: Institutionalized",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/institutionalized/zd82ba",
+    "kind": "walkthrough",
+    "locator": "Refusing Father, accepting his proposition",
+    "claim": "Formal refusal leads to departure. Acceptance leads to meetings with researchers."
+  },
+  {
+    "id": "FO-S12",
+    "title": "Institutionalized",
+    "author": "MMO4ever",
+    "site": "Fallout 4 Maps & Quests",
+    "url": "https://mmo4ever.com/fallout4/quests/institutionalized/",
+    "kind": "community quest-stage transcription",
+    "locator": "Accepted and declined journal entries",
+    "claim": "Lists divergent objectives after Father's invitation. Journal quotations are transcribed by a third party."
+  },
+  {
+    "id": "FO-S13",
+    "title": "Fallout 4: The Battle of Bunker Hill",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/the-battle-of-bunker-hill/z182cd",
+    "kind": "walkthrough",
+    "locator": "Fates of the synths and meeting Father",
+    "claim": "Documents three resolutions for four escaped synths and the later meeting at the ruins."
+  },
+  {
+    "id": "FO-S14",
+    "title": "The Battle of Bunker Hill",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/The_Battle_of_Bunker_Hill",
+    "kind": "community reference",
+    "locator": "Detailed walkthrough, three outcomes and rooftop report",
+    "claim": "Covers the fugitives, the courser and branches at the report. The choice of reply can preserve or break Institute cooperation."
+  },
+  {
+    "id": "FO-S15",
+    "title": "The Battle of Bunker Hill",
+    "author": "MMO4ever",
+    "site": "Fallout 4 Maps & Quests",
+    "url": "https://mmo4ever.com/fallout4/quests/the-battle-of-bunker-hill/",
+    "kind": "community quest-stage transcription",
+    "locator": "Speak with Father in the ruins of C.I.T.",
+    "claim": "Documents the rooftop handoff and conditional next Institute quest."
+  },
+  {
+    "id": "FO-S16",
+    "title": "Fallout 4: Blind Betrayal",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/blind-betrayal/z2822f",
+    "kind": "walkthrough",
+    "locator": "Kill Danse and Save Danse sections",
+    "claim": "Documents Danse's survival via persuasion, possible later companionship and promotion in either resolution."
+  },
+  {
+    "id": "FO-S17",
+    "title": "Blind Betrayal",
+    "author": "Paul (vhayste)",
+    "site": "SuperCheats",
+    "url": "https://www.supercheats.com/fallout-4/walkthrough/blind-betrayal",
+    "kind": "walkthrough",
+    "locator": "Conversation outside Listening Post Bravo",
+    "claim": "Maxson can be persuaded to spare Danse. Banishment from the Brotherhood and a further companion conversation follow."
+  },
+  {
+    "id": "FO-S18",
+    "title": "Mass Fusion (quest)",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Mass_Fusion_(quest)",
+    "kind": "community reference",
+    "locator": "Travel decision, faction warning and notes on Tactical Thinking",
+    "claim": "The relay and Brotherhood flight have opposing hostility triggers. Some histories restrict access to Ingram. The Railroad normally requires the Institute crossing."
+  },
+  {
+    "id": "FO-S19",
+    "title": "Spoils of War",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/brotherhood-of-steel-quests/spoils-of-war",
+    "kind": "walkthrough",
+    "locator": "Boarding the aircraft or informing the Institute",
+    "claim": "Identifies the alternative operations for the same site, the failed quests and the Institute banishment."
+  },
+  {
+    "id": "FO-S20",
+    "title": "Mass Fusion",
+    "author": "Paul (vhayste)",
+    "site": "SuperCheats",
+    "url": "https://www.supercheats.com/fallout-4/walkthrough/mass-fusion",
+    "kind": "walkthrough",
+    "locator": "The optional warning and relay confirmation",
+    "claim": "Separates informing the Brotherhood from confirming the trip with one faction."
+  },
+  {
+    "id": "FO-S21",
+    "title": "Pinned",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/the-institute-quests/pinned",
+    "kind": "walkthrough",
+    "locator": "The Minutemen or Gunners outside Wallace’s house",
+    "claim": "A prior relationship brings the Minutemen to this scene. The player can defuse the standoff or break with the Institute."
+  },
+  {
+    "id": "FO-S22",
+    "title": "Pinned",
+    "author": "Gamer Guides",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/guide/walkthrough/the-institute/pinned",
+    "kind": "walkthrough",
+    "locator": "Minutemen stand-down and Wallace recruitment",
+    "claim": "Records the nonviolent settlement and the conditional progression to the following Institute quest."
+  },
+  {
+    "id": "FO-S23",
+    "title": "Powering Up",
+    "author": "Gamer Guides",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/guide/walkthrough/the-institute/powering-up",
+    "kind": "walkthrough",
+    "locator": "Recording the address",
+    "claim": "Different phrasings let the speaker sound benevolent or domineering. The guide reports no faction or ending change from the phrasing."
+  },
+  {
+    "id": "FO-S24",
+    "title": "INS Quest 06 – Powering Up",
+    "author": "Cheat Code Central Staff",
+    "site": "Cheat Code Central",
+    "url": "https://www.cheatcc.com/guides/fallout-4-guide-walkthrough/factions-the-institute-18/ins-quest-06-powering-up/",
+    "kind": "walkthrough",
+    "locator": "Recording and transmission objectives",
+    "claim": "Tone changes with the delivery. The subsequent transmission task is shared."
+  },
+  {
+    "id": "FO-S25",
+    "title": "End of the Line",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/End_of_the_Line",
+    "kind": "community reference",
+    "locator": "Institute and Railroad resolutions",
+    "claim": "Contrasts killing Railroad leaders with warning Desdemona and pursuing the infiltration. The warning can precede the formal failure of the Institute quest."
+  },
+  {
+    "id": "FO-S26",
+    "title": "End of the Line",
+    "author": "Nathan Garvin",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/guide/walkthrough/the-institute/end-of-the-line/",
+    "kind": "walkthrough",
+    "locator": "The order, Railroad HQ and return to Father",
+    "claim": "Documents the Institute route when Railroad leadership and the Brotherhood airship are intact."
+  },
+  {
+    "id": "FO-S27",
+    "title": "Underground Undercover",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/the-railroad-quests/underground-undercover",
+    "kind": "walkthrough",
+    "locator": "Patriot, Z1-14, Powering Up and the warning",
+    "claim": "The undercover route needs continued access to the Institute. Desdemona mobilizes after the operative learns of the Brotherhood attack."
+  },
+  {
+    "id": "FO-S28",
+    "title": "The Nuclear Option (the Minutemen)",
+    "author": "Prima Games",
+    "site": "Prima Games",
+    "url": "https://primagames.com/eguides/fallout-4-eguide/data/the-minutemen-quests/the-nuclear-option-the-minutemen",
+    "kind": "walkthrough",
+    "locator": "Director's terminal and child in the relay room",
+    "claim": "The optional evacuation and the separate encounter with a synth child occur during this faction-specific final mission. Sturges can take the child out."
+  },
+  {
+    "id": "FO-S29",
+    "title": "The Nuclear Option (Minutemen)",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/The_Nuclear_Option_(Minutemen)",
+    "kind": "community reference",
+    "locator": "Detailed walkthrough, evacuation and S9-23",
+    "claim": "Covers Preston's response, the ending sequence and later child-related errands after the Minutemen mission."
+  },
+  {
+    "id": "FO-S30",
+    "title": "Fallout 4: Other Minutemen quests",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/other-minutemen-quests/z78366",
+    "kind": "walkthrough",
+    "locator": "Resettle Refugees",
+    "claim": "The random refugee-resettlement quest requires a completed ending with the evacuation order issued."
+  },
+  {
+    "id": "FO-S31",
+    "title": "Fallout 4: Endings and branching of main quests",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/endings-and-branching-of-main-quests/z57fb6",
+    "kind": "quest/ending overview",
+    "locator": "Faction branching diagram and introductory paragraphs",
+    "claim": "Multiple factions can initially coexist. Later faction commitments restrict which campaigns may be finished."
+  },
+  {
+    "id": "FO-S32",
+    "title": "Fallout 4 endings",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Fallout_4_endings",
+    "kind": "community reference",
+    "locator": "Faction-specific endings and variants",
+    "claim": "Separates four faction resolutions from two cinematic families. Coexistence varies with the route and subsequent actions."
+  },
+  {
+    "id": "FO-S33",
+    "title": "Hunter/Hunted (Fallout 4)",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Hunter_Hunted_(Fallout_4)",
+    "kind": "community reference",
+    "locator": "Z2-47 encounter and the locked room",
+    "claim": "A prior vision provides a deactivation reply. K1-98 can reveal her story and leave if released. An unrescued K1-98 can still be found on a return visit."
+  },
+  {
+    "id": "FO-S34",
+    "title": "The Sight",
+    "author": "Paul (vhayste)",
+    "site": "SuperCheats",
+    "url": "https://www.supercheats.com/fallout-4/walkthrough/the-sight",
+    "kind": "walkthrough",
+    "locator": "Possible visions, Hunter/Hunted entry",
+    "claim": "One of Mama Murphy's progress-dependent visions opens a specific reply to the courser."
+  },
+  {
+    "id": "FO-S35",
+    "title": "Hunter/Hunted",
+    "author": "Gamer Guides",
+    "site": "Gamer Guides",
+    "url": "https://www.gamerguides.com/fallout-4/database/main-quests/act-two/hunterhunted/",
+    "kind": "quest reference",
+    "locator": "The courser and captive K1-98",
+    "claim": "Distinguishes the chip objective from the encounter with the captive in the adjoining room."
+  },
+  {
+    "id": "FO-S36",
+    "title": "Nuclear Family",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Nuclear_Family",
+    "kind": "community reference",
+    "locator": "Detailed walkthrough and ending",
+    "claim": "Names the Institute epilogue and succession following the defeat of its opponents."
+  },
+  {
+    "id": "FO-S37",
+    "title": "Battle of Bunker Hill",
+    "author": "Paul (vhayste)",
+    "site": "SuperCheats",
+    "url": "https://www.supercheats.com/fallout-4/walkthrough/battle-of-bunker-hill",
+    "kind": "walkthrough",
+    "locator": "Rooftop report after the courser encounter, final walkthrough paragraph",
+    "claim": "Reports that a reply about an ambush preserves membership and the following quest. The guide also identifies the risk of permanent expulsion after a failed recovery."
+  },
+  {
+    "id": "FO-S38",
+    "title": "Institutionalized",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Institutionalized",
+    "kind": "community reference",
+    "locator": "Railroad membership and timing of Tradecraft",
+    "claim": "Earlier Railroad contact matters. This atlas fixes a history in which the player has already joined before going inside."
+  },
+  {
+    "id": "FO-S39",
+    "title": "Part XIII: The factions and the story",
+    "author": "Neoseeker",
+    "site": "Neoseeker",
+    "url": "https://www.neoseeker.com/fallout-4/walkthrough/Part_XIII%3A_The_Factions_and_the_Story",
+    "kind": "walkthrough",
+    "locator": "Inside Job, terminal in the relay chamber",
+    "claim": "The network scan can be performed at the initial arrival terminal before the meeting with Father."
+  },
+  {
+    "id": "FO-S40",
+    "title": "Fallout 4",
+    "author": "Bethesda Game Studios",
+    "site": "Bethesda Softworks",
+    "url": "https://fallout.bethesda.net/en/games/fallout-4",
+    "kind": "publisher overview",
+    "locator": "Base game",
+    "claim": "Work under study and developer/publisher attribution. This overview supplies contextual metadata only."
+  },
+  {
+    "id": "FO-S41",
+    "title": "Inside Job",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Inside_Job",
+    "kind": "community reference",
+    "locator": "Ways to acquire and return the network scan",
+    "claim": "Sturges can use the data even when a different faction helped with the first Institute visit."
+  },
+  {
+    "id": "FO-S42",
+    "title": "Dangerous Minds",
+    "author": "Fallout Wiki contributors",
+    "site": "Fallout Wiki",
+    "url": "https://fallout.fandom.com/wiki/Dangerous_Minds",
+    "kind": "community reference",
+    "locator": "Quest stages and unmarked subquest",
+    "claim": "Identifies Shattered as the embedded memory sequence, reconciling its separate entry in Prima's inventory."
+  },
+  {
+    "id": "FO-S43",
+    "title": "Fallout 4: Tactical Thinking",
+    "author": "Gamepressure",
+    "site": "Gamepressure",
+    "url": "https://www.gamepressure.com/fallout4/tactical-thinking/zd8230",
+    "kind": "walkthrough",
+    "locator": "Kells's order and the Railroad headquarters",
+    "claim": "Documents the Brotherhood operation against Railroad leaders in the normal sequence before Spoils of War."
+  },
+  {
+    "id": "FO-S44",
+    "title": "Underground Undercover",
+    "author": "Paul (vhayste)",
+    "site": "SuperCheats",
+    "url": "https://www.supercheats.com/fallout-4/walkthrough/underground-undercover",
+    "kind": "walkthrough",
+    "locator": "Beginning the infiltration with a different relay builder",
+    "claim": "The Railroad can supply its infiltration objective even when the first relay was built by the Minutemen or Brotherhood."
+  }
+]

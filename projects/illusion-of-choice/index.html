@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#141918" />
+    <meta
+      name="description"
+      content="An interactive study of narrative choice in Cyberpunk 2077 and Fallout 4. Play a decision, trace its alternatives and inspect the evidence."
+    />
+    <title>The Illusion of Choice · Mahdi Munshi</title>
+    <link rel="icon" href="assets/branch.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/barlow-condensed-bold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content-start">Skip to content</a>
+    <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-branch" viewBox="0 0 24 24">
+          <path d="M5 19v-4c0-5 13-4 13-10M5 19v-5c0-3 0-5 0-9" />
+          <circle cx="5" cy="4" r="2" />
+          <circle cx="18" cy="4" r="2" />
+          <circle cx="5" cy="20" r="2" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-7-7 7 7-7 7" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="M12 3 4 6v5c0 5 4 8 8 10 4-2 8-5 8-10V6Z" />
+          <path d="m8 12 3 3 5-6" />
+        </symbol>
+        <symbol id="i-map" viewBox="0 0 24 24">
+          <path d="m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3Zm6-3v15m8-12v15" />
+        </symbol>
+        <symbol id="i-book" viewBox="0 0 24 24">
+          <path d="M12 6c-3-2-6-2-10-2v15c4 0 7 0 10 2 3-2 6-2 10-2V4c-4 0-7 0-10 2Zm0 0v15" />
+        </symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16h10M7 12h6M7 8h13" /></symbol>
+      </defs>
+    </svg>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="wordmark" href="#essay" aria-label="Narrative agency, essay home"
+          ><svg class="icon"><use href="#i-branch" /></svg>Narrative Agency</a
+        >
+        <nav aria-label="Sections">
+          <a href="#essay" data-nav="essay" aria-current="page">Essay</a
+          ><a href="#analysis" data-nav="analysis">Analysis</a><a href="#atlas" data-nav="atlas">Atlas</a
+          ><a href="#research" data-nav="research">Research</a>
+        </nav>
+        <button id="spoiler-toggle" class="shield" aria-pressed="false">
+          <svg class="icon"><use href="#i-shield" /></svg><span>Spoilers off</span>
+        </button>
+      </div>
+    </header>
+    <main id="content-start" tabindex="-1">
+      <div data-page="essay">
+        <header class="cover" id="essay">
+          <div class="cover-art" aria-hidden="true"></div>
+          <div class="wrap cover-inner">
+            <p class="overline cover-kicker">
+              <span class="rule"></span> An interactive essay in game studies
+            </p>
+            <h1>The illusion<br />of <em>choice.</em></h1>
+            <p class="cover-deck">
+              Choose a past in <i>Cyberpunk 2077</i>. Take a side in <i>Fallout 4</i>. Follow what
+              changes, what lasts, and where the paths meet again.
+            </p>
+            <div class="actions">
+              <a href="#play" class="btn primary"
+                >Make your first choice <svg class="icon"><use href="#i-arrow" /></svg></a
+              ><a href="#atlas" class="cover-link"
+                >Explore the atlas <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="cover-credit"><span>Mahdi Munshi</span> <span>University of Helsinki</span></div>
+          </div>
+          <div class="cover-locations" role="group" aria-label="Change the cover illustration">
+            <span class="image-label">Illustrated settings</span
+            ><button data-locale="cp" aria-pressed="true">Night City</button
+            ><button data-locale="fo" aria-pressed="false">Commonwealth</button>
+          </div>
+        </header>
+        <div class="paper">
+          <section id="play" class="wrap block">
+            <div class="section-head">
+              <div>
+                <p class="overline"><span class="rule"></span> Play a case</p>
+                <h2>Step into a decision.</h2>
+              </div>
+              <p>Choose as the character, predict a consequence, then uncover the alternatives.</p>
+            </div>
+            <div id="player"><p role="status">Loading the decision files…</p></div>
+          </section>
+          <section id="agency" class="wrap block two-col">
+            <div>
+              <p class="overline"><span class="rule"></span> Understanding agency</p>
+              <h2>What did you get to change?</h2>
+            </div>
+            <div class="prose">
+              <p>
+                A player who chooses a street upbringing for V can recognize a piece of city life that an
+                outsider misses. Two players can reach the same job with different ideas about who their
+                character is. Looking only at the next job would erase that difference.
+              </p>
+              <p>
+                <strong>Structural agency</strong> concerns the differences the game can produce when a
+                player acts differently in the same situation. <strong>Perceived agency</strong> concerns
+                what the player believes they can influence. Someone can also value an opportunity to
+                express loyalty even when they expect the plot to stay on course.
+              </p>
+              <p>
+                Studies of foreseen outcomes and of players’ commitments to a role give different reasons
+                to ask what a choice means to someone. This essay records documented outcomes. The
+                prediction you make here belongs to you.
+              </p>
+              <a class="text-link" href="#literature"
+                >Read the research behind the distinction <span>↗</span></a
+              >
+            </div>
+          </section>
+          <section class="dark-band" id="beyond">
+            <div class="wrap two-col block">
+              <div>
+                <p class="overline"><span class="rule"></span> Beyond games</p>
+                <h2>When two buttons lead to one place.</h2>
+              </div>
+              <div class="prose">
+                <p>
+                  Imagine an online form that asks whether you want a reply by email or by phone. Both
+                  answers might open the same case in a support system. The choice still matters if it
+                  changes who can follow up, how privately you can respond, or whether you receive a
+                  reply at all.
+                </p>
+                <p>
+                  A branching diagram can reveal a shared destination. To decide whether the form misled
+                  anyone, we would also need to ask what people expected when they clicked. The same
+                  question applies to the two games in this study.
+                </p>
+                <a class="text-link" href="#analysis">Compare the coded decisions <span>→</span></a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <div data-page="analysis" hidden>
+        <div class="page-title">
+          <div class="wrap">
+            <p class="overline"><span class="rule"></span> Comparative analysis</p>
+            <h1>How far does a choice reach?</h1>
+            <p>
+              Change what counts, inspect the evidence, and see how much of each comparison is still
+              open.
+            </p>
+          </div>
+        </div>
+        <div id="analysis" class="wrap block tool-page"></div>
+      </div>
+      <div data-page="atlas" hidden>
+        <div class="page-title">
+          <div class="wrap">
+            <p class="overline"><span class="rule"></span> Narrative atlas</p>
+            <h1>Trace the route.</h1>
+            <p>
+              Walk a documented thread, inspect its gates, or open a decision to compare its
+              alternatives.
+            </p>
+          </div>
+        </div>
+        <div id="atlas" class="wrap block tool-page"></div>
+      </div>
+      <div data-page="research" hidden>
+        <div class="page-title">
+          <div class="wrap">
+            <p class="overline"><span class="rule"></span> Research and resources</p>
+            <h1>Behind the evidence.</h1>
+            <p>
+              Read the method, follow individual claims back to their sources, and reproduce the
+              calculations.
+            </p>
+          </div>
+        </div>
+        <div id="research" class="wrap block tool-page"></div>
+      </div>
+      <p class="wrap error" id="load-error" hidden role="alert"></p>
+      <noscript
+        ><div class="wrap block">
+          <p>
+            The decision player and atlas need JavaScript. You can read the
+            <a href="read/methodology.html">methodology</a>,
+            <a href="read/literature-review.html">literature review</a> and
+            <a href="read/analysis.html">comparative report (contains spoilers)</a> as ordinary web
+            pages.
+          </p>
+        </div></noscript
+      >
+    </main>
+    <footer class="footer">
+      <div class="wrap foot-inner">
+        <div>
+          <strong>The Illusion of Choice</strong
+          ><small>Mahdi Munshi · University of Helsinki · 2026</small>
+        </div>
+        <a href="#downloads">Open research resources ↗</a><a href="#essay">Back to the essay ↑</a>
+      </div>
+    </footer>
+    <dialog id="spoiler-dialog" aria-labelledby="spoiler-title">
+      <form method="dialog">
+        <p class="overline"><span class="rule"></span> Spoiler controls</p>
+        <h2 id="spoiler-title">Reveal the story details?</h2>
+        <p>
+          The advanced cases, source titles and route names reveal character fates, faction conflicts and
+          endings in both base games. You can hide them again from the navigation.
+        </p>
+        <div class="actions">
+          <button value="cancel" class="btn secondary" autofocus>Keep hidden</button
+          ><button value="confirm" class="btn primary">Reveal spoilers</button>
+        </div>
+      </form>
+    </dialog>
+    <script defer src="js/start.js"></script>
+  </body>
+</html>

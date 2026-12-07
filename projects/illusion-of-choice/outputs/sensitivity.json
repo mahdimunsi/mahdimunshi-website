@@ -1,0 +1,2163 @@
+{
+  "dimensionWeights": {
+    "equal": {
+      "route": 0.14285714285714285,
+      "ending": 0.14285714285714285,
+      "world": 0.14285714285714285,
+      "character": 0.14285714285714285,
+      "opportunity": 0.14285714285714285,
+      "relationship": 0.14285714285714285,
+      "identity": 0.14285714285714285
+    },
+    "prior": {
+      "route": 0.2,
+      "ending": 0.2,
+      "world": 0.15,
+      "character": 0.15,
+      "opportunity": 0.1,
+      "relationship": 0.1,
+      "identity": 0.1
+    },
+    "endings": {
+      "route": 0.1,
+      "ending": 0.5,
+      "world": 0.1,
+      "character": 0.12,
+      "opportunity": 0.08,
+      "relationship": 0.05,
+      "identity": 0.05
+    },
+    "expression": {
+      "route": 0.07,
+      "ending": 0.04,
+      "world": 0.05,
+      "character": 0.14,
+      "opportunity": 0.1,
+      "relationship": 0.25,
+      "identity": 0.35
+    }
+  },
+  "horizonWeights": {
+    "balanced": {
+      "now": 0.3333333333333333,
+      "later": 0.3333333333333333,
+      "end": 0.3333333333333333
+    },
+    "immediate": {
+      "now": 0.7,
+      "later": 0.2,
+      "end": 0.1
+    },
+    "lasting": {
+      "now": 0.1,
+      "later": 0.3,
+      "end": 0.6
+    }
+  },
+  "presets": [
+    {
+      "scheme": "equal",
+      "timing": "balanced",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 9,
+              "below": 0,
+              "unresolved": 12,
+              "shareLower": 0.42857142857142855,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 6,
+              "below": 0,
+              "unresolved": 10,
+              "shareLower": 0.375,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8391345427059713,
+        "upper": 0.8324924414210129,
+        "direction": "unresolved",
+        "floorDifference": -0.008777399848828416
+      }
+    },
+    {
+      "scheme": "equal",
+      "timing": "immediate",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.13342403628117913,
+          "upper": 0.9579138321995464,
+          "coverage": 0.17551020408163276,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 16,
+              "below": 0,
+              "unresolved": 5,
+              "shareLower": 0.7619047619047619,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 19,
+              "shareLower": 0.09523809523809523,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.15476190476190474,
+          "upper": 0.9699404761904761,
+          "coverage": 0.1848214285714287,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 15,
+              "below": 0,
+              "unresolved": 1,
+              "shareLower": 0.9375,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 1,
+              "below": 0,
+              "unresolved": 15,
+              "shareLower": 0.0625,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8365164399092969,
+        "upper": 0.8031519274376416,
+        "direction": "unresolved",
+        "floorDifference": -0.021337868480725608
+      }
+    },
+    {
+      "scheme": "equal",
+      "timing": "lasting",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.08210884353741496,
+          "upper": 0.9412925170068027,
+          "coverage": 0.14081632653061227,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 9,
+              "below": 0,
+              "unresolved": 12,
+              "shareLower": 0.42857142857142855,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.08214285714285713,
+          "upper": 0.9348214285714285,
+          "coverage": 0.1473214285714286,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 4,
+              "below": 0,
+              "unresolved": 12,
+              "shareLower": 0.25,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 1,
+              "below": 0,
+              "unresolved": 15,
+              "shareLower": 0.0625,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8527125850340135,
+        "upper": 0.8591496598639456,
+        "direction": "unresolved",
+        "floorDifference": -3.401360544216803e-05
+      }
+    },
+    {
+      "scheme": "prior",
+      "timing": "balanced",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.10119047619047619,
+          "upper": 0.9337301587301587,
+          "coverage": 0.16746031746031742,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 14,
+              "below": 0,
+              "unresolved": 7,
+              "shareLower": 0.6666666666666666,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.11284722222222222,
+          "upper": 0.9315972222222222,
+          "coverage": 0.18125000000000002,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 9,
+              "below": 0,
+              "unresolved": 7,
+              "shareLower": 0.5625,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 14,
+              "shareLower": 0.125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.830406746031746,
+        "upper": 0.8208829365079365,
+        "direction": "unresolved",
+        "floorDifference": -0.011656746031746032
+      }
+    },
+    {
+      "scheme": "prior",
+      "timing": "immediate",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.14126984126984127,
+          "upper": 0.9531746031746031,
+          "coverage": 0.1880952380952381,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 14,
+              "below": 0,
+              "unresolved": 7,
+              "shareLower": 0.6666666666666666,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 19,
+              "shareLower": 0.09523809523809523,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.16114583333333332,
+          "upper": 0.9645833333333333,
+          "coverage": 0.19656249999999997,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 13,
+              "below": 0,
+              "unresolved": 3,
+              "shareLower": 0.8125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 1,
+              "below": 0,
+              "unresolved": 15,
+              "shareLower": 0.0625,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8233134920634921,
+        "upper": 0.7920287698412698,
+        "direction": "unresolved",
+        "floorDifference": -0.019875992063492054
+      }
+    },
+    {
+      "scheme": "prior",
+      "timing": "lasting",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.07535714285714286,
+          "upper": 0.9275,
+          "coverage": 0.1478571428571429,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 6,
+              "below": 0,
+              "unresolved": 15,
+              "shareLower": 0.2857142857142857,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.08125,
+          "upper": 0.9215625,
+          "coverage": 0.1596875000000001,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 3,
+              "below": 0,
+              "unresolved": 13,
+              "shareLower": 0.1875,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 14,
+              "shareLower": 0.125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.846205357142857,
+        "upper": 0.84625,
+        "direction": "unresolved",
+        "floorDifference": -0.005892857142857144
+      }
+    },
+    {
+      "scheme": "endings",
+      "timing": "balanced",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.07544973544973545,
+          "upper": 0.9362433862433862,
+          "coverage": 0.13920634920634922,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 5,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.23809523809523808,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.08590277777777777,
+          "upper": 0.9365277777777778,
+          "coverage": 0.14937499999999992,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 3,
+              "below": 0,
+              "unresolved": 13,
+              "shareLower": 0.1875,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 14,
+              "shareLower": 0.125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8610780423280424,
+        "upper": 0.8503406084656084,
+        "direction": "unresolved",
+        "floorDifference": -0.010453042328042325
+      }
+    },
+    {
+      "scheme": "endings",
+      "timing": "immediate",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.08884126984126983,
+          "upper": 0.9644603174603175,
+          "coverage": 0.12438095238095237,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 9,
+              "below": 0,
+              "unresolved": 12,
+              "shareLower": 0.42857142857142855,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.10010416666666666,
+          "upper": 0.9725416666666666,
+          "coverage": 0.12756250000000002,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 7,
+              "below": 0,
+              "unresolved": 9,
+              "shareLower": 0.4375,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8837003968253968,
+        "upper": 0.8643561507936508,
+        "direction": "unresolved",
+        "floorDifference": -0.011262896825396829
+      }
+    },
+    {
+      "scheme": "endings",
+      "timing": "lasting",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.07028571428571428,
+          "upper": 0.9121904761904761,
+          "coverage": 0.15809523809523818,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 19,
+              "shareLower": 0.09523809523809523,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 19,
+              "shareLower": 0.09523809523809523,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 4,
+              "unresolved": 17,
+              "shareLower": 0.0,
+              "shareUpper": 0.8095238095238095
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.0819375,
+          "upper": 0.911,
+          "coverage": 0.17093749999999996,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 3,
+              "below": 0,
+              "unresolved": 13,
+              "shareLower": 0.1875,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 14,
+              "shareLower": 0.125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 3,
+              "unresolved": 13,
+              "shareLower": 0.0,
+              "shareUpper": 0.8125
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8407142857142857,
+        "upper": 0.8302529761904761,
+        "direction": "unresolved",
+        "floorDifference": -0.011651785714285712
+      }
+    },
+    {
+      "scheme": "expression",
+      "timing": "balanced",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.10197883597883599,
+          "upper": 0.9708677248677249,
+          "coverage": 0.13111111111111107,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 8,
+              "below": 0,
+              "unresolved": 13,
+              "shareLower": 0.38095238095238093,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.10180555555555555,
+          "upper": 0.9655555555555555,
+          "coverage": 0.1362500000000001,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 9,
+              "below": 0,
+              "unresolved": 7,
+              "shareLower": 0.5625,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8635767195767196,
+        "upper": 0.8690621693121693,
+        "direction": "unresolved",
+        "floorDifference": 0.00017328042328043636
+      }
+    },
+    {
+      "scheme": "expression",
+      "timing": "immediate",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.12852063492063492,
+          "upper": 0.9770920634920635,
+          "coverage": 0.15142857142857147,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 12,
+              "below": 0,
+              "unresolved": 9,
+              "shareLower": 0.5714285714285714,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 3,
+              "below": 0,
+              "unresolved": 18,
+              "shareLower": 0.14285714285714285,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.16283333333333333,
+          "upper": 0.9807083333333333,
+          "coverage": 0.1821250000000001,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 11,
+              "below": 0,
+              "unresolved": 5,
+              "shareLower": 0.6875,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 2,
+              "below": 0,
+              "unresolved": 14,
+              "shareLower": 0.125,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8521876984126984,
+        "upper": 0.8142587301587301,
+        "direction": "unresolved",
+        "floorDifference": -0.034312698412698406
+      }
+    },
+    {
+      "scheme": "expression",
+      "timing": "lasting",
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.08416190476190477,
+          "upper": 0.9702571428571428,
+          "coverage": 0.11390476190476195,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 21,
+              "atLeast": 5,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.23809523809523808,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 21,
+              "atLeast": 1,
+              "below": 0,
+              "unresolved": 20,
+              "shareLower": 0.047619047619047616,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 21,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 21,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.059375,
+          "upper": 0.9648749999999999,
+          "coverage": 0.09450000000000003,
+          "thresholds": [
+            {
+              "threshold": 0.1,
+              "decisions": 16,
+              "atLeast": 3,
+              "below": 0,
+              "unresolved": 13,
+              "shareLower": 0.1875,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.25,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.5,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "decisions": 16,
+              "atLeast": 0,
+              "below": 0,
+              "unresolved": 16,
+              "shareLower": 0.0,
+              "shareUpper": 1.0
+            }
+          ]
+        }
+      },
+      "difference": {
+        "lower": -0.8807130952380952,
+        "upper": 0.9108821428571429,
+        "direction": "unresolved",
+        "floorDifference": 0.024786904761904774
+      }
+    }
+  ],
+  "aggregations": {
+    "equalDecisions": {
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8391345427059713,
+        "upper": 0.8324924414210129,
+        "direction": "unresolved",
+        "floorDifference": -0.008777399848828416
+      }
+    },
+    "pairWeighted": {
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.11951447245564892,
+          "upper": 0.9514472455648926,
+          "coverage": 0.16806722689075637
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.10238095238095238,
+          "upper": 0.938095238095238,
+          "coverage": 0.16428571428571437
+        }
+      },
+      "difference": {
+        "lower": -0.818580765639589,
+        "upper": 0.8490662931839402,
+        "direction": "unresolved",
+        "floorDifference": 0.01713352007469654
+      }
+    },
+    "median": {
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.09523809523809523,
+          "upper": 0.9523809523809523
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.09523809523809523,
+          "upper": 0.9523809523809523
+        }
+      },
+      "difference": {
+        "lower": -0.8571428571428571,
+        "upper": 0.8571428571428571,
+        "direction": "unresolved",
+        "floorDifference": 0.0
+      }
+    },
+    "crossCheckedOnly": {
+      "games": {
+        "cp": {
+          "decisions": 21,
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "decisions": 16,
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8391345427059713,
+        "upper": 0.8324924414210129,
+        "direction": "unresolved",
+        "floorDifference": -0.008777399848828416
+      }
+    }
+  },
+  "leaveOneDecisionOut": [
+    {
+      "omitted": "CP01",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10134920634920634,
+          "upper": 0.9442063492063492,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8411111111111111,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.010753968253968252
+      }
+    },
+    {
+      "omitted": "CP02",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10134920634920634,
+          "upper": 0.9442063492063492,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8411111111111111,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.010753968253968252
+      }
+    },
+    {
+      "omitted": "CP03",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10611111111111111,
+          "upper": 0.9465873015873015,
+          "coverage": 0.15952380952380962
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8363492063492063,
+        "upper": 0.834484126984127,
+        "direction": "unresolved",
+        "floorDifference": -0.005992063492063479
+      }
+    },
+    {
+      "omitted": "CP04",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10293650793650792,
+          "upper": 0.9434126984126984,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8395238095238096,
+        "upper": 0.8313095238095238,
+        "direction": "unresolved",
+        "floorDifference": -0.00916666666666667
+      }
+    },
+    {
+      "omitted": "CP05",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10611111111111111,
+          "upper": 0.9465873015873015,
+          "coverage": 0.15952380952380962
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8363492063492063,
+        "upper": 0.834484126984127,
+        "direction": "unresolved",
+        "floorDifference": -0.005992063492063479
+      }
+    },
+    {
+      "omitted": "CP06",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9442063492063492,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP07",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10253968253968253,
+          "upper": 0.9453968253968255,
+          "coverage": 0.15714285714285703
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.839920634920635,
+        "upper": 0.8332936507936508,
+        "direction": "unresolved",
+        "floorDifference": -0.009563492063492066
+      }
+    },
+    {
+      "omitted": "CP08",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10134920634920634,
+          "upper": 0.9418253968253968,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8411111111111111,
+        "upper": 0.8297222222222222,
+        "direction": "unresolved",
+        "floorDifference": -0.010753968253968252
+      }
+    },
+    {
+      "omitted": "CP09",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9442063492063492,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP10",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9465873015873015,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.834484126984127,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP11",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.09896825396825396,
+          "upper": 0.9418253968253968,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8434920634920635,
+        "upper": 0.8297222222222222,
+        "direction": "unresolved",
+        "floorDifference": -0.013134920634920638
+      }
+    },
+    {
+      "omitted": "CP12",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.1049206349206349,
+          "upper": 0.9477777777777778,
+          "coverage": 0.15714285714285703
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8375396825396826,
+        "upper": 0.8356746031746032,
+        "direction": "unresolved",
+        "floorDifference": -0.007182539682539693
+      }
+    },
+    {
+      "omitted": "CP13",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.1007936507936508,
+          "upper": 0.9436507936507936,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8416666666666667,
+        "upper": 0.831547619047619,
+        "direction": "unresolved",
+        "floorDifference": -0.011309523809523797
+      }
+    },
+    {
+      "omitted": "CP14",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9442063492063492,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP15",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10611111111111111,
+          "upper": 0.9442063492063492,
+          "coverage": 0.161904761904762
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8363492063492063,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.005992063492063479
+      }
+    },
+    {
+      "omitted": "CP16",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9442063492063492,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP17",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10134920634920634,
+          "upper": 0.9442063492063492,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8411111111111111,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.010753968253968252
+      }
+    },
+    {
+      "omitted": "CP18",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10134920634920634,
+          "upper": 0.9442063492063492,
+          "coverage": 0.15714285714285714
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8411111111111111,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.010753968253968252
+      }
+    },
+    {
+      "omitted": "CP19",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10611111111111111,
+          "upper": 0.9465873015873015,
+          "coverage": 0.15952380952380962
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8363492063492063,
+        "upper": 0.834484126984127,
+        "direction": "unresolved",
+        "floorDifference": -0.005992063492063479
+      }
+    },
+    {
+      "omitted": "CP20",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10373015873015871,
+          "upper": 0.9442063492063492,
+          "coverage": 0.1595238095238095
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8387301587301588,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.00837301587301588
+      }
+    },
+    {
+      "omitted": "CP21",
+      "game": "cp",
+      "games": {
+        "cp": {
+          "lower": 0.10611111111111111,
+          "upper": 0.9442063492063492,
+          "coverage": 0.161904761904762
+        },
+        "fo": {
+          "lower": 0.1121031746031746,
+          "upper": 0.9424603174603174,
+          "coverage": 0.1696428571428572
+        }
+      },
+      "difference": {
+        "lower": -0.8363492063492063,
+        "upper": 0.8321031746031746,
+        "direction": "unresolved",
+        "floorDifference": -0.005992063492063479
+      }
+    },
+    {
+      "omitted": "FO01",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11640211640211641,
+          "upper": 0.9449735449735449,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8416477702191987,
+        "upper": 0.828193499622071,
+        "direction": "unresolved",
+        "floorDifference": -0.013076341647770232
+      }
+    },
+    {
+      "omitted": "FO02",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11322751322751322,
+          "upper": 0.9417989417989417,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8384731670445955,
+        "upper": 0.8313681027966742,
+        "direction": "unresolved",
+        "floorDifference": -0.00990173847316704
+      }
+    },
+    {
+      "omitted": "FO03",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11640211640211641,
+          "upper": 0.9481481481481481,
+          "coverage": 0.16825396825396832
+        }
+      },
+      "difference": {
+        "lower": -0.8448223733938018,
+        "upper": 0.828193499622071,
+        "direction": "unresolved",
+        "floorDifference": -0.013076341647770232
+      }
+    },
+    {
+      "omitted": "FO04",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11640211640211641,
+          "upper": 0.9449735449735449,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8416477702191987,
+        "upper": 0.828193499622071,
+        "direction": "unresolved",
+        "floorDifference": -0.013076341647770232
+      }
+    },
+    {
+      "omitted": "FO05",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11005291005291004,
+          "upper": 0.9386243386243386,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8352985638699923,
+        "upper": 0.8345427059712773,
+        "direction": "unresolved",
+        "floorDifference": -0.006727135298563863
+      }
+    },
+    {
+      "omitted": "FO06",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11428571428571428,
+          "upper": 0.9428571428571428,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8395313681027967,
+        "upper": 0.8303099017384731,
+        "direction": "unresolved",
+        "floorDifference": -0.010959939531368104
+      }
+    },
+    {
+      "omitted": "FO07",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11005291005291004,
+          "upper": 0.9386243386243386,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8352985638699923,
+        "upper": 0.8345427059712773,
+        "direction": "unresolved",
+        "floorDifference": -0.006727135298563863
+      }
+    },
+    {
+      "omitted": "FO08",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11322751322751322,
+          "upper": 0.9417989417989417,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8384731670445955,
+        "upper": 0.8313681027966742,
+        "direction": "unresolved",
+        "floorDifference": -0.00990173847316704
+      }
+    },
+    {
+      "omitted": "FO09",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.10370370370370369,
+          "upper": 0.9417989417989417,
+          "coverage": 0.161904761904762
+        }
+      },
+      "difference": {
+        "lower": -0.8384731670445955,
+        "upper": 0.8408919123204837,
+        "direction": "unresolved",
+        "floorDifference": -0.00037792894935750887
+      }
+    },
+    {
+      "omitted": "FO10",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11005291005291004,
+          "upper": 0.9386243386243386,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8352985638699923,
+        "upper": 0.8345427059712773,
+        "direction": "unresolved",
+        "floorDifference": -0.006727135298563863
+      }
+    },
+    {
+      "omitted": "FO11",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11640211640211641,
+          "upper": 0.9449735449735449,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8416477702191987,
+        "upper": 0.828193499622071,
+        "direction": "unresolved",
+        "floorDifference": -0.013076341647770232
+      }
+    },
+    {
+      "omitted": "FO12",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.10370370370370369,
+          "upper": 0.9386243386243386,
+          "coverage": 0.16507936507936516
+        }
+      },
+      "difference": {
+        "lower": -0.8352985638699923,
+        "upper": 0.8408919123204837,
+        "direction": "unresolved",
+        "floorDifference": -0.00037792894935750887
+      }
+    },
+    {
+      "omitted": "FO13",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11322751322751322,
+          "upper": 0.9449735449735449,
+          "coverage": 0.16825396825396832
+        }
+      },
+      "difference": {
+        "lower": -0.8416477702191987,
+        "upper": 0.8313681027966742,
+        "direction": "unresolved",
+        "floorDifference": -0.00990173847316704
+      }
+    },
+    {
+      "omitted": "FO14",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11005291005291004,
+          "upper": 0.9449735449735449,
+          "coverage": 0.16507936507936516
+        }
+      },
+      "difference": {
+        "lower": -0.8416477702191987,
+        "upper": 0.8345427059712773,
+        "direction": "unresolved",
+        "floorDifference": -0.006727135298563863
+      }
+    },
+    {
+      "omitted": "FO15",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11322751322751322,
+          "upper": 0.9417989417989417,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8384731670445955,
+        "upper": 0.8313681027966742,
+        "direction": "unresolved",
+        "floorDifference": -0.00990173847316704
+      }
+    },
+    {
+      "omitted": "FO16",
+      "game": "fo",
+      "games": {
+        "cp": {
+          "lower": 0.10332577475434618,
+          "upper": 0.9445956160241874,
+          "coverage": 0.15873015873015883
+        },
+        "fo": {
+          "lower": 0.11322751322751322,
+          "upper": 0.9417989417989417,
+          "coverage": 0.17142857142857149
+        }
+      },
+      "difference": {
+        "lower": -0.8384731670445955,
+        "upper": 0.8313681027966742,
+        "direction": "unresolved",
+        "floorDifference": -0.00990173847316704
+      }
+    }
+  ]
+}

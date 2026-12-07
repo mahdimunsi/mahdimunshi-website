@@ -1,0 +1,744 @@
+[
+  {
+    "id": "CP-Q01",
+    "name": "The Nomad",
+    "group": "Lifepath introductions",
+    "sources": [
+      "CP-S01",
+      "CP-S02",
+      "CP-S04",
+      "CP-S05"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q02",
+    "name": "The Streetkid",
+    "group": "Lifepath introductions",
+    "sources": [
+      "CP-S01",
+      "CP-S02",
+      "CP-S04",
+      "CP-S05"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q03",
+    "name": "The Corpo-Rat",
+    "group": "Lifepath introductions",
+    "sources": [
+      "CP-S01",
+      "CP-S02",
+      "CP-S04",
+      "CP-S05"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q04",
+    "name": "Practice Makes Perfect",
+    "group": "Optional tutorial",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q05",
+    "name": "The Rescue",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q06",
+    "name": "The Ripperdoc",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q07",
+    "name": "The Ride",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP-Q08",
+    "name": "The Pickup",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP02",
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP-Q09",
+    "name": "The Information",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q10",
+    "name": "The Heist",
+    "group": "Opening contracts",
+    "sources": [
+      "CP-S03",
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP03",
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP-Q11",
+    "name": "Love Like Fire",
+    "group": "Interlude",
+    "sources": [
+      "CP-S04",
+      "CP-S05"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q12",
+    "name": "Playing for Time",
+    "group": "Act 2 frame and recurring interludes",
+    "sources": [
+      "CP-S04",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q13",
+    "name": "Tapeworm",
+    "group": "Act 2 frame and recurring interludes",
+    "sources": [
+      "CP-S04",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q14",
+    "name": "Automatic Love",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP05",
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP-Q15",
+    "name": "The Space in Between",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q16",
+    "name": "Disasterpiece",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q17",
+    "name": "Double Life",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q18",
+    "name": "M’ap Tann Pèlen",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q19",
+    "name": "I Walk the Line",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP-Q20",
+    "name": "Transmission",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP-Q21",
+    "name": "Never Fade Away",
+    "group": "Evelyn and Pacifica investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S18",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q22",
+    "name": "Ghost Town",
+    "group": "Hellman investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP-Q23",
+    "name": "Lightning Breaks",
+    "group": "Hellman investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q24",
+    "name": "Life During Wartime",
+    "group": "Hellman investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q25",
+    "name": "Down on the Street",
+    "group": "Takemura investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q26",
+    "name": "Gimme Danger",
+    "group": "Takemura investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP-Q27",
+    "name": "Play It Safe",
+    "group": "Takemura investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP-Q28",
+    "name": "Search and Destroy",
+    "group": "Takemura investigation",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP-Q29",
+    "name": "Nocturne Op55N1",
+    "group": "Final route selection",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP13",
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP-Q30",
+    "name": "Last Caress",
+    "group": "Arasaka finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q31",
+    "name": "Totalimmortal",
+    "group": "Arasaka finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q32",
+    "name": "We Gotta Live Together",
+    "group": "Aldecaldos finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q33",
+    "name": "Forward to Death",
+    "group": "Aldecaldos finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q34",
+    "name": "Belly of the Beast",
+    "group": "Aldecaldos finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q35",
+    "name": "For Whom the Bell Tolls",
+    "group": "Rogue finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q36",
+    "name": "Knockin’ on Heaven’s Door",
+    "group": "Rogue finale",
+    "sources": [
+      "CP-S04",
+      "CP-S05",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q37",
+    "name": "(Don’t Fear) The Reaper",
+    "group": "Solo finale",
+    "sources": [
+      "CP-S25",
+      "CP-S27",
+      "CP-S32"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q38",
+    "name": "Changes",
+    "group": "Mikoshi decision",
+    "sources": [
+      "CP-S04",
+      "CP-S21",
+      "CP-S22"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP-Q39",
+    "name": "Where Is My Mind?",
+    "group": "Epilogues",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S31"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP-Q40",
+    "name": "All Along the Watchtower",
+    "group": "Epilogues",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q41",
+    "name": "Path of Glory",
+    "group": "Epilogues",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q42",
+    "name": "New Dawn Fades",
+    "group": "Epilogues",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S31"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q43",
+    "name": "Lifepath selection",
+    "group": "Creation interface outside the journal",
+    "sources": [
+      "CP-S01",
+      "CP-S02",
+      "CP-S03"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP-Q44",
+    "name": "Heroes",
+    "group": "Selected optional jobs: after the heist",
+    "sources": [
+      "CP-S04",
+      "CP-S11",
+      "CP-S12",
+      "CP-S37"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q45",
+    "name": "Second Conflict",
+    "group": "Selected optional jobs: Maelstrom",
+    "sources": [
+      "CP-S04",
+      "CP-S06",
+      "CP-S07"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q46",
+    "name": "Both Sides, Now",
+    "group": "Selected optional jobs: Judy",
+    "sources": [
+      "CP-S04",
+      "CP-S23",
+      "CP-S33",
+      "CP-S38"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q47",
+    "name": "Ex-Factor",
+    "group": "Selected optional jobs: Judy",
+    "sources": [
+      "CP-S04",
+      "CP-S23",
+      "CP-S33",
+      "CP-S38"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q48",
+    "name": "Talkin’ ’Bout a Revolution",
+    "group": "Selected optional jobs: Judy",
+    "sources": [
+      "CP-S04",
+      "CP-S23",
+      "CP-S33",
+      "CP-S38"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q49",
+    "name": "Pisces",
+    "group": "Selected optional jobs: Judy",
+    "sources": [
+      "CP-S04",
+      "CP-S23",
+      "CP-S33",
+      "CP-S38"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP-Q50",
+    "name": "Pyramid Song",
+    "group": "Selected optional jobs: Judy",
+    "sources": [
+      "CP-S04",
+      "CP-S23",
+      "CP-S33",
+      "CP-S38"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q51",
+    "name": "Riders on the Storm",
+    "group": "Selected optional jobs: Panam",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S23",
+      "CP-S24"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q52",
+    "name": "With a Little Help from My Friends",
+    "group": "Selected optional jobs: Panam",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S23",
+      "CP-S24"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP-Q53",
+    "name": "Queen of the Highway",
+    "group": "Selected optional jobs: Panam",
+    "sources": [
+      "CP-S21",
+      "CP-S22",
+      "CP-S23",
+      "CP-S24"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q54",
+    "name": "Chippin’ In",
+    "group": "Selected optional jobs: Johnny and Rogue",
+    "sources": [
+      "CP-S23",
+      "CP-S25",
+      "CP-S26",
+      "CP-S40"
+    ],
+    "coverage": "coded",
+    "decisionIds": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP-Q55",
+    "name": "Blistering Love",
+    "group": "Selected optional jobs: Johnny and Rogue",
+    "sources": [
+      "CP-S23",
+      "CP-S25",
+      "CP-S26",
+      "CP-S40"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  },
+  {
+    "id": "CP-Q56",
+    "name": "Following the River",
+    "group": "Selected optional jobs: River",
+    "sources": [
+      "CP-S04",
+      "CP-S43"
+    ],
+    "coverage": "indexed",
+    "decisionIds": []
+  }
+]

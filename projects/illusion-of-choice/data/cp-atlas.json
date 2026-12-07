@@ -1,0 +1,919 @@
+{
+  "start": "CP-A-start",
+  "initial": {},
+  "scope": "Selected base-game route from V’s background to the rooftop and endgame, with compressed investigations and two documented oilfield conversations. Optional threads can be played in other orders. The simulator follows successful raids and separates two Arasaka contract variants.",
+  "flags": {
+    "background": "Recorded background; influences dialogue outside the terminal reachability model.",
+    "aldecaldosReady": "Withheld the convoy plan from Saul and completed the later Queen of the Highway job.",
+    "takemuraAlive": "Rescued Takemura during Search and Destroy.",
+    "soloOffer": "Used the documented qualifying sequence at the oil fields. The rooftop action includes the waiting condition.",
+    "rogueReady": "Completed Blistering Love in the presented route.",
+    "raid": "Final plan selected; remembered when routes converge on the same epilogue."
+  },
+  "nodes": [
+    {
+      "id": "CP-A-start",
+      "label": "Choose a lifepath",
+      "kind": "decision",
+      "detail": "V is about to become a Night City mercenary. Choose the background you want to carry into the city.",
+      "tags": [
+        "V",
+        "Jackie Welles",
+        "identity"
+      ],
+      "decision": "CP01"
+    },
+    {
+      "id": "CP-A-nomad",
+      "label": "The Nomad",
+      "kind": "scene",
+      "detail": "A former member of a nomad clan takes a smuggling job with Jackie on the way into Night City.",
+      "tags": [
+        "V",
+        "Jackie Welles",
+        "Nomad"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-streetkid",
+      "label": "The Streetkid",
+      "kind": "scene",
+      "detail": "A local job to steal a car puts V and Jackie in the same place. They leave the encounter as future partners.",
+      "tags": [
+        "V",
+        "Jackie Welles",
+        "Streetkid"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-corpo",
+      "label": "The Corpo-Rat",
+      "kind": "scene",
+      "detail": "V loses a job at Arasaka. Jackie, already a friend in this version, helps V find a footing outside corporate life.",
+      "tags": [
+        "V",
+        "Jackie Welles",
+        "Arasaka",
+        "Corpo"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-rescue",
+      "label": "The Rescue",
+      "kind": "scene",
+      "detail": "Six months later, V and Jackie work together to rescue Sandra Dorsett. The three origin routes have met. Their later dialogue can still recognise V’s background.",
+      "tags": [
+        "Jackie Welles",
+        "Sandra Dorsett",
+        "convergence"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-camp",
+      "label": "Panam’s plan",
+      "kind": "decision",
+      "detail": "After the heist and the Hellman investigation, this run assumes V has helped rescue Saul in Riders on the Storm. Panam now plans a convoy job without his approval. In the full game, several middle chapters can be interleaved.",
+      "tags": [
+        "Panam Palmer",
+        "Saul Bright",
+        "Aldecaldos",
+        "lockout"
+      ],
+      "decision": "CP11"
+    },
+    {
+      "id": "CP-A-queen",
+      "label": "Queen of the Highway",
+      "kind": "scene",
+      "detail": "V kept Panam’s confidence and went through with the operation. In this continuation V also finishes her last side job, making a future call for the clan’s help possible.",
+      "tags": [
+        "Panam Palmer",
+        "Aldecaldos",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-saul",
+      "label": "Saul hears the plan",
+      "kind": "scene",
+      "detail": "Panam breaks contact after V tells Saul. Her remaining quest and the Aldecaldos finale fall out of this run.",
+      "tags": [
+        "Panam Palmer",
+        "Saul Bright",
+        "Aldecaldos",
+        "lockout"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-ambush",
+      "label": "Search and Destroy",
+      "kind": "decision",
+      "detail": "During a raid V falls to a lower floor. The objective points out of the building. Checking upstairs reveals an opportunity to help Takemura.",
+      "tags": [
+        "Goro Takemura",
+        "Arasaka",
+        "hidden"
+      ],
+      "decision": "CP10"
+    },
+    {
+      "id": "CP-A-together",
+      "label": "Escape with Takemura",
+      "kind": "scene",
+      "detail": "V goes back, finds Takemura and gets him out. The two separate after the escape.",
+      "tags": [
+        "Goro Takemura",
+        "hidden"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-alone",
+      "label": "Escape alone",
+      "kind": "scene",
+      "detail": "V takes the indicated exit without reaching Takemura. Later, another representative can still make Arasaka’s offer.",
+      "tags": [
+        "Goro Takemura",
+        "Anders Hellman",
+        "Arasaka"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-before",
+      "label": "Before meeting Hanako",
+      "kind": "decision",
+      "detail": "The required investigations and Tapeworm are complete in this condensed run. V can follow Johnny’s optional business before meeting Hanako, or carry on to the finale immediately.",
+      "tags": [
+        "Hanako Arasaka",
+        "Johnny Silverhand",
+        "Rogue Amendiares",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-oil",
+      "label": "Chippin’ In",
+      "kind": "decision",
+      "detail": "At the oil fields, V and Johnny discuss the harm he has done. The two documented conversations here both allow Rogue’s date. Only one also prepares Johnny’s solo proposal.",
+      "tags": [
+        "Johnny Silverhand",
+        "Rogue Amendiares",
+        "hidden"
+      ],
+      "decision": "CP12"
+    },
+    {
+      "id": "CP-A-date",
+      "label": "Blistering Love",
+      "kind": "scene",
+      "detail": "V contacts Rogue and sees the date through in this run. Rogue is now a possible ally for the finale. The earlier oilfield exchange is still recorded.",
+      "tags": [
+        "Johnny Silverhand",
+        "Rogue Amendiares",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-roof",
+      "label": "Nocturne Op55N1",
+      "kind": "decision",
+      "detail": "After meeting Hanako at Embers, V talks with Johnny on a roof. Past alliances determine which plans appear. The solo proposal additionally takes a pause at the qualifying rooftop prompt.",
+      "tags": [
+        "V",
+        "Hanako Arasaka",
+        "Panam Palmer",
+        "Rogue Amendiares",
+        "Johnny Silverhand",
+        "conditional",
+        "ending"
+      ],
+      "decision": "CP13"
+    },
+    {
+      "id": "CP-A-corp",
+      "label": "Hanako’s route",
+      "kind": "scene",
+      "detail": "Arasaka takes V through Last Caress and Totalimmortal to its orbital facility. The person who brings the contract depends on the hotel rescue.",
+      "tags": [
+        "Arasaka",
+        "Goro Takemura",
+        "Anders Hellman"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-visitor-t",
+      "label": "Takemura at the station",
+      "kind": "scene",
+      "detail": "Takemura survived the hotel ambush. He now brings V the corporation’s contract.",
+      "tags": [
+        "Goro Takemura",
+        "Arasaka",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-visitor-h",
+      "label": "Hellman at the station",
+      "kind": "scene",
+      "detail": "With Takemura dead, Anders Hellman brings V the same offer.",
+      "tags": [
+        "Anders Hellman",
+        "Arasaka",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-contract",
+      "label": "Where Is My Mind?",
+      "kind": "decision",
+      "detail": "Arasaka offers to store V’s mind digitally. V can entrust their future to the company or return to Earth.",
+      "tags": [
+        "V",
+        "Arasaka",
+        "ending"
+      ],
+      "decision": "CP15"
+    },
+    {
+      "id": "CP-A-devil-s",
+      "label": "The Devil · sign",
+      "kind": "ending",
+      "detail": "V accepts digital storage with Arasaka. This is one of two coded dispositions in the same named ending family.",
+      "tags": [
+        "V",
+        "Arasaka",
+        "The Devil"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-devil-r",
+      "label": "The Devil · return",
+      "kind": "ending",
+      "detail": "V declines the contract and prepares to return to Earth. The named ending is still The Devil.",
+      "tags": [
+        "V",
+        "Arasaka",
+        "The Devil"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-clan",
+      "label": "Aldecaldos raid",
+      "kind": "scene",
+      "detail": "The clan helps V enter Arasaka Tower. Saul dies during the assault. Reaching Mikoshi in this thread assumes the raid succeeds.",
+      "tags": [
+        "Panam Palmer",
+        "Saul Bright",
+        "Aldecaldos"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-miko-a",
+      "label": "Mikoshi with the Aldecaldos",
+      "kind": "decision",
+      "detail": "V has reached the repository with the clan’s help. Choosing who takes the body now determines which epilogue this route reaches.",
+      "tags": [
+        "V",
+        "Johnny Silverhand",
+        "Panam Palmer",
+        "Aldecaldos",
+        "conditional"
+      ],
+      "decision": "CP14"
+    },
+    {
+      "id": "CP-A-rogue",
+      "label": "Rogue’s raid",
+      "kind": "scene",
+      "detail": "Johnny leads the assault with Rogue. She dies before the party reaches Mikoshi.",
+      "tags": [
+        "Rogue Amendiares",
+        "Johnny Silverhand"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-solo",
+      "label": "The solo raid",
+      "kind": "scene",
+      "detail": "V and Johnny go in without recruiting the other allies. This thread follows a successful run. A failed solo attempt can also go straight to credits.",
+      "tags": [
+        "V",
+        "Johnny Silverhand",
+        "hidden"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-miko-b",
+      "label": "Mikoshi after Rogue or solo",
+      "kind": "decision",
+      "detail": "After either successful assault, V can return to the body or give it to Johnny. The avatar and dialogue viewpoint differ between these routes.",
+      "tags": [
+        "V",
+        "Johnny Silverhand",
+        "Rogue Amendiares",
+        "conditional"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-star",
+      "label": "The Star",
+      "kind": "ending",
+      "detail": "V returns to the body and leaves Night City with the Aldecaldos in All Along the Watchtower.",
+      "tags": [
+        "V",
+        "Panam Palmer",
+        "Aldecaldos",
+        "The Star"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-sun",
+      "label": "The Sun",
+      "kind": "ending",
+      "detail": "V returns to the body and appears in Path of Glory. Rogue’s fate still depends on the route used to reach Mikoshi.",
+      "tags": [
+        "V",
+        "Rogue Amendiares",
+        "The Sun"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-temp",
+      "label": "Temperance",
+      "kind": "ending",
+      "detail": "Johnny keeps V’s body and leaves Night City in New Dawn Fades. The raids that can reach this epilogue differ in the allies they cost.",
+      "tags": [
+        "V",
+        "Johnny Silverhand",
+        "Temperance"
+      ],
+      "decision": null
+    },
+    {
+      "id": "CP-A-least",
+      "label": "Path of Least Resistance",
+      "kind": "ending",
+      "detail": "V declines to bring the conflict to Arasaka and dies on the roof. The credits begin without an assault or a Mikoshi decision.",
+      "tags": [
+        "V",
+        "Johnny Silverhand",
+        "Path of Least Resistance"
+      ],
+      "decision": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "CP-A-start",
+      "to": "CP-A-nomad",
+      "label": "Start as a Nomad",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "background": "Nomad"
+      },
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-start",
+      "to": "CP-A-streetkid",
+      "label": "Start as a Streetkid",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "background": "Streetkid"
+      },
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-start",
+      "to": "CP-A-corpo",
+      "label": "Start as a Corpo",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "background": "Corpo"
+      },
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-nomad",
+      "to": "CP-A-rescue",
+      "label": "Take the rescue contract",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S03",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-streetkid",
+      "to": "CP-A-rescue",
+      "label": "Take the rescue contract",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S03",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-corpo",
+      "to": "CP-A-rescue",
+      "label": "Take the rescue contract",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S01",
+        "CP-S02",
+        "CP-S03",
+        "CP-S04"
+      ]
+    },
+    {
+      "from": "CP-A-rescue",
+      "to": "CP-A-camp",
+      "label": "Continue to Panam’s convoy plan",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S04",
+        "CP-S21",
+        "CP-S23",
+        "CP-S24"
+      ]
+    },
+    {
+      "from": "CP-A-camp",
+      "to": "CP-A-queen",
+      "label": "Keep the plan private and help",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S23",
+        "CP-S24",
+        "CP-S41"
+      ]
+    },
+    {
+      "from": "CP-A-camp",
+      "to": "CP-A-saul",
+      "label": "Disclose the plan to Saul",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "aldecaldosReady": false
+      },
+      "sources": [
+        "CP-S23",
+        "CP-S24"
+      ]
+    },
+    {
+      "from": "CP-A-queen",
+      "to": "CP-A-ambush",
+      "label": "Finish Queen of the Highway; follow Takemura’s thread",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "aldecaldosReady": true
+      },
+      "sources": [
+        "CP-S04",
+        "CP-S21",
+        "CP-S23",
+        "CP-S41"
+      ]
+    },
+    {
+      "from": "CP-A-saul",
+      "to": "CP-A-ambush",
+      "label": "Follow Takemura’s investigation",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S04",
+        "CP-S20",
+        "CP-S24"
+      ]
+    },
+    {
+      "from": "CP-A-ambush",
+      "to": "CP-A-together",
+      "label": "Go back upstairs",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "takemuraAlive": true
+      },
+      "sources": [
+        "CP-S20",
+        "CP-S21"
+      ]
+    },
+    {
+      "from": "CP-A-ambush",
+      "to": "CP-A-alone",
+      "label": "Take the marked exit",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "takemuraAlive": false
+      },
+      "sources": [
+        "CP-S20",
+        "CP-S21"
+      ]
+    },
+    {
+      "from": "CP-A-together",
+      "to": "CP-A-before",
+      "label": "Finish the remaining investigations",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S04",
+        "CP-S20",
+        "CP-S25"
+      ]
+    },
+    {
+      "from": "CP-A-alone",
+      "to": "CP-A-before",
+      "label": "Finish the remaining investigations",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S04",
+        "CP-S20",
+        "CP-S25"
+      ]
+    },
+    {
+      "from": "CP-A-before",
+      "to": "CP-A-oil",
+      "label": "Follow Johnny to the oil fields",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S25",
+        "CP-S26",
+        "CP-S40"
+      ]
+    },
+    {
+      "from": "CP-A-before",
+      "to": "CP-A-roof",
+      "label": "Head for Embers without Johnny’s side jobs",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "rogueReady": false,
+        "soloOffer": false
+      },
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S25"
+      ]
+    },
+    {
+      "from": "CP-A-oil",
+      "to": "CP-A-date",
+      "label": "Challenge Johnny and offer a last chance",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "soloOffer": true
+      },
+      "sources": [
+        "CP-S25",
+        "CP-S26",
+        "CP-S32",
+        "CP-S46"
+      ]
+    },
+    {
+      "from": "CP-A-oil",
+      "to": "CP-A-date",
+      "label": "Acknowledge shared progress and invite Rogue",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "soloOffer": false
+      },
+      "sources": [
+        "CP-S26",
+        "CP-S46"
+      ]
+    },
+    {
+      "from": "CP-A-date",
+      "to": "CP-A-roof",
+      "label": "Complete the date and meet Hanako",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "rogueReady": true
+      },
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S26"
+      ]
+    },
+    {
+      "from": "CP-A-roof",
+      "to": "CP-A-corp",
+      "label": "Take Hanako’s offer",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "raid": "Arasaka"
+      },
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S27"
+      ]
+    },
+    {
+      "from": "CP-A-roof",
+      "to": "CP-A-clan",
+      "label": "Ask Panam for help",
+      "kind": "conditional",
+      "requires": {
+        "aldecaldosReady": true
+      },
+      "sets": {
+        "raid": "Aldecaldos"
+      },
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S24"
+      ]
+    },
+    {
+      "from": "CP-A-roof",
+      "to": "CP-A-rogue",
+      "label": "Ask Rogue to go with Johnny",
+      "kind": "conditional",
+      "requires": {
+        "rogueReady": true
+      },
+      "sets": {
+        "raid": "Rogue"
+      },
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S27"
+      ]
+    },
+    {
+      "from": "CP-A-roof",
+      "to": "CP-A-solo",
+      "label": "Wait for Johnny’s solo proposal and accept",
+      "kind": "conditional",
+      "requires": {
+        "soloOffer": true
+      },
+      "sets": {
+        "raid": "Solo"
+      },
+      "sources": [
+        "CP-S25",
+        "CP-S26",
+        "CP-S32"
+      ]
+    },
+    {
+      "from": "CP-A-roof",
+      "to": "CP-A-least",
+      "label": "End the fight on the rooftop",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "raid": "None"
+      },
+      "sources": [
+        "CP-S22",
+        "CP-S27"
+      ]
+    },
+    {
+      "from": "CP-A-corp",
+      "to": "CP-A-visitor-t",
+      "label": "Meet Takemura on the station",
+      "kind": "conditional",
+      "requires": {
+        "takemuraAlive": true
+      },
+      "sets": {},
+      "sources": [
+        "CP-S20",
+        "CP-S21"
+      ]
+    },
+    {
+      "from": "CP-A-corp",
+      "to": "CP-A-visitor-h",
+      "label": "Meet Hellman on the station",
+      "kind": "conditional",
+      "requires": {
+        "takemuraAlive": false
+      },
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-visitor-t",
+      "to": "CP-A-contract",
+      "label": "Consider the contract",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21"
+      ]
+    },
+    {
+      "from": "CP-A-visitor-h",
+      "to": "CP-A-contract",
+      "label": "Consider the contract",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-contract",
+      "to": "CP-A-devil-s",
+      "label": "Sign",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-contract",
+      "to": "CP-A-devil-r",
+      "label": "Return to Earth",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-clan",
+      "to": "CP-A-miko-a",
+      "label": "Complete the raid and enter Mikoshi",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-miko-a",
+      "to": "CP-A-star",
+      "label": "V takes the body",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-miko-a",
+      "to": "CP-A-temp",
+      "label": "Johnny takes the body",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22"
+      ]
+    },
+    {
+      "from": "CP-A-rogue",
+      "to": "CP-A-miko-b",
+      "label": "Reach Mikoshi with Johnny in control",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S47"
+      ]
+    },
+    {
+      "from": "CP-A-solo",
+      "to": "CP-A-miko-b",
+      "label": "Reach Mikoshi on the successful solo route",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S22",
+        "CP-S25",
+        "CP-S32",
+        "CP-S47"
+      ]
+    },
+    {
+      "from": "CP-A-miko-b",
+      "to": "CP-A-sun",
+      "label": "V takes the body",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S27",
+        "CP-S47"
+      ]
+    },
+    {
+      "from": "CP-A-miko-b",
+      "to": "CP-A-temp",
+      "label": "Johnny takes the body",
+      "kind": "choice",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "CP-S21",
+        "CP-S22",
+        "CP-S27",
+        "CP-S47"
+      ]
+    }
+  ]
+}

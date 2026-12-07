@@ -1,0 +1,54 @@
+# Fallout 4 case notes
+
+The journalist, scientist, militia leader and synths in these cases live in the Commonwealth, the game's fictional region around Boston. A synth is an artificial person. The Institute makes synths, the Railroad helps escapees, the Brotherhood of Steel campaigns against technology it regards as dangerous, and the Minutemen organize local settlements. A player can have dealings with several groups in one run. This matters when comparing a first introduction, an engineering partnership and a final faction commitment. [Bethesda game overview](https://fallout.bethesda.net/en/games/fallout-4) · [Faction progression](https://www.gamepressure.com/fallout4/endings-and-branching-of-main-quests/z57fb6)
+
+## What was coded
+
+The decision file contains 16 comparisons in 13 named quests, covering 34 alternatives and 20 unordered pairs within decisions. The 57 observation records each specify one question, dimension, horizon and source list. Three cases take place during the opening investigation, four during the search for the Institute, and nine in faction campaigns. Phase labels describe campaign position. Players can advance several quest lines in parallel.
+
+| Case | Decision unit | Boundary of the comparison |
+|---|---|---|
+| FO01 | Response to the Vault-Tec offer | Two replies on one dialogue wheel. Both histories continue through registration. |
+| FO02 | Darla at the exit from Vault 114 | Successful persuasion and timely departure compared with a fight in which she dies. |
+| FO03 | Hear Kellogg's account or interrupt the meeting | Preserve access to the terminal and finish the confrontation in both histories. |
+| FO04 | Relay construction partner | All three partners are eligible in the starting history. |
+| FO05 | Father's first invitation | Follow through on the decision to stay or leave. Temporary hesitation has a different meaning. |
+| FO06 | Fate of the Bunker Hill fugitives | Apply the same resolution to all four. Their fates and the later debrief have separate observations. |
+| FO07 | Report a failed recovery | Begin after the fugitives were released. Complete a dialogue path ending in continued cooperation or expulsion. |
+| FO08 | Danse outside the bunker | Both alternatives start while Danse is alive. A successful defense and subsequent invitation are explicit conditions. |
+| FO09 | Transport to Mass Fusion | The relevant faction break occurs when the player confirms travel. Ending observations also require continued loyalty. |
+| FO10 | Minutemen standoff over Wallace | The militia is present. Both the diplomatic and defection branches are feasible in this history. |
+| FO11 | Tone of the Institute address | Compare two coherent deliveries. The archive groups several individual phrasing prompts. |
+| FO12 | The Institute's order against the Railroad | Railroad infiltration and living leadership are required. The future observations follow a declared allegiance policy. |
+| FO13 | Issue the evacuation order | Minutemen final mission. The later settlement opportunity has additional eligibility conditions. |
+| FO14 | Bring the child out | Minutemen final mission. Sturges controls this evacuation. |
+| FO15 | Seek Mama Murphy's vision before hunting the courser | The correct vision must be available. Each history uses the resulting dialogue opportunities. |
+| FO16 | Release K1-98 before leaving | The door can remain locked at the first departure. Later return and rescue lie outside this comparison. |
+
+Two entries that share a quest sometimes address a different question. At Bunker Hill, a rescue leads to a consistently located debrief. The debrief still lets the protagonist break with the Institute. At the end of the Minutemen campaign, warning an entire facility and taking one child out are independent decisions. Grouping these into one “quest with consequences” would conceal both distinctions. [Bunker Hill walkthrough](https://www.gamepressure.com/fallout4/the-battle-of-bunker-hill/z182cd) · [Minutemen finale](https://primagames.com/eguides/fallout-4-eguide/data/the-minutemen-quests/the-nuclear-option-the-minutemen)
+
+## Quest index and evidence
+
+The inventory has 58 entries across the opening investigation, search for the Institute and four faction strands. It includes named quests from the common campaign, faction quests leading to resolutions, paths after expulsion and several relevant optional or post-ending quests. Thirteen entries have at least one decision whose primary quest name matches that record. An indexed-only quest may supply a prerequisite, alternative or connecting event. For example, FO09 includes the Brotherhood's Spoils of War under a comparison filed at Mass Fusion. The Sight supplies FO15. The order of rows is a catalogue grouping and does not encode mandatory sequence. [Prima quest table](https://primagames.com/eguides/fallout-4-eguide/data/quests-a-big-table) · [Gamepressure quest index](https://www.gamepressure.com/fallout4/list-of-all-quests/z9113a3)
+
+The two guides use different taxonomies. Prima lists Shattered separately within its main quest inventory. The community quest documentation identifies it as an unmarked sequence inside Dangerous Minds. The inventory preserves the name once and treats it as part of the parent story for interpretation. Gamepressure classes Boston After Dark among major Railroad quests. Prima classes it differently. Separate rows distinguish the three faction variants of The Nuclear Option. A faction-specific resolution is the ending unit, so four named faction resolutions can share two families of ending cinematic. [Dangerous Minds quest stages](https://fallout.fandom.com/wiki/Dangerous_Minds) · [Ending variants](https://fallout.fandom.com/wiki/Fallout_4_endings)
+
+The source register contains 44 entries, with stable IDs, URLs, source type, a page locator and a claim-level summary. It includes one developer/publisher overview for contextual metadata. The decision coding comes from published walkthroughs, community quest references and community-hosted transcriptions. “Cross-checked” records use multiple sources for the case. Each observation cites the subset that documents that particular claim. Some observations have a single supporting account. Source agreement does not establish independent observation by separate players. All material was reviewed on 7 December 2026 Helsinki time. No playthrough, save inspection, script extraction, build-specific replication or inter-coder agreement measurement was conducted for this release.
+
+## Reachable state in the atlas
+
+The playable thread starts with eligible construction partners and a prior Railroad membership. It fixes a first Institute visit where the protagonist scans the network, accepts the invitation and later works through Synth Retention. Anyone exploring refusal at the invitation can open FO05 in the decision catalogue. Sturges can receive the scan from a player who used another builder. The Railroad can also recruit an operative for infiltration after another group built the relay, given the appropriate membership and access. [Inside Job](https://fallout.fandom.com/wiki/Inside_Job) · [Starting Underground Undercover](https://www.supercheats.com/fallout-4/walkthrough/underground-undercover)
+
+After Bunker Hill, compatible histories lead to either continued Institute cooperation or expulsion. Two later histories are offered to illustrate different conflicts. One advances the ordinary Brotherhood sequence, including Tactical Thinking, while keeping the Institute transport open. Railroad leadership is already gone in that case. The other keeps the Railroad operative's cover, takes the Institute relay and reaches the order against Desdemona. Treat these choices of history as jumps over documented quests. They do not appear together on a single in-game dialogue wheel. [Tactical Thinking](https://www.gamepressure.com/fallout4/tactical-thinking/zd8230) · [Mass Fusion](https://fallout.fandom.com/wiki/Mass_Fusion_(quest)) · [Underground Undercover](https://primagames.com/eguides/fallout-4-eguide/data/the-railroad-quests/underground-undercover)
+
+The first of those histories brings both transports into one building. The graph remembers which faction brought the protagonist there. The second includes the warning to Desdemona about Father's order and mentions a **separate** warning involving a Brotherhood attack. The Minutemen branch reaches its finale after expulsion, delivery of the scan, settlement work and defense of the Castle. On that route the evacuation order changes eligibility for a later random assignment. The game can still withhold the assignment in an eligible run. [Spoils of War](https://primagames.com/eguides/fallout-4-eguide/data/brotherhood-of-steel-quests/spoils-of-war) · [Refugee quest conditions](https://www.gamepressure.com/fallout4/other-minutemen-quests/z78366)
+
+Enumerating the documented guards from a fresh start reached every one of the 31 nodes and 39 transitions. The 48 complete traces reach all four coded faction endings. The Minutemen traces include each combination of issuing or withholding the warning and rescuing or leaving the child. These trace counts describe this graph's authored granularity. Doubling a harmless opening reply would change path counts without adding another reachable ending.
+
+## Limits and next research decisions
+
+The late-game sample intentionally overrepresents irreversible faction commitments. Its 13 explicit, two implicit and one hidden opportunities cannot estimate the prevalence of hidden choices in Fallout 4. FO09 and FO12 include explicit follow-on policies for terminal observations. A comparison focused on direct effects could omit those cells or rerun the analysis without the two bundled cases. FO11 groups several lines into two performances of one address. Measuring each line separately would change the relative weight given to expression.
+
+World state is documented at named checkpoints. A surviving NPC can later die or become unavailable through another action. No survival probability, elapsed in-game time or player belief was estimated. FO13–14 only describe the Minutemen route. In particular, different people handle the child during other factions' finales. Most radiant quests, settlement management, romances, companion-affinity changes, combat styles, alternate quest orders, mixed resolutions for individual fugitives, exploits, mods, Creation Club content and add-ons are outside the data.
+
+For replication, begin with matched saves before FO08, FO09, FO12 and FO13. Record the platform and game build, faction standing and active quests, replay each branch, capture its stage transitions and preserve a separate save at the final checkpoint. Start a second pass with mundane midgame conversations to reduce the present tilt toward faction lockouts. Assign each claimed checkpoint to a second coder before examining any comparative rank.

@@ -1,0 +1,8327 @@
+[
+  {
+    "id": "CP01",
+    "game": "cp",
+    "lower": 0.14285714285714285,
+    "upper": 0.9523809523809523,
+    "coverage": 0.19047619047619047,
+    "pairs": 3,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP02",
+    "game": "cp",
+    "lower": 0.14285714285714285,
+    "upper": 0.9523809523809523,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.2857142857142857,
+        "upper": 0.8571428571428571,
+        "coverage": 0.4285714285714286
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP03",
+    "game": "cp",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.7142857142857143,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP04",
+    "game": "cp",
+    "lower": 0.1111111111111111,
+    "upper": 0.9682539682539681,
+    "coverage": 0.14285714285714302,
+    "pairs": 3,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.6666666666666666,
+          "upper": 0.6666666666666666,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.6666666666666666,
+          "upper": 0.6666666666666666,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.4444444444444444,
+        "upper": 0.7777777777777777,
+        "coverage": 0.6666666666666667
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.09523809523809523,
+        "upper": 0.9523809523809524,
+        "coverage": 0.1428571428571428
+      },
+      "end": {
+        "lower": 0.09523809523809523,
+        "upper": 0.9523809523809524,
+        "coverage": 0.1428571428571428
+      }
+    }
+  },
+  {
+    "id": "CP05",
+    "game": "cp",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP06",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP07",
+    "game": "cp",
+    "lower": 0.11904761904761904,
+    "upper": 0.9285714285714285,
+    "coverage": 0.19047619047619058,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.5,
+          "upper": 0.5,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.16666666666666666,
+        "upper": 0.8333333333333334,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "later": {
+        "lower": 0.35714285714285715,
+        "upper": 0.7857142857142857,
+        "coverage": 0.5714285714285714
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP08",
+    "game": "cp",
+    "lower": 0.14285714285714285,
+    "upper": 1.0,
+    "coverage": 0.1428571428571428,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.42857142857142855,
+        "upper": 1.0,
+        "coverage": 0.4285714285714286
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP09",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "coverage": 0.6666666666666666
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      }
+    }
+  },
+  {
+    "id": "CP10",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9047619047619047,
+    "coverage": 0.19047619047619058,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "coverage": 0.6666666666666666
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      }
+    }
+  },
+  {
+    "id": "CP11",
+    "game": "cp",
+    "lower": 0.19047619047619047,
+    "upper": 1.0,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "coverage": 0.6666666666666666
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      }
+    }
+  },
+  {
+    "id": "CP12",
+    "game": "cp",
+    "lower": 0.07142857142857142,
+    "upper": 0.8809523809523809,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.5,
+          "upper": 0.5,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.16666666666666666,
+        "upper": 0.5,
+        "coverage": 0.6666666666666666
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.07142857142857142,
+        "upper": 0.7857142857142857,
+        "coverage": 0.2857142857142857
+      }
+    }
+  },
+  {
+    "id": "CP13",
+    "game": "cp",
+    "lower": 0.15396825396825395,
+    "upper": 0.9634920634920634,
+    "coverage": 0.19047619047619058,
+    "pairs": 10,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 10,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.8333333333333334,
+          "upper": 0.8333333333333334,
+          "coverage": 1.0,
+          "knownPairs": 10,
+          "pairs": 10
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.7,
+          "upper": 0.7,
+          "coverage": 1.0,
+          "knownPairs": 10,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.7,
+          "upper": 0.7,
+          "coverage": 1.0,
+          "knownPairs": 10,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 10
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.2777777777777778,
+        "upper": 0.9444444444444445,
+        "coverage": 0.33333333333333326
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.2333333333333333,
+        "upper": 0.9,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.2333333333333333,
+        "upper": 0.9,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.19999999999999998,
+        "upper": 0.9142857142857144,
+        "coverage": 0.2857142857142856
+      },
+      "end": {
+        "lower": 0.11904761904761905,
+        "upper": 0.9761904761904762,
+        "coverage": 0.1428571428571429
+      }
+    }
+  },
+  {
+    "id": "CP14",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.2857142857142857,
+        "upper": 0.8571428571428571,
+        "coverage": 0.4285714285714286
+      }
+    }
+  },
+  {
+    "id": "CP15",
+    "game": "cp",
+    "lower": 0.047619047619047616,
+    "upper": 0.9523809523809523,
+    "coverage": 0.09523809523809534,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      }
+    }
+  },
+  {
+    "id": "CP16",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP17",
+    "game": "cp",
+    "lower": 0.14285714285714285,
+    "upper": 0.9523809523809523,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.42857142857142855,
+        "upper": 1.0,
+        "coverage": 0.4285714285714286
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP18",
+    "game": "cp",
+    "lower": 0.14285714285714285,
+    "upper": 0.9523809523809523,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.6666666666666666,
+        "upper": 1.0,
+        "coverage": 0.6666666666666666
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "later": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      }
+    }
+  },
+  {
+    "id": "CP19",
+    "game": "cp",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP20",
+    "game": "cp",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "CP21",
+    "game": "cp",
+    "lower": 0.047619047619047616,
+    "upper": 0.9523809523809523,
+    "coverage": 0.09523809523809534,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      }
+    }
+  },
+  {
+    "id": "FO01",
+    "game": "fo",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.7142857142857143,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO02",
+    "game": "fo",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO03",
+    "game": "fo",
+    "lower": 0.047619047619047616,
+    "upper": 0.8571428571428571,
+    "coverage": 0.19047619047619047,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.5714285714285714,
+        "coverage": 0.4285714285714286
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO04",
+    "game": "fo",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 3,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.7142857142857143,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO05",
+    "game": "fo",
+    "lower": 0.14285714285714285,
+    "upper": 1.0,
+    "coverage": 0.1428571428571428,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO06",
+    "game": "fo",
+    "lower": 0.07936507936507936,
+    "upper": 0.9365079365079365,
+    "coverage": 0.1428571428571428,
+    "pairs": 3,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.6666666666666666,
+          "upper": 0.6666666666666666,
+          "coverage": 1.0,
+          "knownPairs": 3,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 3
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.2222222222222222,
+        "upper": 0.8888888888888888,
+        "coverage": 0.33333333333333337
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.09523809523809523,
+        "upper": 0.8095238095238095,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO07",
+    "game": "fo",
+    "lower": 0.14285714285714285,
+    "upper": 1.0,
+    "coverage": 0.1428571428571428,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO08",
+    "game": "fo",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO09",
+    "game": "fo",
+    "lower": 0.23809523809523808,
+    "upper": 0.9523809523809523,
+    "coverage": 0.2857142857142858,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "world": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 0.8571428571428571,
+        "coverage": 0.2857142857142858
+      },
+      "end": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      }
+    }
+  },
+  {
+    "id": "FO10",
+    "game": "fo",
+    "lower": 0.14285714285714285,
+    "upper": 1.0,
+    "coverage": 0.1428571428571428,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO11",
+    "game": "fo",
+    "lower": 0.047619047619047616,
+    "upper": 0.9047619047619047,
+    "coverage": 0.14285714285714302,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      }
+    }
+  },
+  {
+    "id": "FO12",
+    "game": "fo",
+    "lower": 0.23809523809523808,
+    "upper": 1.0,
+    "coverage": 0.23809523809523814,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "world": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "end": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      }
+    }
+  },
+  {
+    "id": "FO13",
+    "game": "fo",
+    "lower": 0.09523809523809523,
+    "upper": 0.9047619047619047,
+    "coverage": 0.19047619047619058,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.14285714285714285,
+        "upper": 0.7142857142857143,
+        "coverage": 0.4285714285714286
+      }
+    }
+  },
+  {
+    "id": "FO14",
+    "game": "fo",
+    "lower": 0.14285714285714285,
+    "upper": 0.9047619047619047,
+    "coverage": 0.23809523809523814,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.14285714285714285,
+        "upper": 1.0,
+        "coverage": 0.1428571428571428
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "end": {
+        "lower": 0.2857142857142857,
+        "upper": 0.7142857142857143,
+        "coverage": 0.5714285714285714
+      }
+    }
+  },
+  {
+    "id": "FO15",
+    "game": "fo",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "coverage": 0.33333333333333337
+      },
+      "character": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "opportunity": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "later": {
+        "lower": 0.2857142857142857,
+        "upper": 0.8571428571428571,
+        "coverage": 0.4285714285714286
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  },
+  {
+    "id": "FO16",
+    "game": "fo",
+    "lower": 0.09523809523809523,
+    "upper": 0.9523809523809523,
+    "coverage": 0.1428571428571429,
+    "pairs": 1,
+    "cells": {
+      "route": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "ending": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "world": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "character": {
+        "now": {
+          "lower": 1.0,
+          "upper": 1.0,
+          "coverage": 1.0,
+          "knownPairs": 1,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "opportunity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "relationship": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      },
+      "identity": {
+        "now": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "later": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        },
+        "end": {
+          "lower": 0.0,
+          "upper": 1.0,
+          "coverage": 0.0,
+          "knownPairs": 0,
+          "pairs": 1
+        }
+      }
+    },
+    "byDimension": {
+      "route": {
+        "lower": 0.3333333333333333,
+        "upper": 0.6666666666666666,
+        "coverage": 0.6666666666666667
+      },
+      "ending": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "world": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "character": {
+        "lower": 0.3333333333333333,
+        "upper": 1.0,
+        "coverage": 0.33333333333333326
+      },
+      "opportunity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "relationship": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      },
+      "identity": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    },
+    "byHorizon": {
+      "now": {
+        "lower": 0.2857142857142857,
+        "upper": 1.0,
+        "coverage": 0.2857142857142857
+      },
+      "later": {
+        "lower": 0.0,
+        "upper": 0.8571428571428571,
+        "coverage": 0.1428571428571429
+      },
+      "end": {
+        "lower": 0.0,
+        "upper": 1.0,
+        "coverage": 0.0
+      }
+    }
+  }
+]

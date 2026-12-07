@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release verification · The Illusion of Choice</title><link rel="icon" href="../assets/branch.svg">
+<link rel="stylesheet" href="../style.css"></head><body>
+<a class="skip" href="#document">Skip to document</a>
+<nav class="reader-top" aria-label="Research navigation"><div class="wrap"><a href="../index.html#research">← Research desk</a><a href="../index.html#essay">The Illusion of Choice</a></div></nav>
+<main id="document" class="reader-main"><p class="crumb">Research edition · Mahdi Munshi</p>
+<h1>Release verification</h1><p>Release 1.0, 7 December 2026. Tests use synthetic edge cases for the mathematics and the shipped documentary data for integration. Browser tests use an unpacked directory with the same nested URL as the intended GitHub Pages deployment.</p>
+<h2 id="results">Results</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Result</th>
+<th>What was exercised</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Python and release suite</td>
+<td>24 tests passed</td>
+<td>Numerical identities, known versus missing sets, inclusive thresholds, code alignment, citations, graph guards, link targets, image checksums, notebook outputs, offline JSON, research ZIP and deterministic numeric regeneration</td>
+</tr>
+<tr class="even">
+<td>Browser/Python parity</td>
+<td>Passed</td>
+<td>All 777 dimension–horizon cells and all 37 decision scores under 12 dimension/time profiles. Browser reachability agrees with Python for both graphs.</td>
+</tr>
+<tr class="odd">
+<td>Notebooks</td>
+<td>Both executed with real IPython kernels</td>
+<td>Sequential execution counts and saved tables and figures; zero error outputs. Memory channels were used because of this host’s kernel-socket restrictions.</td>
+</tr>
+<tr class="even">
+<td>Route exhaustiveness within each authored diagram</td>
+<td>Passed</td>
+<td>550 reachable Cyberpunk location–flag configurations and 193 Fallout configurations. All 61 displayed locations and 77 authored transitions are reachable.</td>
+</tr>
+<tr class="odd">
+<td>Browser workflows</td>
+<td>12 runs passed</td>
+<td>Chromium 158, Firefox 153 and WebKit 26.5, each at desktop and touch-emulated mobile widths, over nested HTTP and direct-file loading</td>
+</tr>
+<tr class="even">
+<td>Responsive layout</td>
+<td>Passed</td>
+<td>Extra Chromium checks at 320, 375, 768, 1024 and 1440 CSS pixels for the essay, analysis, both atlas explorers, research/downloads and mathematical reader. Data diagrams and wide tables can scroll within their containers.</td>
+</tr>
+<tr class="odd">
+<td>Accessibility</td>
+<td>No violations returned by the specified scans</td>
+<td>axe-core 4.10.3, WCAG 2.0/2.1 A/AA tags, in Chromium on the essay, lab, atlas and research desk; desktop and mobile atlas. Separate tests used keyboard activation, focus, Escape and touch controls.</td>
+</tr>
+<tr class="even">
+<td>Internal assets and links</td>
+<td>Passed</td>
+<td>Research readers, document fragments, local images, fonts, charts, data files, ES modules and research-kit members. Browser runs recorded no uncaught application errors, HTTP errors or requests to third parties in tested workflows.</td>
+</tr>
+<tr class="odd">
+<td>Archive</td>
+<td>Checked after extraction</td>
+<td>ZIP integrity, entry paths, numerical and release suite, reader download, and both online and offline application entry points</td>
+</tr>
+</tbody>
+</table>
+<p>The browser journey switches cover images, plays all seven authored cases, compares alternatives, clears the private journal, opens and cancels spoiler disclosure, changes weight and time presets, checks an all-zero weighting, filters the results and reads named cells. The atlas checks cover keyboard node selection, zoom/fit, conditional overlays, endpoint highlighting, undo, a complete modeled Fallout traversal, quest inventory and source navigation. Independent traversal checks examine all legal model states, including more than one route to a named location.</p>
+<h2 id="external-references">External references</h2>
+<p>A separate HTTP check covered 91 game-source records, 22 core literature records and three supplementary methodological records. Publisher access controls and redirects can differ between a web index, a normal browser and batch link checks. Blocked requests do not validate or invalidate the source text. The research files preserve publication names, stable IDs, URLs and passage locators so readers can find a source by another route.</p>
+<p>During checking, a Bunker Hill walkthrough returned a 404 to direct requests. The released register links FO-S37 to Paul’s <em>SuperCheats</em> walkthrough, whose rooftop section supports the ambush explanation and continued membership. Other records for the decision document reporting and expulsion. The final external-response counts and affected IDs appear below.</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Direct HTTP response</th>
+<th style="text-align: right;">Records</th>
+<th>Affected records when access was unconfirmed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>200</td>
+<td style="text-align: right;">93</td>
+<td>Page responded successfully.</td>
+</tr>
+<tr class="even">
+<td>202</td>
+<td style="text-align: right;">1</td>
+<td>L04</td>
+</tr>
+<tr class="odd">
+<td>403</td>
+<td style="text-align: right;">21</td>
+<td>L01, L10, L11, L16, L19, L20, L22, M02, M03, CP-S44, CP-S46, FO-S03, FO-S14, FO-S25, FO-S29, FO-S33, FO-S36, FO-S38, FO-S39, FO-S41, FO-S42</td>
+</tr>
+<tr class="even">
+<td>405</td>
+<td style="text-align: right;">1</td>
+<td>M01</td>
+</tr>
+</tbody>
+</table>
+<p>The Brier reference (M01) was additionally checked against Crossref metadata. Some other academic links require publisher or institutional access.</p>
+<h2 id="limits-of-testing">Limits of testing</h2>
+<p>The deployment check covers the archive at the nested HTTP path and directly from disk. A live Pages build, the repository’s hosting configuration, Safari on an Apple device, real mobile hardware, screen-reader use with participants, and older browser versions were outside this test run. WebKit under Linux provides engine coverage and touch emulation exercises the mobile controls. An automated accessibility scan does not establish full WCAG conformance.</p>
+<p>All evidence review took place at the level of documents and publicly accessible narrative records. The project includes no firsthand game replay, paired human annotation or participant experiment. The graph tests validate the state transitions in the selected model. They cannot establish that the model contains every possible route or that a quest behaves identically on every patch.</p>
+<h2 id="rerun">Rerun</h2>
+<p>Run the following commands from the extracted project directory.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-p</span> <span class="st">&quot;test_*.py&quot;</span> <span class="at">-v</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install playwright</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> playwright install chromium firefox webkit</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tests/browser_smoke.py</span></code></pre></div>
+<p>The browser runner starts its own loopback server and also opens the static file. Pass <code>--engines firefox</code> to select an engine, <code>--chromium-path</code> to supply a Chromium binary, <code>--axe /path/to/axe.min.js</code> for the optional accessibility scan, or <code>--screenshots /path/to/output</code> for local screenshots. The numerical and data tests use the Python standard library. The parity tests run when Node.js is available.</p>
+
+<p class="small"><a href="data:text/markdown;charset=utf-8;base64,IyBSZWxlYXNlIHZlcmlmaWNhdGlvbgoKUmVsZWFzZSAxLjAsIDcgRGVjZW1iZXIgMjAyNi4gVGVzdHMgdXNlIHN5bnRoZXRpYyBlZGdlIGNhc2VzIGZvciB0aGUgbWF0aGVtYXRpY3MgYW5kIHRoZSBzaGlwcGVkIGRvY3VtZW50YXJ5IGRhdGEgZm9yIGludGVncmF0aW9uLiBCcm93c2VyIHRlc3RzIHVzZSBhbiB1bnBhY2tlZCBkaXJlY3Rvcnkgd2l0aCB0aGUgc2FtZSBuZXN0ZWQgVVJMIGFzIHRoZSBpbnRlbmRlZCBHaXRIdWIgUGFnZXMgZGVwbG95bWVudC4KCiMjIFJlc3VsdHMKCnwgQ2hlY2sgfCBSZXN1bHQgfCBXaGF0IHdhcyBleGVyY2lzZWQgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgUHl0aG9uIGFuZCByZWxlYXNlIHN1aXRlIHwgMjQgdGVzdHMgcGFzc2VkIHwgTnVtZXJpY2FsIGlkZW50aXRpZXMsIGtub3duIHZlcnN1cyBtaXNzaW5nIHNldHMsIGluY2x1c2l2ZSB0aHJlc2hvbGRzLCBjb2RlIGFsaWdubWVudCwgY2l0YXRpb25zLCBncmFwaCBndWFyZHMsIGxpbmsgdGFyZ2V0cywgaW1hZ2UgY2hlY2tzdW1zLCBub3RlYm9vayBvdXRwdXRzLCBvZmZsaW5lIEpTT04sIHJlc2VhcmNoIFpJUCBhbmQgZGV0ZXJtaW5pc3RpYyBudW1lcmljIHJlZ2VuZXJhdGlvbiB8CnwgQnJvd3Nlci9QeXRob24gcGFyaXR5IHwgUGFzc2VkIHwgQWxsIDc3NyBkaW1lbnNpb27igJNob3Jpem9uIGNlbGxzIGFuZCBhbGwgMzcgZGVjaXNpb24gc2NvcmVzIHVuZGVyIDEyIGRpbWVuc2lvbi90aW1lIHByb2ZpbGVzLiBCcm93c2VyIHJlYWNoYWJpbGl0eSBhZ3JlZXMgd2l0aCBQeXRob24gZm9yIGJvdGggZ3JhcGhzLiB8CnwgTm90ZWJvb2tzIHwgQm90aCBleGVjdXRlZCB3aXRoIHJlYWwgSVB5dGhvbiBrZXJuZWxzIHwgU2VxdWVudGlhbCBleGVjdXRpb24gY291bnRzIGFuZCBzYXZlZCB0YWJsZXMgYW5kIGZpZ3VyZXM7IHplcm8gZXJyb3Igb3V0cHV0cy4gTWVtb3J5IGNoYW5uZWxzIHdlcmUgdXNlZCBiZWNhdXNlIG9mIHRoaXMgaG9zdOKAmXMga2VybmVsLXNvY2tldCByZXN0cmljdGlvbnMuIHwKfCBSb3V0ZSBleGhhdXN0aXZlbmVzcyB3aXRoaW4gZWFjaCBhdXRob3JlZCBkaWFncmFtIHwgUGFzc2VkIHwgNTUwIHJlYWNoYWJsZSBDeWJlcnB1bmsgbG9jYXRpb27igJNmbGFnIGNvbmZpZ3VyYXRpb25zIGFuZCAxOTMgRmFsbG91dCBjb25maWd1cmF0aW9ucy4gQWxsIDYxIGRpc3BsYXllZCBsb2NhdGlvbnMgYW5kIDc3IGF1dGhvcmVkIHRyYW5zaXRpb25zIGFyZSByZWFjaGFibGUuIHwKfCBCcm93c2VyIHdvcmtmbG93cyB8IDEyIHJ1bnMgcGFzc2VkIHwgQ2hyb21pdW0gMTU4LCBGaXJlZm94IDE1MyBhbmQgV2ViS2l0IDI2LjUsIGVhY2ggYXQgZGVza3RvcCBhbmQgdG91Y2gtZW11bGF0ZWQgbW9iaWxlIHdpZHRocywgb3ZlciBuZXN0ZWQgSFRUUCBhbmQgZGlyZWN0LWZpbGUgbG9hZGluZyB8CnwgUmVzcG9uc2l2ZSBsYXlvdXQgfCBQYXNzZWQgfCBFeHRyYSBDaHJvbWl1bSBjaGVja3MgYXQgMzIwLCAzNzUsIDc2OCwgMTAyNCBhbmQgMTQ0MCBDU1MgcGl4ZWxzIGZvciB0aGUgZXNzYXksIGFuYWx5c2lzLCBib3RoIGF0bGFzIGV4cGxvcmVycywgcmVzZWFyY2gvZG93bmxvYWRzIGFuZCBtYXRoZW1hdGljYWwgcmVhZGVyLiBEYXRhIGRpYWdyYW1zIGFuZCB3aWRlIHRhYmxlcyBjYW4gc2Nyb2xsIHdpdGhpbiB0aGVpciBjb250YWluZXJzLiB8CnwgQWNjZXNzaWJpbGl0eSB8IE5vIHZpb2xhdGlvbnMgcmV0dXJuZWQgYnkgdGhlIHNwZWNpZmllZCBzY2FucyB8IGF4ZS1jb3JlIDQuMTAuMywgV0NBRyAyLjAvMi4xIEEvQUEgdGFncywgaW4gQ2hyb21pdW0gb24gdGhlIGVzc2F5LCBsYWIsIGF0bGFzIGFuZCByZXNlYXJjaCBkZXNrOyBkZXNrdG9wIGFuZCBtb2JpbGUgYXRsYXMuIFNlcGFyYXRlIHRlc3RzIHVzZWQga2V5Ym9hcmQgYWN0aXZhdGlvbiwgZm9jdXMsIEVzY2FwZSBhbmQgdG91Y2ggY29udHJvbHMuIHwKfCBJbnRlcm5hbCBhc3NldHMgYW5kIGxpbmtzIHwgUGFzc2VkIHwgUmVzZWFyY2ggcmVhZGVycywgZG9jdW1lbnQgZnJhZ21lbnRzLCBsb2NhbCBpbWFnZXMsIGZvbnRzLCBjaGFydHMsIGRhdGEgZmlsZXMsIEVTIG1vZHVsZXMgYW5kIHJlc2VhcmNoLWtpdCBtZW1iZXJzLiBCcm93c2VyIHJ1bnMgcmVjb3JkZWQgbm8gdW5jYXVnaHQgYXBwbGljYXRpb24gZXJyb3JzLCBIVFRQIGVycm9ycyBvciByZXF1ZXN0cyB0byB0aGlyZCBwYXJ0aWVzIGluIHRlc3RlZCB3b3JrZmxvd3MuIHwKfCBBcmNoaXZlIHwgQ2hlY2tlZCBhZnRlciBleHRyYWN0aW9uIHwgWklQIGludGVncml0eSwgZW50cnkgcGF0aHMsIG51bWVyaWNhbCBhbmQgcmVsZWFzZSBzdWl0ZSwgcmVhZGVyIGRvd25sb2FkLCBhbmQgYm90aCBvbmxpbmUgYW5kIG9mZmxpbmUgYXBwbGljYXRpb24gZW50cnkgcG9pbnRzIHwKClRoZSBicm93c2VyIGpvdXJuZXkgc3dpdGNoZXMgY292ZXIgaW1hZ2VzLCBwbGF5cyBhbGwgc2V2ZW4gYXV0aG9yZWQgY2FzZXMsIGNvbXBhcmVzIGFsdGVybmF0aXZlcywgY2xlYXJzIHRoZSBwcml2YXRlIGpvdXJuYWwsIG9wZW5zIGFuZCBjYW5jZWxzIHNwb2lsZXIgZGlzY2xvc3VyZSwgY2hhbmdlcyB3ZWlnaHQgYW5kIHRpbWUgcHJlc2V0cywgY2hlY2tzIGFuIGFsbC16ZXJvIHdlaWdodGluZywgZmlsdGVycyB0aGUgcmVzdWx0cyBhbmQgcmVhZHMgbmFtZWQgY2VsbHMuIFRoZSBhdGxhcyBjaGVja3MgY292ZXIga2V5Ym9hcmQgbm9kZSBzZWxlY3Rpb24sIHpvb20vZml0LCBjb25kaXRpb25hbCBvdmVybGF5cywgZW5kcG9pbnQgaGlnaGxpZ2h0aW5nLCB1bmRvLCBhIGNvbXBsZXRlIG1vZGVsZWQgRmFsbG91dCB0cmF2ZXJzYWwsIHF1ZXN0IGludmVudG9yeSBhbmQgc291cmNlIG5hdmlnYXRpb24uIEluZGVwZW5kZW50IHRyYXZlcnNhbCBjaGVja3MgZXhhbWluZSBhbGwgbGVnYWwgbW9kZWwgc3RhdGVzLCBpbmNsdWRpbmcgbW9yZSB0aGFuIG9uZSByb3V0ZSB0byBhIG5hbWVkIGxvY2F0aW9uLgoKIyMgRXh0ZXJuYWwgcmVmZXJlbmNlcwoKQSBzZXBhcmF0ZSBIVFRQIGNoZWNrIGNvdmVyZWQgOTEgZ2FtZS1zb3VyY2UgcmVjb3JkcywgMjIgY29yZSBsaXRlcmF0dXJlIHJlY29yZHMgYW5kIHRocmVlIHN1cHBsZW1lbnRhcnkgbWV0aG9kb2xvZ2ljYWwgcmVjb3Jkcy4gUHVibGlzaGVyIGFjY2VzcyBjb250cm9scyBhbmQgcmVkaXJlY3RzIGNhbiBkaWZmZXIgYmV0d2VlbiBhIHdlYiBpbmRleCwgYSBub3JtYWwgYnJvd3NlciBhbmQgYmF0Y2ggbGluayBjaGVja3MuIEJsb2NrZWQgcmVxdWVzdHMgZG8gbm90IHZhbGlkYXRlIG9yIGludmFsaWRhdGUgdGhlIHNvdXJjZSB0ZXh0LiBUaGUgcmVzZWFyY2ggZmlsZXMgcHJlc2VydmUgcHVibGljYXRpb24gbmFtZXMsIHN0YWJsZSBJRHMsIFVSTHMgYW5kIHBhc3NhZ2UgbG9jYXRvcnMgc28gcmVhZGVycyBjYW4gZmluZCBhIHNvdXJjZSBieSBhbm90aGVyIHJvdXRlLgoKRHVyaW5nIGNoZWNraW5nLCBhIEJ1bmtlciBIaWxsIHdhbGt0aHJvdWdoIHJldHVybmVkIGEgNDA0IHRvIGRpcmVjdCByZXF1ZXN0cy4gVGhlIHJlbGVhc2VkIHJlZ2lzdGVyIGxpbmtzIEZPLVMzNyB0byBQYXVs4oCZcyAqU3VwZXJDaGVhdHMqIHdhbGt0aHJvdWdoLCB3aG9zZSByb29mdG9wIHNlY3Rpb24gc3VwcG9ydHMgdGhlIGFtYnVzaCBleHBsYW5hdGlvbiBhbmQgY29udGludWVkIG1lbWJlcnNoaXAuIE90aGVyIHJlY29yZHMgZm9yIHRoZSBkZWNpc2lvbiBkb2N1bWVudCByZXBvcnRpbmcgYW5kIGV4cHVsc2lvbi4gVGhlIGZpbmFsIGV4dGVybmFsLXJlc3BvbnNlIGNvdW50cyBhbmQgYWZmZWN0ZWQgSURzIGFwcGVhciBiZWxvdy4KCgp8IERpcmVjdCBIVFRQIHJlc3BvbnNlIHwgUmVjb3JkcyB8IEFmZmVjdGVkIHJlY29yZHMgd2hlbiBhY2Nlc3Mgd2FzIHVuY29uZmlybWVkIHwKfCAtLS0gfCAtLS06IHwgLS0tIHwKfCAyMDAgfCA5MyB8IFBhZ2UgcmVzcG9uZGVkIHN1Y2Nlc3NmdWxseS4gfAp8IDIwMiB8IDEgfCBMMDQgfAp8IDQwMyB8IDIxIHwgTDAxLCBMMTAsIEwxMSwgTDE2LCBMMTksIEwyMCwgTDIyLCBNMDIsIE0wMywgQ1AtUzQ0LCBDUC1TNDYsIEZPLVMwMywgRk8tUzE0LCBGTy1TMjUsIEZPLVMyOSwgRk8tUzMzLCBGTy1TMzYsIEZPLVMzOCwgRk8tUzM5LCBGTy1TNDEsIEZPLVM0MiB8CnwgNDA1IHwgMSB8IE0wMSB8CgpUaGUgQnJpZXIgcmVmZXJlbmNlIChNMDEpIHdhcyBhZGRpdGlvbmFsbHkgY2hlY2tlZCBhZ2FpbnN0IENyb3NzcmVmIG1ldGFkYXRhLiBTb21lIG90aGVyIGFjYWRlbWljIGxpbmtzIHJlcXVpcmUgcHVibGlzaGVyIG9yIGluc3RpdHV0aW9uYWwgYWNjZXNzLgoKIyMgTGltaXRzIG9mIHRlc3RpbmcKClRoZSBkZXBsb3ltZW50IGNoZWNrIGNvdmVycyB0aGUgYXJjaGl2ZSBhdCB0aGUgbmVzdGVkIEhUVFAgcGF0aCBhbmQgZGlyZWN0bHkgZnJvbSBkaXNrLiBBIGxpdmUgUGFnZXMgYnVpbGQsIHRoZSByZXBvc2l0b3J54oCZcyBob3N0aW5nIGNvbmZpZ3VyYXRpb24sIFNhZmFyaSBvbiBhbiBBcHBsZSBkZXZpY2UsIHJlYWwgbW9iaWxlIGhhcmR3YXJlLCBzY3JlZW4tcmVhZGVyIHVzZSB3aXRoIHBhcnRpY2lwYW50cywgYW5kIG9sZGVyIGJyb3dzZXIgdmVyc2lvbnMgd2VyZSBvdXRzaWRlIHRoaXMgdGVzdCBydW4uIFdlYktpdCB1bmRlciBMaW51eCBwcm92aWRlcyBlbmdpbmUgY292ZXJhZ2UgYW5kIHRvdWNoIGVtdWxhdGlvbiBleGVyY2lzZXMgdGhlIG1vYmlsZSBjb250cm9scy4gQW4gYXV0b21hdGVkIGFjY2Vzc2liaWxpdHkgc2NhbiBkb2VzIG5vdCBlc3RhYmxpc2ggZnVsbCBXQ0FHIGNvbmZvcm1hbmNlLgoKQWxsIGV2aWRlbmNlIHJldmlldyB0b29rIHBsYWNlIGF0IHRoZSBsZXZlbCBvZiBkb2N1bWVudHMgYW5kIHB1YmxpY2x5IGFjY2Vzc2libGUgbmFycmF0aXZlIHJlY29yZHMuIFRoZSBwcm9qZWN0IGluY2x1ZGVzIG5vIGZpcnN0aGFuZCBnYW1lIHJlcGxheSwgcGFpcmVkIGh1bWFuIGFubm90YXRpb24gb3IgcGFydGljaXBhbnQgZXhwZXJpbWVudC4gVGhlIGdyYXBoIHRlc3RzIHZhbGlkYXRlIHRoZSBzdGF0ZSB0cmFuc2l0aW9ucyBpbiB0aGUgc2VsZWN0ZWQgbW9kZWwuIFRoZXkgY2Fubm90IGVzdGFibGlzaCB0aGF0IHRoZSBtb2RlbCBjb250YWlucyBldmVyeSBwb3NzaWJsZSByb3V0ZSBvciB0aGF0IGEgcXVlc3QgYmVoYXZlcyBpZGVudGljYWxseSBvbiBldmVyeSBwYXRjaC4KCiMjIFJlcnVuCgpSdW4gdGhlIGZvbGxvd2luZyBjb21tYW5kcyBmcm9tIHRoZSBleHRyYWN0ZWQgcHJvamVjdCBkaXJlY3RvcnkuCgpgYGBzaApweXRob24gLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHMgLXAgInRlc3RfKi5weSIgLXYKcHl0aG9uIC1tIHBpcCBpbnN0YWxsIHBsYXl3cmlnaHQKcHl0aG9uIC1tIHBsYXl3cmlnaHQgaW5zdGFsbCBjaHJvbWl1bSBmaXJlZm94IHdlYmtpdApweXRob24gdGVzdHMvYnJvd3Nlcl9zbW9rZS5weQpgYGAKClRoZSBicm93c2VyIHJ1bm5lciBzdGFydHMgaXRzIG93biBsb29wYmFjayBzZXJ2ZXIgYW5kIGFsc28gb3BlbnMgdGhlIHN0YXRpYyBmaWxlLiBQYXNzIGAtLWVuZ2luZXMgZmlyZWZveGAgdG8gc2VsZWN0IGFuIGVuZ2luZSwgYC0tY2hyb21pdW0tcGF0aGAgdG8gc3VwcGx5IGEgQ2hyb21pdW0gYmluYXJ5LCBgLS1heGUgL3BhdGgvdG8vYXhlLm1pbi5qc2AgZm9yIHRoZSBvcHRpb25hbCBhY2Nlc3NpYmlsaXR5IHNjYW4sIG9yIGAtLXNjcmVlbnNob3RzIC9wYXRoL3RvL291dHB1dGAgZm9yIGxvY2FsIHNjcmVlbnNob3RzLiBUaGUgbnVtZXJpY2FsIGFuZCBkYXRhIHRlc3RzIHVzZSB0aGUgUHl0aG9uIHN0YW5kYXJkIGxpYnJhcnkuIFRoZSBwYXJpdHkgdGVzdHMgcnVuIHdoZW4gTm9kZS5qcyBpcyBhdmFpbGFibGUuCg==" download="quality.md">Download the Markdown source</a></p></main>
+</body></html>

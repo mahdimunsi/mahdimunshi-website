@@ -1,0 +1,924 @@
+{
+  "start": "fo-plans",
+  "nodes": [
+    {
+      "id": "fo-plans",
+      "label": "The signal interceptor",
+      "kind": "decision",
+      "detail": "Virgil's plans can get you inside the Institute. In this example you have already qualified for help from three groups, including completing Tradecraft and Show No Mercy. Which group gets the job?",
+      "tags": [
+        "Minutemen",
+        "Railroad",
+        "Brotherhood of Steel"
+      ],
+      "decision": "FO04"
+    },
+    {
+      "id": "fo-sturges",
+      "label": "Sturges's workshop",
+      "kind": "scene",
+      "detail": "The Minutemen's mechanic works from Virgil's design. This construction partnership is written to the history of the trip.",
+      "tags": [
+        "Sturges",
+        "Minutemen"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-tom",
+      "label": "Tinker Tom's workshop",
+      "kind": "scene",
+      "detail": "The Railroad's engineer assembles the apparatus with you. His faction uses the journey to pursue a contact on the inside.",
+      "tags": [
+        "Tinker Tom",
+        "Railroad"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-ingram",
+      "label": "Ingram's workshop",
+      "kind": "scene",
+      "detail": "Proctor Ingram oversees the Brotherhood's construction of the relay. The arrival point is the Institute.",
+      "tags": [
+        "Proctor Ingram",
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-inside",
+      "label": "Inside the Institute",
+      "kind": "scene",
+      "detail": "This thread fixes a first visit where you scan the network, accept Father's invitation and complete the initial Institute work. Other histories, including turning down the invitation, have a separate decision record. The scanner can later be shared across factions.",
+      "tags": [
+        "Father",
+        "Institute"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-bunker",
+      "label": "Four fugitives at Bunker Hill",
+      "kind": "decision",
+      "detail": "Father sends you to recover four synths who have escaped the Institute. They are sheltering in a basement. The atlas follows what happens if you choose the same resolution for all four.",
+      "tags": [
+        "Institute",
+        "Railroad",
+        "Brotherhood of Steel"
+      ],
+      "decision": "FO06"
+    },
+    {
+      "id": "fo-retrieved",
+      "label": "The recovery succeeds",
+      "kind": "scene",
+      "detail": "Father welcomes the news that the Institute has the four fugitives back. After the rooftop meeting he keeps you in the Institute's confidence.",
+      "tags": [
+        "Father",
+        "Institute"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-roof",
+      "label": "Report the failed recovery",
+      "kind": "decision",
+      "detail": "You freed the fugitives. Father asks what went wrong. Choose how far you take your disagreement with him.",
+      "tags": [
+        "Institute",
+        "Father"
+      ],
+      "decision": "FO07"
+    },
+    {
+      "id": "fo-lost",
+      "label": "Report after their deaths",
+      "kind": "scene",
+      "detail": "The four fugitives are dead. For this branch the reconstruction fixes an ambush explanation at the rooftop meeting, keeping the Institute campaign open. A different report can change the outcome.",
+      "tags": [
+        "Father",
+        "Institute"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-standing",
+      "label": "Two later faction histories",
+      "kind": "scene",
+      "detail": "Your standing with the Institute has survived Bunker Hill. Each continuation compresses several quests and fixes a different history for the next comparison. These histories can take time to prepare in the game.",
+      "tags": [
+        "Institute",
+        "Railroad",
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-cross",
+      "label": "Travel to Mass Fusion",
+      "kind": "decision",
+      "detail": "In this history you progress through Mankind – Redefined, prepare the Brotherhood's normal Spoils of War route and finish Tactical Thinking. Railroad leadership is gone. Both the Brotherhood crossing and Institute relay are available. Confirming one makes the opposing group hostile.",
+      "tags": [
+        "Institute",
+        "Brotherhood of Steel",
+        "Lockout"
+      ],
+      "decision": "FO09"
+    },
+    {
+      "id": "fo-relay",
+      "label": "Take the Institute relay",
+      "kind": "scene",
+      "detail": "You confirm the Institute crossing. Brotherhood cooperation ends.",
+      "tags": [
+        "Institute",
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-flight",
+      "label": "Board the Brotherhood aircraft",
+      "kind": "scene",
+      "detail": "You board the Brotherhood's aircraft. Institute cooperation ends.",
+      "tags": [
+        "Institute",
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-fusion",
+      "label": "One building, different allies",
+      "kind": "scene",
+      "detail": "Both journeys lead to Mass Fusion. Recover the component. This reconstruction then follows the faction that brought you here through its remaining campaign. In the full game, later allegiance can still change in some histories.",
+      "tags": [
+        "Institute",
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-hq",
+      "label": "An order against the Railroad",
+      "kind": "decision",
+      "detail": "In this history you kept Railroad leaders alive and progressed Underground Undercover, including work with Patriot and Z1-14. You used the Institute relay at Mass Fusion and completed Pinned and Powering Up. Father now wants Desdemona eliminated.",
+      "tags": [
+        "Railroad",
+        "Desdemona",
+        "Institute"
+      ],
+      "decision": "FO12"
+    },
+    {
+      "id": "fo-report",
+      "label": "Report to Father",
+      "kind": "scene",
+      "detail": "Carrying out the order removes Railroad leadership. With the Brotherhood airship still intact, complete Airship Down to reach the Institute epilogue.",
+      "tags": [
+        "Institute",
+        "Railroad"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-uprising",
+      "label": "Back the Railroad uprising",
+      "kind": "scene",
+      "detail": "Warn Desdemona and stay with the Railroad. After the separate warning about a Brotherhood attack, defend the headquarters, finish Rockets' Red Glare and complete the Railroad version of The Nuclear Option.",
+      "tags": [
+        "Railroad",
+        "Desdemona"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-institute-end",
+      "label": "Institute ending",
+      "kind": "ending",
+      "detail": "The Institute survives. Its own epilogue, Nuclear Family, closes Father's story and leaves the protagonist leading the organization.",
+      "tags": [
+        "Institute",
+        "Father"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-brotherhood-end",
+      "label": "Brotherhood ending",
+      "kind": "ending",
+      "detail": "Finish the Brotherhood campaign through Ad Victoriam and its version of The Nuclear Option. The Institute is destroyed and the Brotherhood remains in the Commonwealth.",
+      "tags": [
+        "Brotherhood of Steel"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-railroad-end",
+      "label": "Railroad ending",
+      "kind": "ending",
+      "detail": "Finish The Nuclear Option with the Railroad. The Institute is destroyed and the Railroad survives. The outcome belongs to the same broad cinematic family as two other anti-Institute routes.",
+      "tags": [
+        "Railroad"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-militia",
+      "label": "Turn to the Minutemen",
+      "kind": "scene",
+      "detail": "After expulsion, the example follows the militia route. Give Sturges the network data, build the needed settlement support and complete Defend the Castle before launching the Minutemen assault. This route can be reached through other histories.",
+      "tags": [
+        "Minutemen",
+        "Sturges"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-alarm",
+      "label": "Evacuation at the terminal",
+      "kind": "decision",
+      "detail": "During the Minutemen assault, Preston wants the Institute's residents to have time to leave. The director's terminal offers an optional evacuation order.",
+      "tags": [
+        "Minutemen",
+        "Institute",
+        "Preston Garvey"
+      ],
+      "decision": "FO13"
+    },
+    {
+      "id": "fo-warn",
+      "label": "An evacuation is announced",
+      "kind": "scene",
+      "detail": "The order is issued. This flag can matter after the detonation.",
+      "tags": [
+        "Institute",
+        "Minutemen"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-silent",
+      "label": "The alarm stays silent",
+      "kind": "scene",
+      "detail": "The assault continues without an evacuation order. This flag can matter after the detonation.",
+      "tags": [
+        "Institute",
+        "Minutemen"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-child",
+      "label": "The child at the relay",
+      "kind": "decision",
+      "detail": "In the relay room, the synth child who looks like Shaun asks to leave. Sturges can take him out with the Minutemen. This opportunity is separate from the alarm.",
+      "tags": [
+        "Shaun",
+        "Minutemen",
+        "Sturges"
+      ],
+      "decision": "FO14"
+    },
+    {
+      "id": "fo-safe",
+      "label": "Shaun goes with Sturges",
+      "kind": "scene",
+      "detail": "The child is sent to safety. With the Institute gone, he can give you errands in a settlement.",
+      "tags": [
+        "Shaun",
+        "Sturges"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-left",
+      "label": "Shaun is left behind",
+      "kind": "scene",
+      "detail": "The child stays in the facility. His later settlement encounters will be unavailable after its destruction.",
+      "tags": [
+        "Shaun",
+        "Minutemen"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-aftermath",
+      "label": "After the Minutemen assault",
+      "kind": "scene",
+      "detail": "The Institute is destroyed. Check the evacuation order from earlier. It determines eligibility for one later Minutemen quest, regardless of the decision about Shaun.",
+      "tags": [
+        "Minutemen",
+        "Preston Garvey"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-refugees",
+      "label": "Refugee work is possible",
+      "kind": "scene",
+      "detail": "An otherwise eligible settlement may receive Resettle Refugees. Actual receipt depends on settlement conditions and the game's random quest assignment.",
+      "tags": [
+        "Minutemen",
+        "Preston Garvey"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-no-refugees",
+      "label": "No refugee resettlement quest",
+      "kind": "scene",
+      "detail": "The evacuation prerequisite for Resettle Refugees was missed.",
+      "tags": [
+        "Minutemen",
+        "Preston Garvey"
+      ],
+      "decision": null
+    },
+    {
+      "id": "fo-militia-end",
+      "label": "Minutemen ending",
+      "kind": "ending",
+      "detail": "The Minutemen led the assault on the Institute. The evacuation and the child's fate can differ between runs sharing this faction ending.",
+      "tags": [
+        "Minutemen"
+      ],
+      "decision": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "fo-plans",
+      "to": "fo-sturges",
+      "label": "Ask the Minutemen",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "builder": "Minutemen"
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10"
+      ]
+    },
+    {
+      "from": "fo-plans",
+      "to": "fo-tom",
+      "label": "Ask the Railroad",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "builder": "Railroad"
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10"
+      ]
+    },
+    {
+      "from": "fo-plans",
+      "to": "fo-ingram",
+      "label": "Ask the Brotherhood",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "builder": "Brotherhood of Steel"
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10"
+      ]
+    },
+    {
+      "from": "fo-sturges",
+      "to": "fo-inside",
+      "label": "Complete the relay and enter",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "network_scan": true
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10",
+        "FO-S39",
+        "FO-S41"
+      ]
+    },
+    {
+      "from": "fo-tom",
+      "to": "fo-inside",
+      "label": "Complete the relay and enter",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "network_scan": true
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10",
+        "FO-S27",
+        "FO-S41"
+      ]
+    },
+    {
+      "from": "fo-ingram",
+      "to": "fo-inside",
+      "label": "Complete the relay and enter",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "network_scan": true
+      },
+      "sources": [
+        "FO-S09",
+        "FO-S10",
+        "FO-S39",
+        "FO-S41"
+      ]
+    },
+    {
+      "from": "fo-inside",
+      "to": "fo-bunker",
+      "label": "Accept and advance to Bunker Hill",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {
+        "institute_standing": "member"
+      },
+      "sources": [
+        "FO-S11",
+        "FO-S12",
+        "FO-S13"
+      ]
+    },
+    {
+      "from": "fo-bunker",
+      "to": "fo-retrieved",
+      "label": "Return all four synths",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "fugitives": "returned"
+      },
+      "sources": [
+        "FO-S13",
+        "FO-S14"
+      ]
+    },
+    {
+      "from": "fo-bunker",
+      "to": "fo-roof",
+      "label": "Free all four synths",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "fugitives": "freed"
+      },
+      "sources": [
+        "FO-S13",
+        "FO-S14"
+      ]
+    },
+    {
+      "from": "fo-bunker",
+      "to": "fo-lost",
+      "label": "Kill all four synths",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "fugitives": "dead"
+      },
+      "sources": [
+        "FO-S13",
+        "FO-S14"
+      ]
+    },
+    {
+      "from": "fo-retrieved",
+      "to": "fo-standing",
+      "label": "Continue working with Father",
+      "kind": "bridge",
+      "requires": {
+        "fugitives": "returned"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S14",
+        "FO-S15"
+      ]
+    },
+    {
+      "from": "fo-lost",
+      "to": "fo-standing",
+      "label": "Blame the ambush in this history",
+      "kind": "bridge",
+      "requires": {
+        "fugitives": "dead"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S14",
+        "FO-S37"
+      ]
+    },
+    {
+      "from": "fo-roof",
+      "to": "fo-standing",
+      "label": "Explain it as an ambush",
+      "kind": "choice",
+      "requires": {
+        "fugitives": "freed"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S14",
+        "FO-S15",
+        "FO-S37"
+      ]
+    },
+    {
+      "from": "fo-roof",
+      "to": "fo-militia",
+      "label": "Own the decision and break with Father",
+      "kind": "choice",
+      "requires": {
+        "fugitives": "freed"
+      },
+      "sets": {
+        "institute_standing": "expelled"
+      },
+      "sources": [
+        "FO-S14",
+        "FO-S15",
+        "FO-S28",
+        "FO-S37"
+      ]
+    },
+    {
+      "from": "fo-standing",
+      "to": "fo-cross",
+      "label": "Advance the Brotherhood operation",
+      "kind": "bridge",
+      "requires": {
+        "institute_standing": "member"
+      },
+      "sets": {
+        "railroad_status": "leadership gone"
+      },
+      "sources": [
+        "FO-S18",
+        "FO-S19",
+        "FO-S43"
+      ]
+    },
+    {
+      "from": "fo-standing",
+      "to": "fo-hq",
+      "label": "Advance the undercover operation",
+      "kind": "bridge",
+      "requires": {
+        "institute_standing": "member"
+      },
+      "sets": {
+        "railroad_status": "undercover",
+        "crossing": "Institute",
+        "brotherhood_hostile": true
+      },
+      "sources": [
+        "FO-S18",
+        "FO-S21",
+        "FO-S24",
+        "FO-S25",
+        "FO-S27",
+        "FO-S38",
+        "FO-S44"
+      ]
+    },
+    {
+      "from": "fo-cross",
+      "to": "fo-relay",
+      "label": "Confirm the Institute relay",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "crossing": "Institute",
+        "brotherhood_hostile": true
+      },
+      "sources": [
+        "FO-S18",
+        "FO-S20"
+      ]
+    },
+    {
+      "from": "fo-cross",
+      "to": "fo-flight",
+      "label": "Board the Brotherhood aircraft",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "crossing": "Brotherhood",
+        "institute_standing": "expelled"
+      },
+      "sources": [
+        "FO-S18",
+        "FO-S19",
+        "FO-S20"
+      ]
+    },
+    {
+      "from": "fo-relay",
+      "to": "fo-fusion",
+      "label": "Reach the recovery site",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S18",
+        "FO-S20"
+      ]
+    },
+    {
+      "from": "fo-flight",
+      "to": "fo-fusion",
+      "label": "Reach the recovery site",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S18",
+        "FO-S19"
+      ]
+    },
+    {
+      "from": "fo-fusion",
+      "to": "fo-institute-end",
+      "label": "Finish the Institute campaign",
+      "kind": "conditional",
+      "requires": {
+        "crossing": "Institute"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S18",
+        "FO-S31",
+        "FO-S32",
+        "FO-S36"
+      ]
+    },
+    {
+      "from": "fo-fusion",
+      "to": "fo-brotherhood-end",
+      "label": "Finish the Brotherhood campaign",
+      "kind": "conditional",
+      "requires": {
+        "crossing": "Brotherhood"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S18",
+        "FO-S19",
+        "FO-S31",
+        "FO-S32"
+      ]
+    },
+    {
+      "from": "fo-hq",
+      "to": "fo-report",
+      "label": "Carry out the order",
+      "kind": "choice",
+      "requires": {
+        "railroad_status": "undercover"
+      },
+      "sets": {
+        "railroad_status": "leadership gone"
+      },
+      "sources": [
+        "FO-S25",
+        "FO-S26"
+      ]
+    },
+    {
+      "from": "fo-hq",
+      "to": "fo-uprising",
+      "label": "Warn Desdemona and continue her operation",
+      "kind": "choice",
+      "requires": {
+        "railroad_status": "undercover"
+      },
+      "sets": {
+        "railroad_status": "backed uprising"
+      },
+      "sources": [
+        "FO-S25",
+        "FO-S27"
+      ]
+    },
+    {
+      "from": "fo-report",
+      "to": "fo-institute-end",
+      "label": "Complete the remaining Institute quests",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S25",
+        "FO-S26",
+        "FO-S32",
+        "FO-S36"
+      ]
+    },
+    {
+      "from": "fo-uprising",
+      "to": "fo-railroad-end",
+      "label": "Finish the Railroad campaign",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S25",
+        "FO-S27",
+        "FO-S31",
+        "FO-S32"
+      ]
+    },
+    {
+      "from": "fo-militia",
+      "to": "fo-alarm",
+      "label": "Prepare settlements and complete the Castle defense",
+      "kind": "conditional",
+      "requires": {
+        "institute_standing": "expelled",
+        "network_scan": true
+      },
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29",
+        "FO-S39",
+        "FO-S41"
+      ]
+    },
+    {
+      "from": "fo-alarm",
+      "to": "fo-warn",
+      "label": "Issue the evacuation order",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "evacuation": "issued"
+      },
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-alarm",
+      "to": "fo-silent",
+      "label": "Continue without the order",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "evacuation": "withheld"
+      },
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-warn",
+      "to": "fo-child",
+      "label": "Proceed to the relay room",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-silent",
+      "to": "fo-child",
+      "label": "Proceed to the relay room",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-child",
+      "to": "fo-safe",
+      "label": "Bring him out",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "child_shaun": "evacuated"
+      },
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-child",
+      "to": "fo-left",
+      "label": "Leave him in the facility",
+      "kind": "choice",
+      "requires": {},
+      "sets": {
+        "child_shaun": "left behind"
+      },
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-safe",
+      "to": "fo-aftermath",
+      "label": "Complete the detonation",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-left",
+      "to": "fo-aftermath",
+      "label": "Complete the detonation",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29"
+      ]
+    },
+    {
+      "from": "fo-aftermath",
+      "to": "fo-refugees",
+      "label": "Check postgame eligibility",
+      "kind": "conditional",
+      "requires": {
+        "evacuation": "issued"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S30"
+      ]
+    },
+    {
+      "from": "fo-aftermath",
+      "to": "fo-no-refugees",
+      "label": "Check postgame eligibility",
+      "kind": "conditional",
+      "requires": {
+        "evacuation": "withheld"
+      },
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S30"
+      ]
+    },
+    {
+      "from": "fo-refugees",
+      "to": "fo-militia-end",
+      "label": "View the faction ending",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29",
+        "FO-S30",
+        "FO-S32"
+      ]
+    },
+    {
+      "from": "fo-no-refugees",
+      "to": "fo-militia-end",
+      "label": "View the faction ending",
+      "kind": "bridge",
+      "requires": {},
+      "sets": {},
+      "sources": [
+        "FO-S28",
+        "FO-S29",
+        "FO-S30",
+        "FO-S32"
+      ]
+    }
+  ]
+}

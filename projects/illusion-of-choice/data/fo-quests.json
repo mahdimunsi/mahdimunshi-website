@@ -1,0 +1,581 @@
+[
+  {
+    "id": "FO-Q01",
+    "name": "War Never Changes",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q02",
+    "name": "Out of Time",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q03",
+    "name": "Jewel of the Commonwealth",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q04",
+    "name": "Unlikely Valentine",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q05",
+    "name": "Getting a Clue",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q06",
+    "name": "Reunions",
+    "group": "Opening and investigation",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q07",
+    "name": "Dangerous Minds",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S42"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q08",
+    "name": "Shattered",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S42"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q09",
+    "name": "The Glowing Sea",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q10",
+    "name": "Hunter/Hunted",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q11",
+    "name": "The Molecular Level",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q12",
+    "name": "Institutionalized",
+    "group": "Search for the Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q13",
+    "name": "When Freedom Calls",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q14",
+    "name": "Sanctuary",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q15",
+    "name": "The First Step",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q16",
+    "name": "The Sight",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S34"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q17",
+    "name": "Taking Independence",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q18",
+    "name": "Old Guns",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q19",
+    "name": "Inside Job",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S41"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q20",
+    "name": "Form Ranks",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q21",
+    "name": "Defend the Castle",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q22",
+    "name": "The Nuclear Option (Minutemen)",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q23",
+    "name": "With Our Powers Combined",
+    "group": "Minutemen",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q24",
+    "name": "Reveille",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q25",
+    "name": "Fire Support",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q26",
+    "name": "Call to Arms",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q27",
+    "name": "Semper Invicta",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q28",
+    "name": "Shadow of Steel",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q29",
+    "name": "Tour of Duty",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q30",
+    "name": "Show No Mercy",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q31",
+    "name": "From Within",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q32",
+    "name": "Outside the Wire",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q33",
+    "name": "Liberty Reprimed",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q34",
+    "name": "Blind Betrayal",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q35",
+    "name": "Tactical Thinking",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q36",
+    "name": "Spoils of War",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q37",
+    "name": "Ad Victoriam",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q38",
+    "name": "The Nuclear Option (Brotherhood of Steel)",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q39",
+    "name": "A New Dawn",
+    "group": "Brotherhood of Steel",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q40",
+    "name": "Road to Freedom",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q41",
+    "name": "Tradecraft",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q42",
+    "name": "Boston After Dark",
+    "group": "Railroad",
+    "sources": [
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q43",
+    "name": "Underground Undercover",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q44",
+    "name": "Operation Ticonderoga",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q45",
+    "name": "Precipice of War",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q46",
+    "name": "Rockets' Red Glare",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q47",
+    "name": "The Nuclear Option (Railroad)",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q48",
+    "name": "Burning Cover",
+    "group": "Railroad",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q49",
+    "name": "Synth Retention",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q50",
+    "name": "The Battle of Bunker Hill",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q51",
+    "name": "Mankind – Redefined",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q52",
+    "name": "Mass Fusion",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q53",
+    "name": "Pinned",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q54",
+    "name": "Powering Up",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q55",
+    "name": "End of the Line",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "coded"
+  },
+  {
+    "id": "FO-Q56",
+    "name": "Airship Down",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q57",
+    "name": "Nuclear Family",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S02"
+    ],
+    "coverage": "indexed"
+  },
+  {
+    "id": "FO-Q58",
+    "name": "Banished from the Institute",
+    "group": "Institute",
+    "sources": [
+      "FO-S01",
+      "FO-S18"
+    ],
+    "coverage": "indexed"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "L01",
+    "citation": "Murray, J. H. (2017). Hamlet on the holodeck: The future of narrative in cyberspace (Updated ed.). MIT Press. https://mitpress.mit.edu/9780262533485/hamlet-on-the-holodeck/",
+    "url": "https://mitpress.mit.edu/9780262533485/hamlet-on-the-holodeck/",
+    "theme": "Agency and meaning",
+    "contribution": "Connects acting in a digital story to recognizing what follows from one’s actions. Feedback matters even when players ultimately visit the same place."
+  },
+  {
+    "id": "L02",
+    "citation": "Wardrip-Fruin, N., Mateas, M., Dow, S., & Sali, S. (2009). Agency reconsidered. In Proceedings of DiGRA 2009: Breaking new ground: Innovation in games, play, practice and theory. Digital Games Research Association. https://doi.org/10.26503/dl.v2009i1.369",
+    "url": "https://doi.org/10.26503/dl.v2009i1.369",
+    "theme": "Agency and meaning",
+    "contribution": "Locates agency in the fit between actions a game leads players to want and actions its underlying model supports. Counting outcomes covers one part of that relationship."
+  },
+  {
+    "id": "L03",
+    "citation": "Harrell, F., & Zhu, J. (2009). Agency play: Dimensions of agency for interactive narrative design. In Intelligent narrative technologies II: Papers from the AAAI spring symposium (Technical Report SS-09-06, pp. 44–52). AAAI Press. https://cdn.aaai.org/Symposia/Spring/2009/SS-09-06/SS09-06-008.pdf",
+    "url": "https://cdn.aaai.org/Symposia/Spring/2009/SS-09-06/SS09-06-008.pdf",
+    "theme": "Agency and meaning",
+    "contribution": "Treats agency as distributed between player and system and describes how designers vary it through a story. A tightly scripted scene can be an intentional expressive choice."
+  },
+  {
+    "id": "L04",
+    "citation": "Tanenbaum, K., & Tanenbaum, T. J. (2009). Commitment to meaning: A reframing of agency in games. In Proceedings of the Digital Arts and Culture 2009 conference. University of California, Irvine. https://escholarship.org/uc/item/6f49r74n",
+    "url": "https://escholarship.org/uc/item/6f49r74n",
+    "theme": "Agency and meaning",
+    "contribution": "Uses speech-act theory and performance to explain why acting in character can matter even along a shared plot."
+  },
+  {
+    "id": "L05",
+    "citation": "Langer, E. J. (1975). The illusion of control. Journal of Personality and Social Psychology, 32(2), 311–328. https://doi.org/10.1037/0022-3514.32.2.311",
+    "url": "https://doi.org/10.1037/0022-3514.32.2.311",
+    "theme": "Perception and expectation",
+    "contribution": "Studies confidence about outcomes in chance situations. Applying the term to games requires a specific belief and an independently defined comparison outcome."
+  },
+  {
+    "id": "L06",
+    "citation": "Fendt, M. W., Harrison, B., Ware, S. G., Cardona-Rivera, R. E., & Roberts, D. L. (2012). Achieving the illusion of agency. In D. Oyarzun, F. Peinado, R. M. Young, A. Elizalde, & G. Méndez (Eds.), Interactive storytelling (pp. 114–125). Springer. https://doi.org/10.1007/978-3-642-34851-8_11",
+    "url": "https://doi.org/10.1007/978-3-642-34851-8_11",
+    "theme": "Perception and expectation",
+    "contribution": "Tests branching and immediate textual acknowledgement in an authored forced-choice story. Most reported comparisons did not detect a difference between the branching and acknowledged linear versions."
+  },
+  {
+    "id": "L07",
+    "citation": "Thue, D., Bulitko, V., Spetch, M., & Romanuik, T. (2011). A computational model of perceived agency in video games. Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, 7(1), 91–96. https://doi.org/10.1609/aiide.v7i1.12437",
+    "url": "https://doi.org/10.1609/aiide.v7i1.12437",
+    "theme": "Quantitative measures",
+    "contribution": "Computes how desirable an available event is relative to alternatives a decision closed. In a 141-participant experiment, adapting event selection affected reported agency."
+  },
+  {
+    "id": "L08",
+    "citation": "Cardona-Rivera, R. E., Robertson, J., Ware, S. G., Harrison, B., Roberts, D. L., & Young, R. M. (2014). Foreseeing meaningful choices. Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, 10(1), 9–15. https://doi.org/10.1609/aiide.v10i1.12716",
+    "url": "https://doi.org/10.1609/aiide.v10i1.12716",
+    "theme": "Quantitative measures",
+    "contribution": "Counts differences in the projected location, time, goals and characters of two situations. In a study of 88 readers, foreseeing different situations affected reported agency."
+  },
+  {
+    "id": "L09",
+    "citation": "Roth, C., & Vermeulen, I. (2012). Real story interaction: The role of global agency in interactive storytelling. In M. Herrlich, R. Malaka, & M. Masuch (Eds.), Entertainment computing – ICEC 2012 (pp. 425–428). Springer. https://doi.org/10.1007/978-3-642-33542-6_44",
+    "url": "https://doi.org/10.1007/978-3-642-33542-6_44",
+    "theme": "Perception and expectation",
+    "contribution": "Varies how participants understand the scope of their influence in Dinner Date. The instructions changed reported global agency and several other experiences."
+  },
+  {
+    "id": "L10",
+    "citation": "Iten, G. H., Steinemann, S. T., & Opwis, K. (2018). Choosing to help monsters: A mixed-method examination of meaningful choices in narrative-rich games and interactive narratives. In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems (Paper 341, pp. 1–13). Association for Computing Machinery. https://doi.org/10.1145/3173574.3173915",
+    "url": "https://doi.org/10.1145/3173574.3173915",
+    "theme": "Choice and interpretation",
+    "contribution": "Combines player accounts and an experiment. Social and moral stakes, alongside consequences, contributed to how people assessed a choice and appreciated a story."
+  },
+  {
+    "id": "L11",
+    "citation": "Mawhorter, P., Zegura, C., Gray, A., Jhala, A., Mateas, M., & Wardrip-Fruin, N. (2018). Choice poetics by example. Arts, 7(3), Article 47. https://doi.org/10.3390/arts7030047",
+    "url": "https://doi.org/10.3390/arts7030047",
+    "theme": "Choice and interpretation",
+    "contribution": "Interprets a choice through player goals, likely outcomes, and the way options are presented. Different readings of the same situation can make different options attractive."
+  },
+  {
+    "id": "L12",
+    "citation": "Focht, C., & Wardrip-Fruin, N. (2022). A framework for choice hermeneutics. In Proceedings of DiGRA 2022: Bringing worlds together. Digital Games Research Association. https://doi.org/10.26503/dl.v2022i1.1319",
+    "url": "https://doi.org/10.26503/dl.v2022i1.1319",
+    "theme": "Choice and interpretation",
+    "contribution": "Examines the meaning that the connection between an option and an event adds to a story. Two routes to the same event can support different readings."
+  },
+  {
+    "id": "L13",
+    "citation": "Adams, D., Beckelhymer, D., & Marr, A. (2019). Choose your own adventure: An analysis of interactive gamebooks using graph theory. Journal of Humanistic Mathematics, 9(2), 44–59. https://doi.org/10.5642/jhummath.201902.05",
+    "url": "https://doi.org/10.5642/jhummath.201902.05",
+    "theme": "Graphs and narrative structure",
+    "contribution": "Maps gamebook pages and references into directed graphs. Endpoints, path lengths, and navigation errors can be checked once the representation is explicit."
+  },
+  {
+    "id": "L14",
+    "citation": "Szilas, N., & Ilea, I. (2014). Objective metrics for interactive narrative. In A. Mitchell, C. Fernández-Vara, & D. Thue (Eds.), Interactive storytelling (pp. 91–102). Springer. https://doi.org/10.1007/978-3-319-12337-0_9",
+    "url": "https://doi.org/10.1007/978-3-319-12337-0_9",
+    "theme": "Quantitative measures",
+    "contribution": "Uses session logs to measure action diversity, renewal, frequency, and available choice range. Session estimates depend on which players and playthroughs were observed."
+  },
+  {
+    "id": "L15",
+    "citation": "Partlan, N., Carstensdottir, E., Snodgrass, S., Kleinman, E., Smith, G., Harteveld, C., & Seif El-Nasr, M. (2018). Exploratory automated analysis of structural features of interactive narrative. Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment, 14(1), 88–94. https://doi.org/10.1609/aiide.v14i1.13019",
+    "url": "https://doi.org/10.1609/aiide.v14i1.13019",
+    "theme": "Graphs and narrative structure",
+    "contribution": "Encodes scene, script, layout, and interaction relationships in StudyCrafter. Analysis of 20 student-authored scenarios separates graph complexity, available actions, and feedback."
+  },
+  {
+    "id": "L16",
+    "citation": "Carstensdottir, E., Kleinman, E., & Seif El-Nasr, M. (2019). Player interaction in narrative games: Structure and narrative progression mechanics. In Proceedings of the 14th International Conference on the Foundations of Digital Games (Article 23, pp. 1–9). Association for Computing Machinery. https://doi.org/10.1145/3337722.3337730",
+    "url": "https://doi.org/10.1145/3337722.3337730",
+    "theme": "Graphs and narrative structure",
+    "contribution": "Analyzes how commercial games organize interaction and progression. The distinction helps coders separate a plot gate from the activity that satisfies it."
+  },
+  {
+    "id": "L17",
+    "citation": "Pearl, J. (2009). Causal inference in statistics: An overview. Statistics Surveys, 3, 96–146. https://doi.org/10.1214/09-SS057",
+    "url": "https://doi.org/10.1214/09-SS057",
+    "theme": "Counterfactual reasoning",
+    "contribution": "Explains intervention and counterfactual comparison under a specified model. A comparison in an RPG also needs to say which earlier conditions and later policy are held fixed."
+  },
+  {
+    "id": "L18",
+    "citation": "Roese, N. J. (1997). Counterfactual thinking. Psychological Bulletin, 121(1), 133–148. https://doi.org/10.1037/0033-2909.121.1.133",
+    "url": "https://doi.org/10.1037/0033-2909.121.1.133",
+    "theme": "Counterfactual reasoning",
+    "contribution": "Reviews how people mentally reconstruct alternatives to past events and how those comparisons can affect judgment and future action. Revealing a route can change later interpretations."
+  },
+  {
+    "id": "L19",
+    "citation": "Saldivar, D. (2022). Cyberpunk 2077: A case study of ludonarrative harmonies. Journal of Gaming & Virtual Worlds, 14(1), 39–50. https://doi.org/10.1386/jgvw_00050_1",
+    "url": "https://doi.org/10.1386/jgvw_00050_1",
+    "theme": "Reading these games",
+    "contribution": "Examines how play and narration work together or pull apart during Cyberpunk 2077. The interpretation gives close-reading context for a map of choices."
+  },
+  {
+    "id": "L20",
+    "citation": "Boudreaux, A. (2026). You gotta stand for something: Ethical reasoning in Fallout 4. In N. Kellen, N. Sheff, & J. Heter (Eds.), Fallout and philosophy: Thinking outside the shelter (pp. 137–146). Wiley. https://doi.org/10.1002/9781394334247.ch16",
+    "url": "https://doi.org/10.1002/9781394334247.ch16",
+    "theme": "Reading these games",
+    "contribution": "Reads conflicting faction commitments in Fallout 4 through several ethical traditions. The same number of accessible routes can carry different obligations for a player."
+  },
+  {
+    "id": "L21",
+    "citation": "Koenitz, H., Roth, C., & Mekler, E. (2024). Alternate realities in interactive digital narratives – understanding and improving design and prosocial effects through empirical methods. Multimedia Tools and Applications, 83(15), 46757–46778. https://doi.org/10.1007/s11042-024-18884-8",
+    "url": "https://doi.org/10.1007/s11042-024-18884-8",
+    "theme": "Studying players",
+    "contribution": "Discusses how to test design intentions and prosocial effects in interactive narratives. Studying learning, perspective-taking, or real-world transfer requires outcomes measured for that purpose."
+  },
+  {
+    "id": "L22",
+    "citation": "Xu, X., Beeston, J., & Denisova, A. (2026). What we talk about when we talk about agency: A systematic review of agency in video games. Proceedings of the ACM on Human-Computer Interaction, 10(7), Article GAMES078. https://doi.org/10.1145/3831310",
+    "url": "https://doi.org/10.1145/3831310",
+    "theme": "Studying players",
+    "contribution": "Reviews 79 articles and documents substantial variation in agency definitions and instruments. Few measures have been validated specifically for games."
+  }
+]

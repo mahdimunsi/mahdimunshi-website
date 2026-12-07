@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data codebook · The Illusion of Choice</title><link rel="icon" href="../assets/branch.svg">
+<link rel="stylesheet" href="../style.css"></head><body>
+<a class="skip" href="#document">Skip to document</a>
+<nav class="reader-top" aria-label="Research navigation"><div class="wrap"><a href="../index.html#research">← Research desk</a><a href="../index.html#essay">The Illusion of Choice</a></div></nav>
+<main id="document" class="reader-main"><p class="crumb">Research edition · Mahdi Munshi</p>
+<h1>Data codebook</h1><details id="reader-entry" class="reader-gate"><summary>Open document with story spoilers</summary><h2 id="scope-and-inclusion">Scope and inclusion</h2>
+<p>Each decision row describes a situated opportunity in an unmodified base game’s main narrative or a side quest with a documented material connection. A choice can consist of a dialogue response, an action, a meaningful omission, an alliance, a timed opportunity or a decision to pursue a quest. Include an expressive choice when the sourced reaction, identity framing or role-play survives as something that can be described. Purely cosmetic configuration and combat technique without a documentable narrative effect are outside scope.</p>
+<p>Count one opportunity when alternatives can be compared from a common feasible baseline. State the relevant chapter, mission, affiliation, prior flags and feasible subset. A conditional row can fix an earlier choice so all alternatives are available to the same player at that moment. Decisions that occur successively must remain distinct. If several actions are treated as one policy, name it in the context or option text. Do not equate every branch in the atlas with an additional scored decision. Read each game’s coverage notes for route-specific selection and omissions.</p>
+<h2 id="source-tables">Source tables</h2>
+<p>The two filename prefixes are <code>cp</code> for <em>Cyberpunk 2077</em> and <code>fo</code> for <em>Fallout 4</em>. IDs are stable keys for joining data within this release. Alternatives have IDs local to a decision. A fully qualified alternative uses the decision and alternative ID together. Outcome tokens are local to <strong>one observation in one decision</strong>. Equal labels in different cells do not establish entity identity across quests.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>File / field</th>
+<th>Unit and coding rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>data/*-decisions.json</code></td>
+<td>One row per situated decision. The sample is purposive and can include different opportunities from the same quest.</td>
+</tr>
+<tr class="even">
+<td><code>id</code>, <code>game</code>, <code>title</code>, <code>quest</code></td>
+<td>Stable decision ID, game code, editorial short title and quest or quest sequence. <code>quest</code> is a display label. Use the coverage notes for multi-quest cases.</td>
+</tr>
+<tr class="odd">
+<td><code>context</code>, <code>prompt</code></td>
+<td>Baseline and conditions held fixed, followed by the decision in the player’s terms. Check the context before comparing alternatives.</td>
+</tr>
+<tr class="even">
+<td><code>phase</code></td>
+<td>Early, middle or late in the coded narrative. These are editorial phase bins. Quests and faction arcs can be approached in different orders.</td>
+</tr>
+<tr class="odd">
+<td><code>visibility</code></td>
+<td><code>explicit</code> for a presented alternative or signposted decision, <code>implicit</code> for an option inferred through play and <code>hidden</code> for a substantially unprompted route or dependency. Read any row-specific qualification in <code>uncertainty</code>. These categories describe the opportunity, not each individual player’s knowledge.</td>
+</tr>
+<tr class="even">
+<td><code>tags</code></td>
+<td>Human-readable names or topics for search and filtering.</td>
+</tr>
+<tr class="odd">
+<td><code>sources</code>, <code>validation</code></td>
+<td>IDs in the game’s source register. <code>cross-checked</code> means the decision was compared across sources. <code>single-source</code> means it rests on one account. <code>direct-play</code> is reserved for an actual recorded direct observation substantiated in the evidence record. Two guides can derive from the same underlying source.</td>
+</tr>
+<tr class="even">
+<td><code>uncertainty</code></td>
+<td>Notes on omitted options, versions, interpretation, continuation, evidence conflicts or scope.</td>
+</tr>
+<tr class="odd">
+<td><code>alternatives[]</code></td>
+<td>Ordered feasible alternatives. <code>id</code> is local, <code>label</code> is the action, <code>immediate</code> and <code>later</code> are paraphrased consequences. Option position determines which entry in an observation’s values array applies.</td>
+</tr>
+<tr class="even">
+<td><code>observations[]</code></td>
+<td>At most one observation per dimension–horizon cell. <code>label</code> states what is measured. <code>sources</code> links its evidence.</td>
+</tr>
+<tr class="odd">
+<td><code>values</code></td>
+<td>One list of distinct labels per alternative, in the alternative order. <code>[]</code> means the documented set within scope is empty. <code>null</code> means unavailable evidence. A missing cell leaves all its comparisons unknown.</td>
+</tr>
+<tr class="even">
+<td><code>data/*-quests.json</code></td>
+<td>Curated quest inventory. One row has <code>id</code>, <code>name</code>, <code>group</code>, <code>sources</code> and <code>coverage</code>. <code>indexed</code> records an entry in the frame and <code>coded</code> marks a quest represented in the coding. A coded quest can contain uncoded decisions. Grouping and alias rules appear in each game’s coverage notes.</td>
+</tr>
+<tr class="odd">
+<td><code>data/*-sources.json</code></td>
+<td>One source per row with ID, title, named author or collective, site, URL, source kind, within-page locator, and the supported claim. Web pages can change.</td>
+</tr>
+<tr class="even">
+<td><code>data/*-atlas.json</code></td>
+<td>One directed playable subgraph for a game. <code>start</code> selects a node. <code>initial</code>, if supplied, provides starting flag values.</td>
+</tr>
+<tr class="odd">
+<td>Atlas nodes</td>
+<td><code>id</code>, <code>label</code>, <code>detail</code>, <code>kind</code>, <code>tags</code> and optional linked <code>decision</code>. <code>ending</code> means a declared terminal in the displayed thread. Some terminals can be analysis boundaries or scene variants.</td>
+</tr>
+<tr class="even">
+<td>Atlas edges</td>
+<td><code>from</code>, <code>to</code>, <code>label</code>, <code>kind</code>, <code>requires</code>, <code>sets</code> and source IDs. All listed guards must match. A missing flag fails an explicit guard, including a guard for false. Traversal copies earlier state and applies the edge’s assignments. A <code>bridge</code> can compress unmodeled scenes or a stated sequence of actions.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-the-seven-dimensions-describe">What the seven dimensions describe</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Include</th>
+<th>Coding boundary</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Route</td>
+<td>Named mission, scene, location or progression segment encountered</td>
+<td>Compares the actual route under the row’s stated continuation</td>
+</tr>
+<tr class="even">
+<td>Ending</td>
+<td>Accessible or realized terminal story outcome, as named in the observation</td>
+<td>Specify terminal definition and continuation. A route name by itself does not establish a different ending.</td>
+</tr>
+<tr class="odd">
+<td>World</td>
+<td>Persistent faction, settlement, institutional or other external state</td>
+<td>Separate external changes from the fate of a single person</td>
+</tr>
+<tr class="even">
+<td>Character</td>
+<td>Survival, death, location or fate of an identified character</td>
+<td>Keep facts about a person’s condition distinct from their relationship to the player</td>
+</tr>
+<tr class="odd">
+<td>Opportunity</td>
+<td>Future available or locked quest, action, visit or option set</td>
+<td>Distinguish availability from a later action actually taken</td>
+</tr>
+<tr class="even">
+<td>Relationship</td>
+<td>Alliance, trust, hostility, companion access or other sourced relation</td>
+<td>Name both parties, and describe whether the fact is interpersonal or factional</td>
+</tr>
+<tr class="odd">
+<td>Identity</td>
+<td>Authored backstory, expressive stance or role that the choice permits</td>
+<td>Do not infer the player’s personality or enjoyment from an option</td>
+</tr>
+</tbody>
+</table>
+<p>A label can be contestable between dimensions. A companion dismissal may describe an interpersonal relation, a future option, or both. Code the separately evidenced implications, document the distinction and retain dimension-level results. Avoid duplicating one sentence across dimensions solely to increase a score.</p>
+<h2 id="horizons-and-evidence">Horizons and evidence</h2>
+<p><code>now</code> covers the choice and its proximate scene or quest consequence. <code>later</code> names a particular subsequent quest, encounter or narrative checkpoint. <code>end</code> concerns the documented endgame, epilogue or terminal campaign state specified in the row. These are narrative checkpoints without a common elapsed duration. A documented same outcome is a positive factual claim: it needs evidence just as a differing outcome does. A guide’s silence about a hypothetical consequence is insufficient.</p>
+<h2 id="adding-a-row">Adding a row</h2>
+<ol type="1">
+<li>Establish a common saved-world baseline and choose a unit of decision. Write down any later player policy needed to compare outcomes.</li>
+<li>List feasible alternatives and document each with source locators or repeatable save/replay notes. If the set is a subset, name the omitted options and the reason.</li>
+<li>For each dimension and checkpoint, select one narrowly defined outcome set using the same token vocabulary and granularity across alternatives. Retain absent or uncertain observations explicitly.</li>
+<li>Link evidence at both decision and observation level. Check the indexed quest, update graph flags only when the relevant transition is inside its published scope, and record release changes.</li>
+<li>From the project directory run <code>python analysis/run.py</code> and <code>python -m unittest discover -s tests -p "test_*.py"</code>. Inspect the affected scores, output tables and atlas paths. Have a second coder review comparison baselines, label granularity, non-effects and exclusions before expanding inference.</li>
+</ol>
+<p>The derived <code>coverage</code> in <code>outputs</code> is weighted observation coverage. The per-quest <code>coverage</code> in the raw inventory is an editorial status. They use different units.</p>
+</details><script src="../js/reader.js"></script>
+<p class="small"><a href="data:text/markdown;charset=utf-8;base64,IyBEYXRhIGNvZGVib29rCgojIyBTY29wZSBhbmQgaW5jbHVzaW9uCgpFYWNoIGRlY2lzaW9uIHJvdyBkZXNjcmliZXMgYSBzaXR1YXRlZCBvcHBvcnR1bml0eSBpbiBhbiB1bm1vZGlmaWVkIGJhc2UgZ2FtZSdzIG1haW4gbmFycmF0aXZlIG9yIGEgc2lkZSBxdWVzdCB3aXRoIGEgZG9jdW1lbnRlZCBtYXRlcmlhbCBjb25uZWN0aW9uLiBBIGNob2ljZSBjYW4gY29uc2lzdCBvZiBhIGRpYWxvZ3VlIHJlc3BvbnNlLCBhbiBhY3Rpb24sIGEgbWVhbmluZ2Z1bCBvbWlzc2lvbiwgYW4gYWxsaWFuY2UsIGEgdGltZWQgb3Bwb3J0dW5pdHkgb3IgYSBkZWNpc2lvbiB0byBwdXJzdWUgYSBxdWVzdC4gSW5jbHVkZSBhbiBleHByZXNzaXZlIGNob2ljZSB3aGVuIHRoZSBzb3VyY2VkIHJlYWN0aW9uLCBpZGVudGl0eSBmcmFtaW5nIG9yIHJvbGUtcGxheSBzdXJ2aXZlcyBhcyBzb21ldGhpbmcgdGhhdCBjYW4gYmUgZGVzY3JpYmVkLiBQdXJlbHkgY29zbWV0aWMgY29uZmlndXJhdGlvbiBhbmQgY29tYmF0IHRlY2huaXF1ZSB3aXRob3V0IGEgZG9jdW1lbnRhYmxlIG5hcnJhdGl2ZSBlZmZlY3QgYXJlIG91dHNpZGUgc2NvcGUuCgpDb3VudCBvbmUgb3Bwb3J0dW5pdHkgd2hlbiBhbHRlcm5hdGl2ZXMgY2FuIGJlIGNvbXBhcmVkIGZyb20gYSBjb21tb24gZmVhc2libGUgYmFzZWxpbmUuIFN0YXRlIHRoZSByZWxldmFudCBjaGFwdGVyLCBtaXNzaW9uLCBhZmZpbGlhdGlvbiwgcHJpb3IgZmxhZ3MgYW5kIGZlYXNpYmxlIHN1YnNldC4gQSBjb25kaXRpb25hbCByb3cgY2FuIGZpeCBhbiBlYXJsaWVyIGNob2ljZSBzbyBhbGwgYWx0ZXJuYXRpdmVzIGFyZSBhdmFpbGFibGUgdG8gdGhlIHNhbWUgcGxheWVyIGF0IHRoYXQgbW9tZW50LiBEZWNpc2lvbnMgdGhhdCBvY2N1ciBzdWNjZXNzaXZlbHkgbXVzdCByZW1haW4gZGlzdGluY3QuIElmIHNldmVyYWwgYWN0aW9ucyBhcmUgdHJlYXRlZCBhcyBvbmUgcG9saWN5LCBuYW1lIGl0IGluIHRoZSBjb250ZXh0IG9yIG9wdGlvbiB0ZXh0LiBEbyBub3QgZXF1YXRlIGV2ZXJ5IGJyYW5jaCBpbiB0aGUgYXRsYXMgd2l0aCBhbiBhZGRpdGlvbmFsIHNjb3JlZCBkZWNpc2lvbi4gUmVhZCBlYWNoIGdhbWUncyBjb3ZlcmFnZSBub3RlcyBmb3Igcm91dGUtc3BlY2lmaWMgc2VsZWN0aW9uIGFuZCBvbWlzc2lvbnMuCgojIyBTb3VyY2UgdGFibGVzCgpUaGUgdHdvIGZpbGVuYW1lIHByZWZpeGVzIGFyZSBgY3BgIGZvciAqQ3liZXJwdW5rIDIwNzcqIGFuZCBgZm9gIGZvciAqRmFsbG91dCA0Ki4gSURzIGFyZSBzdGFibGUga2V5cyBmb3Igam9pbmluZyBkYXRhIHdpdGhpbiB0aGlzIHJlbGVhc2UuIEFsdGVybmF0aXZlcyBoYXZlIElEcyBsb2NhbCB0byBhIGRlY2lzaW9uLiBBIGZ1bGx5IHF1YWxpZmllZCBhbHRlcm5hdGl2ZSB1c2VzIHRoZSBkZWNpc2lvbiBhbmQgYWx0ZXJuYXRpdmUgSUQgdG9nZXRoZXIuIE91dGNvbWUgdG9rZW5zIGFyZSBsb2NhbCB0byAqKm9uZSBvYnNlcnZhdGlvbiBpbiBvbmUgZGVjaXNpb24qKi4gRXF1YWwgbGFiZWxzIGluIGRpZmZlcmVudCBjZWxscyBkbyBub3QgZXN0YWJsaXNoIGVudGl0eSBpZGVudGl0eSBhY3Jvc3MgcXVlc3RzLgoKfCBGaWxlIC8gZmllbGQgfCBVbml0IGFuZCBjb2RpbmcgcnVsZSB8CnwtLS18LS0tfAp8IGBkYXRhLyotZGVjaXNpb25zLmpzb25gIHwgT25lIHJvdyBwZXIgc2l0dWF0ZWQgZGVjaXNpb24uIFRoZSBzYW1wbGUgaXMgcHVycG9zaXZlIGFuZCBjYW4gaW5jbHVkZSBkaWZmZXJlbnQgb3Bwb3J0dW5pdGllcyBmcm9tIHRoZSBzYW1lIHF1ZXN0LiB8CnwgYGlkYCwgYGdhbWVgLCBgdGl0bGVgLCBgcXVlc3RgIHwgU3RhYmxlIGRlY2lzaW9uIElELCBnYW1lIGNvZGUsIGVkaXRvcmlhbCBzaG9ydCB0aXRsZSBhbmQgcXVlc3Qgb3IgcXVlc3Qgc2VxdWVuY2UuIGBxdWVzdGAgaXMgYSBkaXNwbGF5IGxhYmVsLiBVc2UgdGhlIGNvdmVyYWdlIG5vdGVzIGZvciBtdWx0aS1xdWVzdCBjYXNlcy4gfAp8IGBjb250ZXh0YCwgYHByb21wdGAgfCBCYXNlbGluZSBhbmQgY29uZGl0aW9ucyBoZWxkIGZpeGVkLCBmb2xsb3dlZCBieSB0aGUgZGVjaXNpb24gaW4gdGhlIHBsYXllcidzIHRlcm1zLiBDaGVjayB0aGUgY29udGV4dCBiZWZvcmUgY29tcGFyaW5nIGFsdGVybmF0aXZlcy4gfAp8IGBwaGFzZWAgfCBFYXJseSwgbWlkZGxlIG9yIGxhdGUgaW4gdGhlIGNvZGVkIG5hcnJhdGl2ZS4gVGhlc2UgYXJlIGVkaXRvcmlhbCBwaGFzZSBiaW5zLiBRdWVzdHMgYW5kIGZhY3Rpb24gYXJjcyBjYW4gYmUgYXBwcm9hY2hlZCBpbiBkaWZmZXJlbnQgb3JkZXJzLiB8CnwgYHZpc2liaWxpdHlgIHwgYGV4cGxpY2l0YCBmb3IgYSBwcmVzZW50ZWQgYWx0ZXJuYXRpdmUgb3Igc2lnbnBvc3RlZCBkZWNpc2lvbiwgYGltcGxpY2l0YCBmb3IgYW4gb3B0aW9uIGluZmVycmVkIHRocm91Z2ggcGxheSBhbmQgYGhpZGRlbmAgZm9yIGEgc3Vic3RhbnRpYWxseSB1bnByb21wdGVkIHJvdXRlIG9yIGRlcGVuZGVuY3kuIFJlYWQgYW55IHJvdy1zcGVjaWZpYyBxdWFsaWZpY2F0aW9uIGluIGB1bmNlcnRhaW50eWAuIFRoZXNlIGNhdGVnb3JpZXMgZGVzY3JpYmUgdGhlIG9wcG9ydHVuaXR5LCBub3QgZWFjaCBpbmRpdmlkdWFsIHBsYXllcidzIGtub3dsZWRnZS4gfAp8IGB0YWdzYCB8IEh1bWFuLXJlYWRhYmxlIG5hbWVzIG9yIHRvcGljcyBmb3Igc2VhcmNoIGFuZCBmaWx0ZXJpbmcuIHwKfCBgc291cmNlc2AsIGB2YWxpZGF0aW9uYCB8IElEcyBpbiB0aGUgZ2FtZSdzIHNvdXJjZSByZWdpc3Rlci4gYGNyb3NzLWNoZWNrZWRgIG1lYW5zIHRoZSBkZWNpc2lvbiB3YXMgY29tcGFyZWQgYWNyb3NzIHNvdXJjZXMuIGBzaW5nbGUtc291cmNlYCBtZWFucyBpdCByZXN0cyBvbiBvbmUgYWNjb3VudC4gYGRpcmVjdC1wbGF5YCBpcyByZXNlcnZlZCBmb3IgYW4gYWN0dWFsIHJlY29yZGVkIGRpcmVjdCBvYnNlcnZhdGlvbiBzdWJzdGFudGlhdGVkIGluIHRoZSBldmlkZW5jZSByZWNvcmQuIFR3byBndWlkZXMgY2FuIGRlcml2ZSBmcm9tIHRoZSBzYW1lIHVuZGVybHlpbmcgc291cmNlLiB8CnwgYHVuY2VydGFpbnR5YCB8IE5vdGVzIG9uIG9taXR0ZWQgb3B0aW9ucywgdmVyc2lvbnMsIGludGVycHJldGF0aW9uLCBjb250aW51YXRpb24sIGV2aWRlbmNlIGNvbmZsaWN0cyBvciBzY29wZS4gfAp8IGBhbHRlcm5hdGl2ZXNbXWAgfCBPcmRlcmVkIGZlYXNpYmxlIGFsdGVybmF0aXZlcy4gYGlkYCBpcyBsb2NhbCwgYGxhYmVsYCBpcyB0aGUgYWN0aW9uLCBgaW1tZWRpYXRlYCBhbmQgYGxhdGVyYCBhcmUgcGFyYXBocmFzZWQgY29uc2VxdWVuY2VzLiBPcHRpb24gcG9zaXRpb24gZGV0ZXJtaW5lcyB3aGljaCBlbnRyeSBpbiBhbiBvYnNlcnZhdGlvbidzIHZhbHVlcyBhcnJheSBhcHBsaWVzLiB8CnwgYG9ic2VydmF0aW9uc1tdYCB8IEF0IG1vc3Qgb25lIG9ic2VydmF0aW9uIHBlciBkaW1lbnNpb27igJNob3Jpem9uIGNlbGwuIGBsYWJlbGAgc3RhdGVzIHdoYXQgaXMgbWVhc3VyZWQuIGBzb3VyY2VzYCBsaW5rcyBpdHMgZXZpZGVuY2UuIHwKfCBgdmFsdWVzYCB8IE9uZSBsaXN0IG9mIGRpc3RpbmN0IGxhYmVscyBwZXIgYWx0ZXJuYXRpdmUsIGluIHRoZSBhbHRlcm5hdGl2ZSBvcmRlci4gYFtdYCBtZWFucyB0aGUgZG9jdW1lbnRlZCBzZXQgd2l0aGluIHNjb3BlIGlzIGVtcHR5LiBgbnVsbGAgbWVhbnMgdW5hdmFpbGFibGUgZXZpZGVuY2UuIEEgbWlzc2luZyBjZWxsIGxlYXZlcyBhbGwgaXRzIGNvbXBhcmlzb25zIHVua25vd24uIHwKfCBgZGF0YS8qLXF1ZXN0cy5qc29uYCB8IEN1cmF0ZWQgcXVlc3QgaW52ZW50b3J5LiBPbmUgcm93IGhhcyBgaWRgLCBgbmFtZWAsIGBncm91cGAsIGBzb3VyY2VzYCBhbmQgYGNvdmVyYWdlYC4gYGluZGV4ZWRgIHJlY29yZHMgYW4gZW50cnkgaW4gdGhlIGZyYW1lIGFuZCBgY29kZWRgIG1hcmtzIGEgcXVlc3QgcmVwcmVzZW50ZWQgaW4gdGhlIGNvZGluZy4gQSBjb2RlZCBxdWVzdCBjYW4gY29udGFpbiB1bmNvZGVkIGRlY2lzaW9ucy4gR3JvdXBpbmcgYW5kIGFsaWFzIHJ1bGVzIGFwcGVhciBpbiBlYWNoIGdhbWUncyBjb3ZlcmFnZSBub3Rlcy4gfAp8IGBkYXRhLyotc291cmNlcy5qc29uYCB8IE9uZSBzb3VyY2UgcGVyIHJvdyB3aXRoIElELCB0aXRsZSwgbmFtZWQgYXV0aG9yIG9yIGNvbGxlY3RpdmUsIHNpdGUsIFVSTCwgc291cmNlIGtpbmQsIHdpdGhpbi1wYWdlIGxvY2F0b3IsIGFuZCB0aGUgc3VwcG9ydGVkIGNsYWltLiBXZWIgcGFnZXMgY2FuIGNoYW5nZS4gfAp8IGBkYXRhLyotYXRsYXMuanNvbmAgfCBPbmUgZGlyZWN0ZWQgcGxheWFibGUgc3ViZ3JhcGggZm9yIGEgZ2FtZS4gYHN0YXJ0YCBzZWxlY3RzIGEgbm9kZS4gYGluaXRpYWxgLCBpZiBzdXBwbGllZCwgcHJvdmlkZXMgc3RhcnRpbmcgZmxhZyB2YWx1ZXMuIHwKfCBBdGxhcyBub2RlcyB8IGBpZGAsIGBsYWJlbGAsIGBkZXRhaWxgLCBga2luZGAsIGB0YWdzYCBhbmQgb3B0aW9uYWwgbGlua2VkIGBkZWNpc2lvbmAuIGBlbmRpbmdgIG1lYW5zIGEgZGVjbGFyZWQgdGVybWluYWwgaW4gdGhlIGRpc3BsYXllZCB0aHJlYWQuIFNvbWUgdGVybWluYWxzIGNhbiBiZSBhbmFseXNpcyBib3VuZGFyaWVzIG9yIHNjZW5lIHZhcmlhbnRzLiB8CnwgQXRsYXMgZWRnZXMgfCBgZnJvbWAsIGB0b2AsIGBsYWJlbGAsIGBraW5kYCwgYHJlcXVpcmVzYCwgYHNldHNgIGFuZCBzb3VyY2UgSURzLiBBbGwgbGlzdGVkIGd1YXJkcyBtdXN0IG1hdGNoLiBBIG1pc3NpbmcgZmxhZyBmYWlscyBhbiBleHBsaWNpdCBndWFyZCwgaW5jbHVkaW5nIGEgZ3VhcmQgZm9yIGZhbHNlLiBUcmF2ZXJzYWwgY29waWVzIGVhcmxpZXIgc3RhdGUgYW5kIGFwcGxpZXMgdGhlIGVkZ2UncyBhc3NpZ25tZW50cy4gQSBgYnJpZGdlYCBjYW4gY29tcHJlc3MgdW5tb2RlbGVkIHNjZW5lcyBvciBhIHN0YXRlZCBzZXF1ZW5jZSBvZiBhY3Rpb25zLiB8CgojIyBXaGF0IHRoZSBzZXZlbiBkaW1lbnNpb25zIGRlc2NyaWJlCgp8IERpbWVuc2lvbiB8IEluY2x1ZGUgfCBDb2RpbmcgYm91bmRhcnkgfAp8LS0tfC0tLXwtLS18CnwgUm91dGUgfCBOYW1lZCBtaXNzaW9uLCBzY2VuZSwgbG9jYXRpb24gb3IgcHJvZ3Jlc3Npb24gc2VnbWVudCBlbmNvdW50ZXJlZCB8IENvbXBhcmVzIHRoZSBhY3R1YWwgcm91dGUgdW5kZXIgdGhlIHJvdydzIHN0YXRlZCBjb250aW51YXRpb24gfAp8IEVuZGluZyB8IEFjY2Vzc2libGUgb3IgcmVhbGl6ZWQgdGVybWluYWwgc3Rvcnkgb3V0Y29tZSwgYXMgbmFtZWQgaW4gdGhlIG9ic2VydmF0aW9uIHwgU3BlY2lmeSB0ZXJtaW5hbCBkZWZpbml0aW9uIGFuZCBjb250aW51YXRpb24uIEEgcm91dGUgbmFtZSBieSBpdHNlbGYgZG9lcyBub3QgZXN0YWJsaXNoIGEgZGlmZmVyZW50IGVuZGluZy4gfAp8IFdvcmxkIHwgUGVyc2lzdGVudCBmYWN0aW9uLCBzZXR0bGVtZW50LCBpbnN0aXR1dGlvbmFsIG9yIG90aGVyIGV4dGVybmFsIHN0YXRlIHwgU2VwYXJhdGUgZXh0ZXJuYWwgY2hhbmdlcyBmcm9tIHRoZSBmYXRlIG9mIGEgc2luZ2xlIHBlcnNvbiB8CnwgQ2hhcmFjdGVyIHwgU3Vydml2YWwsIGRlYXRoLCBsb2NhdGlvbiBvciBmYXRlIG9mIGFuIGlkZW50aWZpZWQgY2hhcmFjdGVyIHwgS2VlcCBmYWN0cyBhYm91dCBhIHBlcnNvbidzIGNvbmRpdGlvbiBkaXN0aW5jdCBmcm9tIHRoZWlyIHJlbGF0aW9uc2hpcCB0byB0aGUgcGxheWVyIHwKfCBPcHBvcnR1bml0eSB8IEZ1dHVyZSBhdmFpbGFibGUgb3IgbG9ja2VkIHF1ZXN0LCBhY3Rpb24sIHZpc2l0IG9yIG9wdGlvbiBzZXQgfCBEaXN0aW5ndWlzaCBhdmFpbGFiaWxpdHkgZnJvbSBhIGxhdGVyIGFjdGlvbiBhY3R1YWxseSB0YWtlbiB8CnwgUmVsYXRpb25zaGlwIHwgQWxsaWFuY2UsIHRydXN0LCBob3N0aWxpdHksIGNvbXBhbmlvbiBhY2Nlc3Mgb3Igb3RoZXIgc291cmNlZCByZWxhdGlvbiB8IE5hbWUgYm90aCBwYXJ0aWVzLCBhbmQgZGVzY3JpYmUgd2hldGhlciB0aGUgZmFjdCBpcyBpbnRlcnBlcnNvbmFsIG9yIGZhY3Rpb25hbCB8CnwgSWRlbnRpdHkgfCBBdXRob3JlZCBiYWNrc3RvcnksIGV4cHJlc3NpdmUgc3RhbmNlIG9yIHJvbGUgdGhhdCB0aGUgY2hvaWNlIHBlcm1pdHMgfCBEbyBub3QgaW5mZXIgdGhlIHBsYXllcidzIHBlcnNvbmFsaXR5IG9yIGVuam95bWVudCBmcm9tIGFuIG9wdGlvbiB8CgpBIGxhYmVsIGNhbiBiZSBjb250ZXN0YWJsZSBiZXR3ZWVuIGRpbWVuc2lvbnMuIEEgY29tcGFuaW9uIGRpc21pc3NhbCBtYXkgZGVzY3JpYmUgYW4gaW50ZXJwZXJzb25hbCByZWxhdGlvbiwgYSBmdXR1cmUgb3B0aW9uLCBvciBib3RoLiBDb2RlIHRoZSBzZXBhcmF0ZWx5IGV2aWRlbmNlZCBpbXBsaWNhdGlvbnMsIGRvY3VtZW50IHRoZSBkaXN0aW5jdGlvbiBhbmQgcmV0YWluIGRpbWVuc2lvbi1sZXZlbCByZXN1bHRzLiBBdm9pZCBkdXBsaWNhdGluZyBvbmUgc2VudGVuY2UgYWNyb3NzIGRpbWVuc2lvbnMgc29sZWx5IHRvIGluY3JlYXNlIGEgc2NvcmUuCgojIyBIb3Jpem9ucyBhbmQgZXZpZGVuY2UKCmBub3dgIGNvdmVycyB0aGUgY2hvaWNlIGFuZCBpdHMgcHJveGltYXRlIHNjZW5lIG9yIHF1ZXN0IGNvbnNlcXVlbmNlLiBgbGF0ZXJgIG5hbWVzIGEgcGFydGljdWxhciBzdWJzZXF1ZW50IHF1ZXN0LCBlbmNvdW50ZXIgb3IgbmFycmF0aXZlIGNoZWNrcG9pbnQuIGBlbmRgIGNvbmNlcm5zIHRoZSBkb2N1bWVudGVkIGVuZGdhbWUsIGVwaWxvZ3VlIG9yIHRlcm1pbmFsIGNhbXBhaWduIHN0YXRlIHNwZWNpZmllZCBpbiB0aGUgcm93LiBUaGVzZSBhcmUgbmFycmF0aXZlIGNoZWNrcG9pbnRzIHdpdGhvdXQgYSBjb21tb24gZWxhcHNlZCBkdXJhdGlvbi4gQSBkb2N1bWVudGVkIHNhbWUgb3V0Y29tZSBpcyBhIHBvc2l0aXZlIGZhY3R1YWwgY2xhaW06IGl0IG5lZWRzIGV2aWRlbmNlIGp1c3QgYXMgYSBkaWZmZXJpbmcgb3V0Y29tZSBkb2VzLiBBIGd1aWRlJ3Mgc2lsZW5jZSBhYm91dCBhIGh5cG90aGV0aWNhbCBjb25zZXF1ZW5jZSBpcyBpbnN1ZmZpY2llbnQuCgojIyBBZGRpbmcgYSByb3cKCjEuIEVzdGFibGlzaCBhIGNvbW1vbiBzYXZlZC13b3JsZCBiYXNlbGluZSBhbmQgY2hvb3NlIGEgdW5pdCBvZiBkZWNpc2lvbi4gV3JpdGUgZG93biBhbnkgbGF0ZXIgcGxheWVyIHBvbGljeSBuZWVkZWQgdG8gY29tcGFyZSBvdXRjb21lcy4KMi4gTGlzdCBmZWFzaWJsZSBhbHRlcm5hdGl2ZXMgYW5kIGRvY3VtZW50IGVhY2ggd2l0aCBzb3VyY2UgbG9jYXRvcnMgb3IgcmVwZWF0YWJsZSBzYXZlL3JlcGxheSBub3Rlcy4gSWYgdGhlIHNldCBpcyBhIHN1YnNldCwgbmFtZSB0aGUgb21pdHRlZCBvcHRpb25zIGFuZCB0aGUgcmVhc29uLgozLiBGb3IgZWFjaCBkaW1lbnNpb24gYW5kIGNoZWNrcG9pbnQsIHNlbGVjdCBvbmUgbmFycm93bHkgZGVmaW5lZCBvdXRjb21lIHNldCB1c2luZyB0aGUgc2FtZSB0b2tlbiB2b2NhYnVsYXJ5IGFuZCBncmFudWxhcml0eSBhY3Jvc3MgYWx0ZXJuYXRpdmVzLiBSZXRhaW4gYWJzZW50IG9yIHVuY2VydGFpbiBvYnNlcnZhdGlvbnMgZXhwbGljaXRseS4KNC4gTGluayBldmlkZW5jZSBhdCBib3RoIGRlY2lzaW9uIGFuZCBvYnNlcnZhdGlvbiBsZXZlbC4gQ2hlY2sgdGhlIGluZGV4ZWQgcXVlc3QsIHVwZGF0ZSBncmFwaCBmbGFncyBvbmx5IHdoZW4gdGhlIHJlbGV2YW50IHRyYW5zaXRpb24gaXMgaW5zaWRlIGl0cyBwdWJsaXNoZWQgc2NvcGUsIGFuZCByZWNvcmQgcmVsZWFzZSBjaGFuZ2VzLgo1LiBGcm9tIHRoZSBwcm9qZWN0IGRpcmVjdG9yeSBydW4gYHB5dGhvbiBhbmFseXNpcy9ydW4ucHlgIGFuZCBgcHl0aG9uIC1tIHVuaXR0ZXN0IGRpc2NvdmVyIC1zIHRlc3RzIC1wICJ0ZXN0XyoucHkiYC4gSW5zcGVjdCB0aGUgYWZmZWN0ZWQgc2NvcmVzLCBvdXRwdXQgdGFibGVzIGFuZCBhdGxhcyBwYXRocy4gSGF2ZSBhIHNlY29uZCBjb2RlciByZXZpZXcgY29tcGFyaXNvbiBiYXNlbGluZXMsIGxhYmVsIGdyYW51bGFyaXR5LCBub24tZWZmZWN0cyBhbmQgZXhjbHVzaW9ucyBiZWZvcmUgZXhwYW5kaW5nIGluZmVyZW5jZS4KClRoZSBkZXJpdmVkIGBjb3ZlcmFnZWAgaW4gYG91dHB1dHNgIGlzIHdlaWdodGVkIG9ic2VydmF0aW9uIGNvdmVyYWdlLiBUaGUgcGVyLXF1ZXN0IGBjb3ZlcmFnZWAgaW4gdGhlIHJhdyBpbnZlbnRvcnkgaXMgYW4gZWRpdG9yaWFsIHN0YXR1cy4gVGhleSB1c2UgZGlmZmVyZW50IHVuaXRzLgo=" download="codebook.md">Download the Markdown source</a></p></main>
+</body></html>

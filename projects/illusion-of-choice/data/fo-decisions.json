@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "FO01",
+    "game": "fo",
+    "title": "The visitor at the door",
+    "quest": "War Never Changes",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "A Vault-Tec representative has just said that your family qualifies for the local shelter. Compare two replies to that offer in the standard prologue. Continue the conversation and register in both cases.",
+    "prompt": "How do you answer the offer?",
+    "tags": [
+      "Vault-Tec",
+      "Expression",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S03",
+      "FO-S04"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Two replies sampled from the dialogue wheel. Tone is an interpretation of the spoken line. Only the opening sequence is traced.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Welcome the offer",
+        "immediate": "You respond warmly to the offer of a place for your family.",
+        "later": "The representative gets the information needed for admission. Your family enters Vault 111."
+      },
+      {
+        "id": "b",
+        "label": "Tell him to leave",
+        "immediate": "You try to dismiss him. He presses on with the paperwork.",
+        "later": "Continuing the prologue still takes your registered family to Vault 111."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "identity",
+        "horizon": "now",
+        "label": "Stance voiced at the door",
+        "values": [
+          [
+            "Welcoming"
+          ],
+          [
+            "Dismissive"
+          ]
+        ],
+        "sources": [
+          "FO-S03"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Shelter reached after registering",
+        "values": [
+          [
+            "Entry to Vault 111"
+          ],
+          [
+            "Entry to Vault 111"
+          ]
+        ],
+        "sources": [
+          "FO-S03",
+          "FO-S04"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "later",
+        "label": "Household's registration",
+        "values": [
+          [
+            "Family registered"
+          ],
+          [
+            "Family registered"
+          ]
+        ],
+        "sources": [
+          "FO-S03",
+          "FO-S04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO02",
+    "game": "fo",
+    "title": "Darla at the vault exit",
+    "quest": "Unlikely Valentine",
+    "phase": "early",
+    "visibility": "explicit",
+    "context": "Nick Valentine is free. Darla and the gang leader Skinny Malone block the exit from Vault 114. Compare a successful appeal to Darla with the violent resolution in which Darla dies. In both cases the protagonist and Nick escape.",
+    "prompt": "What do you do at the exit?",
+    "tags": [
+      "Nick Valentine",
+      "Darla",
+      "Character fate",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S05",
+      "FO-S06"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The peaceful branch conditions on a successful speech check and leaving during the permitted interval. Other replies, a separate vision-assisted exit, and cases where fighting starts after a truce are outside the pair.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Persuade Darla to go home",
+        "immediate": "Your appeal to her family leads Darla to leave. Take the chance to walk out.",
+        "later": "Nick returns to his detective agency. Darla leaves the immediate encounter alive."
+      },
+      {
+        "id": "b",
+        "label": "Fight the gang",
+        "immediate": "The standoff becomes a fight. In this branch Darla dies during the escape.",
+        "later": "Nick also returns to his detective agency."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Vault-escape scene",
+        "values": [
+          [
+            "Negotiated departure"
+          ],
+          [
+            "Fight at the exit"
+          ]
+        ],
+        "sources": [
+          "FO-S05",
+          "FO-S06"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Darla after the confrontation",
+        "values": [
+          [
+            "Darla alive"
+          ],
+          [
+            "Darla dead"
+          ]
+        ],
+        "sources": [
+          "FO-S06"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Location of the next meeting with Nick",
+        "values": [
+          [
+            "Valentine Detective Agency"
+          ],
+          [
+            "Valentine Detective Agency"
+          ]
+        ],
+        "sources": [
+          "FO-S05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO03",
+    "game": "fo",
+    "title": "Hear Kellogg out?",
+    "quest": "Reunions",
+    "phase": "early",
+    "visibility": "implicit",
+    "context": "Kellogg is the person you have tracked to Fort Hagen while looking for your son. He offers to talk. Compare staying for the exchange with starting the confrontation before he can give his account. Retrieve the evidence and continue the investigation in both cases.",
+    "prompt": "Do you give him time to explain?",
+    "tags": [
+      "Kellogg",
+      "Nick Valentine",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S07",
+      "FO-S08"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "An action can interrupt a conversation here. This comparison tracks access to Kellogg's spoken account, his fate and the subsequent investigation. It excludes tactics and damage.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Hear his account",
+        "immediate": "Kellogg discusses the kidnapping and the Institute with you before the confrontation.",
+        "later": "He dies. His terminal and the investigation in Diamond City remain on the route."
+      },
+      {
+        "id": "b",
+        "label": "Interrupt the meeting",
+        "immediate": "The confrontation starts before you hear his account.",
+        "later": "He dies. You can still obtain the lead from his terminal and return to Diamond City."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Did the exchange with Kellogg take place?",
+        "values": [
+          [
+            "Heard Kellogg's account"
+          ],
+          [
+            "Skipped Kellogg's account"
+          ]
+        ],
+        "sources": [
+          "FO-S07",
+          "FO-S08"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "later",
+        "label": "Kellogg at the close of the quest",
+        "values": [
+          [
+            "Kellogg dead"
+          ],
+          [
+            "Kellogg dead"
+          ]
+        ],
+        "sources": [
+          "FO-S07",
+          "FO-S08"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Source still available for the lead",
+        "values": [
+          [
+            "Kellogg's terminal"
+          ],
+          [
+            "Kellogg's terminal"
+          ]
+        ],
+        "sources": [
+          "FO-S07"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Investigative destination",
+        "values": [
+          [
+            "Diamond City"
+          ],
+          [
+            "Diamond City"
+          ]
+        ],
+        "sources": [
+          "FO-S07",
+          "FO-S08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO04",
+    "game": "fo",
+    "title": "Who builds the relay?",
+    "quest": "The Molecular Level",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "You have Virgil's plans for a device that can reach the Institute. All three groups have been contacted and their assistance requirements met. Construct and use the device under each alternative.",
+    "prompt": "Who do you ask to help build it?",
+    "tags": [
+      "Railroad",
+      "Minutemen",
+      "Brotherhood of Steel",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S09",
+      "FO-S10",
+      "FO-S31",
+      "FO-S11"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The quest can arrive before all three groups are available. The comparison fixes prior recruitment. It does not infer a player's eventual allegiance from a construction partner.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Ask the Minutemen",
+        "immediate": "Sturges helps you assemble the signal interceptor.",
+        "later": "It sends you to the Institute. You can still make later faction commitments."
+      },
+      {
+        "id": "b",
+        "label": "Ask the Railroad",
+        "immediate": "Tinker Tom helps you assemble the signal interceptor.",
+        "later": "It sends you to the Institute. Further Railroad work has its own requirements."
+      },
+      {
+        "id": "c",
+        "label": "Ask the Brotherhood",
+        "immediate": "Proctor Ingram helps you assemble the signal interceptor.",
+        "later": "It sends you to the Institute. The final Brotherhood campaign still has its own commitments."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Construction contact",
+        "values": [
+          [
+            "Sturges"
+          ],
+          [
+            "Tinker Tom"
+          ],
+          [
+            "Proctor Ingram"
+          ]
+        ],
+        "sources": [
+          "FO-S09",
+          "FO-S10"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Destination of the first trip",
+        "values": [
+          [
+            "Institute relay"
+          ],
+          [
+            "Institute relay"
+          ],
+          [
+            "Institute relay"
+          ]
+        ],
+        "sources": [
+          "FO-S09",
+          "FO-S10"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "First meeting available after arrival",
+        "values": [
+          [
+            "Meet Father"
+          ],
+          [
+            "Meet Father"
+          ],
+          [
+            "Meet Father"
+          ]
+        ],
+        "sources": [
+          "FO-S09",
+          "FO-S11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO05",
+    "game": "fo",
+    "title": "Father's invitation",
+    "quest": "Institutionalized",
+    "phase": "middle",
+    "visibility": "explicit",
+    "context": "On the first visit to the Institute, its leader, called Father, offers you a place there. Compare formal acceptance with a final refusal and departure. Keep the accepted relationship intact through the first Institute assignment.",
+    "prompt": "Do you accept his invitation?",
+    "tags": [
+      "Father",
+      "Institute",
+      "Lockout"
+    ],
+    "sources": [
+      "FO-S11",
+      "FO-S12",
+      "FO-S31"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "A hesitant reply is different from the completed refusal coded here. Declining and leaving is distinct from attacking Institute personnel. No broader faction hostility is assumed from this conversation.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Accept and stay",
+        "immediate": "Father invites you to meet the department heads.",
+        "later": "Completing the introductions makes the Institute campaign available, including Synth Retention."
+      },
+      {
+        "id": "b",
+        "label": "Refuse and leave",
+        "immediate": "You reject the offer and return to the relay to leave.",
+        "later": "You lose the chance to carry out the Institute's own campaign in this progression."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Immediate objective",
+        "values": [
+          [
+            "Meet the department heads"
+          ],
+          [
+            "Leave the Institute"
+          ]
+        ],
+        "sources": [
+          "FO-S11",
+          "FO-S12"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Player's standing with the Institute",
+        "values": [
+          [
+            "Institute recruit"
+          ],
+          [
+            "Offer declined"
+          ]
+        ],
+        "sources": [
+          "FO-S11",
+          "FO-S12"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "First Institute campaign assignment",
+        "values": [
+          [
+            "Synth Retention"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S11",
+          "FO-S12",
+          "FO-S31"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO06",
+    "game": "fo",
+    "title": "Four people in the basement",
+    "quest": "The Battle of Bunker Hill",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "The Institute sends you to reclaim four escaped synths, artificial people sheltering at Bunker Hill. Compare applying one resolution to the whole group. Leave the fighting and report to Father in all three branches.",
+    "prompt": "What happens to the four fugitives?",
+    "tags": [
+      "Institute",
+      "Railroad",
+      "Brotherhood of Steel",
+      "Character fate",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S13",
+      "FO-S14",
+      "FO-S15"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The alternatives group individual interactions. Mixed outcomes, loot, and the allegiance of incidental combatants are outside the comparison. The subsequent conversation with Father is a separate decision.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Return them to the Institute",
+        "immediate": "The four synths are reset and taken back into Institute custody.",
+        "later": "Father treats the recovery as a successful operation when you meet him on the roof."
+      },
+      {
+        "id": "b",
+        "label": "Let them go",
+        "immediate": "The four escapees stay out of Institute custody. Their escort opposes the release.",
+        "later": "Father wants an explanation when you meet him on the roof."
+      },
+      {
+        "id": "c",
+        "label": "Kill the four fugitives",
+        "immediate": "None of the four returns alive to the Institute.",
+        "later": "Father also asks what went wrong when you report to him."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Status of the four people as a group",
+        "values": [
+          [
+            "Reclaimed and reset"
+          ],
+          [
+            "Free of Institute custody"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "FO-S13",
+          "FO-S14"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Location of the debrief",
+        "values": [
+          [
+            "C.I.T. ruins rooftop"
+          ],
+          [
+            "C.I.T. ruins rooftop"
+          ],
+          [
+            "C.I.T. ruins rooftop"
+          ]
+        ],
+        "sources": [
+          "FO-S13",
+          "FO-S14",
+          "FO-S15"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "later",
+        "label": "Father's initial assessment on the roof",
+        "values": [
+          [
+            "Praises recovery"
+          ],
+          [
+            "Demands an explanation"
+          ],
+          [
+            "Demands an explanation"
+          ]
+        ],
+        "sources": [
+          "FO-S14"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO07",
+    "game": "fo",
+    "title": "What do you tell Father?",
+    "quest": "The Battle of Bunker Hill",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "You released the four synths. Father asks about the failed operation on the roof of the C.I.T. ruins. Compare two completed dialogue paths, one that keeps cooperation open and one taken through the break with Father.",
+    "prompt": "How do you explain the failed recovery?",
+    "tags": [
+      "Institute",
+      "Father",
+      "Delayed consequence",
+      "Lockout"
+    ],
+    "sources": [
+      "FO-S14",
+      "FO-S15",
+      "FO-S37"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The exact sequence of intermediate dialogue prompts can vary. This row codes the ambush account and a sustained admission of responsibility ending in expulsion. An admission taken in isolation is not a guaranteed trigger.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Attribute the failure to the ambush",
+        "immediate": "Father is dissatisfied with the operation, but lets you continue working with him.",
+        "later": "The next Institute assignment, Mankind – Redefined, can proceed."
+      },
+      {
+        "id": "b",
+        "label": "Own the release and break with Father",
+        "immediate": "You take responsibility and carry the disagreement through to expulsion.",
+        "later": "The Institute campaign is closed. Later missions for Father are unavailable."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "identity",
+        "horizon": "now",
+        "label": "Explanation the protagonist gives",
+        "values": [
+          [
+            "External ambush"
+          ],
+          [
+            "Deliberate defiance"
+          ]
+        ],
+        "sources": [
+          "FO-S14",
+          "FO-S37"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Institute standing after the conversation",
+        "values": [
+          [
+            "Cooperation continues"
+          ],
+          [
+            "Expelled"
+          ]
+        ],
+        "sources": [
+          "FO-S14",
+          "FO-S15",
+          "FO-S37"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Next Institute assignment available",
+        "values": [
+          [
+            "Mankind – Redefined"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S14",
+          "FO-S15",
+          "FO-S37"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO08",
+    "game": "fo",
+    "title": "Will Danse walk away?",
+    "quest": "Blind Betrayal",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "Danse, a Brotherhood soldier exposed as a synth, is alive outside Listening Post Bravo. Elder Maxson demands his execution. Fix a history where the protagonist can succeed at persuasion. After a successful defense, invite Danse to stay in the Commonwealth. Report back for promotion in both branches.",
+    "prompt": "Will you defend Danse before Maxson?",
+    "tags": [
+      "Danse",
+      "Elder Maxson",
+      "Brotherhood of Steel",
+      "Character fate"
+    ],
+    "sources": [
+      "FO-S16",
+      "FO-S17"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Both alternatives begin after Danse has left the bunker alive. A failed defense, voluntary departure, and changes caused by later hostility are not included.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Defend him and win exile",
+        "immediate": "Maxson lets Danse live but forces him out of the Brotherhood.",
+        "later": "Danse can travel with you again if he stays. You still receive the Brotherhood promotion."
+      },
+      {
+        "id": "b",
+        "label": "Carry out the execution",
+        "immediate": "Danse dies at Maxson's demand.",
+        "later": "He is unavailable as a companion. You still receive the Brotherhood promotion."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Danse after the confrontation",
+        "values": [
+          [
+            "Alive in exile"
+          ],
+          [
+            "Dead"
+          ]
+        ],
+        "sources": [
+          "FO-S16",
+          "FO-S17"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Danse as a potential companion",
+        "values": [
+          [
+            "Travel with Danse"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S16",
+          "FO-S17"
+        ]
+      },
+      {
+        "dimension": "identity",
+        "horizon": "later",
+        "label": "Player's Brotherhood rank on reporting back",
+        "values": [
+          [
+            "Paladin"
+          ],
+          [
+            "Paladin"
+          ]
+        ],
+        "sources": [
+          "FO-S16",
+          "FO-S17"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO09",
+    "game": "fo",
+    "title": "The Mass Fusion crossing",
+    "quest": "Mass Fusion",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "The Institute and the Brotherhood both seek an energy component from the same building. Both still accept you. Fix a history where Ingram is available and the Brotherhood's operations, including Tactical Thinking where required, permit the flight. For the ending comparison, finish the faction campaign whose transport you take.",
+    "prompt": "Whose transport will you actually take?",
+    "tags": [
+      "Institute",
+      "Brotherhood of Steel",
+      "Lockout",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S18",
+      "FO-S19",
+      "FO-S20",
+      "FO-S31",
+      "FO-S32"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The alternatives include any required notification and the final travel confirmation. Telling Ingram alone does not enact the flight commitment. The projected endings assume continued loyalty and successful completion. A later defection to the Minutemen falls outside that policy.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Confirm the Institute relay",
+        "immediate": "You teleport to Mass Fusion on the Institute operation. The Brotherhood becomes an enemy.",
+        "later": "The Brotherhood campaign is closed. Finishing the Institute campaign leads to Nuclear Family."
+      },
+      {
+        "id": "b",
+        "label": "Board the Brotherhood aircraft",
+        "immediate": "You fly to Mass Fusion for the Brotherhood. The Institute becomes an enemy.",
+        "later": "The Institute campaign is closed. Finishing the Brotherhood campaign leads to its version of The Nuclear Option."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Operation entered",
+        "values": [
+          [
+            "Mass Fusion"
+          ],
+          [
+            "Spoils of War"
+          ]
+        ],
+        "sources": [
+          "FO-S18",
+          "FO-S19",
+          "FO-S20"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Faction made hostile",
+        "values": [
+          [
+            "Brotherhood of Steel"
+          ],
+          [
+            "Institute"
+          ]
+        ],
+        "sources": [
+          "FO-S18",
+          "FO-S19",
+          "FO-S20"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Building visited for the recovery operation",
+        "values": [
+          [
+            "Mass Fusion building"
+          ],
+          [
+            "Mass Fusion building"
+          ]
+        ],
+        "sources": [
+          "FO-S18",
+          "FO-S19",
+          "FO-S20"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Eligible campaigns among Institute and Brotherhood only",
+        "values": [
+          [
+            "Institute campaign"
+          ],
+          [
+            "Brotherhood campaign"
+          ]
+        ],
+        "sources": [
+          "FO-S18",
+          "FO-S19",
+          "FO-S31"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Faction resolution under continued loyalty",
+        "values": [
+          [
+            "Institute"
+          ],
+          [
+            "Brotherhood of Steel"
+          ]
+        ],
+        "sources": [
+          "FO-S31",
+          "FO-S32"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "end",
+        "label": "Institute facility under the same policy",
+        "values": [
+          [
+            "Institute stands"
+          ],
+          [
+            "Institute destroyed"
+          ]
+        ],
+        "sources": [
+          "FO-S18",
+          "FO-S31",
+          "FO-S32"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO10",
+    "game": "fo",
+    "title": "The people outside Wallace's house",
+    "quest": "Pinned",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "Institute personnel have come to recruit scientist Wallace. Fix a history in which the Minutemen answer his call, the protagonist can persuade them to stand down, and the Institute is still friendly. Complete the selected response, including the rescue or recruitment.",
+    "prompt": "Whose side do you take at the house?",
+    "tags": [
+      "Minutemen",
+      "Institute",
+      "Wallace",
+      "Conditional choice"
+    ],
+    "sources": [
+      "FO-S21",
+      "FO-S22"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "With a different settlement history, Gunners may appear here. This pair compares siding with the Minutemen against persuading them to withdraw and then securing Wallace's cooperation. The precise fate of every participant is uncoded.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Talk the Minutemen down",
+        "immediate": "The militia stands down and lets you speak with the Institute team and Wallace.",
+        "later": "Recruit Wallace and the Institute's reactor project can proceed to Powering Up."
+      },
+      {
+        "id": "b",
+        "label": "Support the Minutemen's intervention",
+        "immediate": "You join the militia against the Institute team. The Institute turns hostile in this resolution.",
+        "later": "You can no longer continue the Institute's reactor campaign."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Resolution of the standoff",
+        "values": [
+          [
+            "Militia withdraws"
+          ],
+          [
+            "Protagonist backs intervention"
+          ]
+        ],
+        "sources": [
+          "FO-S21",
+          "FO-S22"
+        ]
+      },
+      {
+        "dimension": "relationship",
+        "horizon": "now",
+        "label": "Standing with the Institute",
+        "values": [
+          [
+            "Retained"
+          ],
+          [
+            "Hostile"
+          ]
+        ],
+        "sources": [
+          "FO-S21",
+          "FO-S22"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Institute's following assignment",
+        "values": [
+          [
+            "Powering Up"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S21",
+          "FO-S22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO11",
+    "game": "fo",
+    "title": "What should the broadcast sound like?",
+    "quest": "Powering Up",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "Father asks you to address the Commonwealth on behalf of the Institute. Compare two consistent versions of the speech at the recording microphone. Complete the following transmitter work and hold subsequent faction choices fixed.",
+    "prompt": "How do you speak to the Commonwealth?",
+    "tags": [
+      "Institute",
+      "Expression",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S23",
+      "FO-S24",
+      "FO-S36"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "These are bundles of several phrasing decisions that the guides describe at opposite ends of the tonal range. Mixed speeches are possible. The classified tone is an interpretation, and no reaction from a player or audience is measured.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Reassure the public",
+        "immediate": "Deliver the address in a conciliatory voice.",
+        "later": "The message goes through the Diamond City transmitter. Its wording leaves the faction outcome available under the same later choices."
+      },
+      {
+        "id": "b",
+        "label": "Assert the Institute's authority",
+        "immediate": "Deliver the address in a more threatening voice.",
+        "later": "The transmitter task and faction outcome remain available under the same later choices."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "identity",
+        "horizon": "now",
+        "label": "Voiced public stance",
+        "values": [
+          [
+            "Reassuring"
+          ],
+          [
+            "Threatening"
+          ]
+        ],
+        "sources": [
+          "FO-S23",
+          "FO-S24"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Next transmission task",
+        "values": [
+          [
+            "Diamond City transmitter"
+          ],
+          [
+            "Diamond City transmitter"
+          ]
+        ],
+        "sources": [
+          "FO-S23",
+          "FO-S24"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "If later choices all follow the Institute campaign",
+        "values": [
+          [
+            "Institute"
+          ],
+          [
+            "Institute"
+          ]
+        ],
+        "sources": [
+          "FO-S23",
+          "FO-S24",
+          "FO-S36"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO12",
+    "game": "fo",
+    "title": "An order against the Railroad",
+    "quest": "End of the Line",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "The Institute orders you to eliminate the Railroad. Its leader Desdemona is alive, the Brotherhood airship is intact, and you have already infiltrated the Institute for the Railroad. At its headquarters, compare carrying out the order with warning Desdemona and completing the undercover operation. For epilogues, continue with the faction you assisted.",
+    "prompt": "Do you carry out the order or help the Railroad?",
+    "tags": [
+      "Institute",
+      "Railroad",
+      "Desdemona",
+      "Lockout"
+    ],
+    "sources": [
+      "FO-S25",
+      "FO-S26",
+      "FO-S27",
+      "FO-S31",
+      "FO-S32"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "A warning alone need not fail the Institute quest immediately. This pair conditions the later and ending observations on continued allegiance and successful completion. The later Brotherhood attack and its warning are separate events.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Carry out Father's order",
+        "immediate": "You turn on Desdemona and eliminate the Railroad leadership.",
+        "later": "Report back to Father and pursue Airship Down. Under this policy the Institute survives."
+      },
+      {
+        "id": "b",
+        "label": "Warn Desdemona",
+        "immediate": "You tell the Railroad leader what Father has ordered. She wants you to keep your cover.",
+        "later": "Continue its operation, defend its headquarters and finish the Railroad assault on the Institute."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Desdemona after the immediate resolution",
+        "values": [
+          [
+            "Dead"
+          ],
+          [
+            "Alive"
+          ]
+        ],
+        "sources": [
+          "FO-S25",
+          "FO-S26"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Campaign followed under the stated policy",
+        "values": [
+          [
+            "Airship Down"
+          ],
+          [
+            "Precipice of War"
+          ]
+        ],
+        "sources": [
+          "FO-S25",
+          "FO-S26",
+          "FO-S27"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Continuing the Railroad uprising",
+        "values": [
+          [],
+          [
+            "Railroad uprising"
+          ]
+        ],
+        "sources": [
+          "FO-S25",
+          "FO-S26",
+          "FO-S27"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Faction resolution under continued loyalty",
+        "values": [
+          [
+            "Institute"
+          ],
+          [
+            "Railroad"
+          ]
+        ],
+        "sources": [
+          "FO-S25",
+          "FO-S26",
+          "FO-S27",
+          "FO-S31",
+          "FO-S32"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "end",
+        "label": "Institute facility under that policy",
+        "values": [
+          [
+            "Institute stands"
+          ],
+          [
+            "Institute destroyed"
+          ]
+        ],
+        "sources": [
+          "FO-S31",
+          "FO-S32"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO13",
+    "game": "fo",
+    "title": "Sound the evacuation?",
+    "quest": "The Nuclear Option (Minutemen)",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "You are completing the Minutemen assault. At the director's terminal, the alarm is optional. Continue through the reactor and finish this same faction ending under both alternatives. For the later resettlement opportunity, compare otherwise eligible postgame settlement states.",
+    "prompt": "Do you issue the evacuation order?",
+    "tags": [
+      "Minutemen",
+      "Institute",
+      "Preston Garvey",
+      "Delayed consequence"
+    ],
+    "sources": [
+      "FO-S28",
+      "FO-S29",
+      "FO-S30"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The alarm makes relocation possible. No number of survivors is documented. The refugee quest is random and requires suitable settlement conditions, so this row codes eligibility, not receipt.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Issue the evacuation order",
+        "immediate": "The facility broadcasts a warning so its occupants can try to leave.",
+        "later": "The Institute is destroyed. An eligible Minutemen settlement can later receive the refugee-resettlement quest."
+      },
+      {
+        "id": "b",
+        "label": "Proceed without a warning",
+        "immediate": "The facility gets no evacuation order from you before the attack continues.",
+        "later": "The Institute is destroyed. The condition for the refugee-resettlement quest is missing."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "world",
+        "horizon": "now",
+        "label": "Facility-wide alarm status",
+        "values": [
+          [
+            "Evacuation issued"
+          ],
+          [
+            "No evacuation order"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "end",
+        "label": "Possible refugee quest after the ending",
+        "values": [
+          [
+            "Resettle Refugees"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S30"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "end",
+        "label": "Institute facility after detonation",
+        "values": [
+          [
+            "Institute destroyed"
+          ],
+          [
+            "Institute destroyed"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Faction directing the final assault",
+        "values": [
+          [
+            "Minutemen"
+          ],
+          [
+            "Minutemen"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO14",
+    "game": "fo",
+    "title": "The child at the relay",
+    "quest": "The Nuclear Option (Minutemen)",
+    "phase": "late",
+    "visibility": "explicit",
+    "context": "At the end of the Minutemen assault a synth child who looks like Shaun asks to leave with you. Sturges controls the relay. The escape and detonation proceed either way. This scene is specific to the Minutemen.",
+    "prompt": "Will you take the child with you?",
+    "tags": [
+      "Minutemen",
+      "Shaun",
+      "Sturges",
+      "Character fate"
+    ],
+    "sources": [
+      "FO-S28",
+      "FO-S29"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The handling of the child can differ with another faction. The exact settlement where a rescued Shaun lives depends on Sturges. Later errands are opportunities, not guaranteed player behavior.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Bring him out",
+        "immediate": "Sturges arranges for the child to go to safety.",
+        "later": "He lives in a settlement and can later ask you for components."
+      },
+      {
+        "id": "b",
+        "label": "Leave him behind",
+        "immediate": "You tell Sturges the child will stay behind.",
+        "later": "The Institute is destroyed with the child left inside. His later requests are unavailable."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Child's evacuation arrangement",
+        "values": [
+          [
+            "With Sturges"
+          ],
+          [
+            "Left in the Institute"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "character",
+        "horizon": "end",
+        "label": "Shaun after the Minutemen ending",
+        "values": [
+          [
+            "Alive in a settlement"
+          ],
+          [
+            "Lost with the Institute"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "opportunity",
+        "horizon": "end",
+        "label": "Shaun's component errands",
+        "values": [
+          [
+            "Child's component errands"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "end",
+        "label": "Institute facility after detonation",
+        "values": [
+          [
+            "Institute destroyed"
+          ],
+          [
+            "Institute destroyed"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      },
+      {
+        "dimension": "ending",
+        "horizon": "end",
+        "label": "Faction directing the final assault",
+        "values": [
+          [
+            "Minutemen"
+          ],
+          [
+            "Minutemen"
+          ]
+        ],
+        "sources": [
+          "FO-S28",
+          "FO-S29"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO15",
+    "game": "fo",
+    "title": "A vision before the hunt",
+    "quest": "Hunter/Hunted",
+    "phase": "middle",
+    "visibility": "hidden",
+    "context": "You are looking for a courser, an Institute operative. Mama Murphy is alive and able to give the vision for this stage. Compare asking for it now with going straight to the hunt. At the later encounter use the specific reply if available and otherwise complete the confrontation. Retrieve the chip in both branches.",
+    "prompt": "Do you visit Mama Murphy before the encounter?",
+    "tags": [
+      "Mama Murphy",
+      "Institute",
+      "Hidden choice",
+      "Delayed consequence"
+    ],
+    "sources": [
+      "FO-S33",
+      "FO-S34"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "The opportunity comes from The Sight, an optional quest whose visions depend on current progress. Cases in which another vision occurs, and other outcomes of repeated use of chems, are outside this comparison.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Request the vision",
+        "immediate": "Mama Murphy gives you a code that applies to the courser you are hunting.",
+        "later": "A new dialogue reply lets you disable the courser. You can recover the chip."
+      },
+      {
+        "id": "b",
+        "label": "Go straight to the hunt",
+        "immediate": "You do not learn the code before the meeting.",
+        "later": "The special reply is unavailable and the ordinary confrontation follows. You can still recover the chip."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "opportunity",
+        "horizon": "later",
+        "label": "Special reply at the encounter",
+        "values": [
+          [
+            "Use the courser code"
+          ],
+          []
+        ],
+        "sources": [
+          "FO-S33",
+          "FO-S34"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "How the scene with Z2-47 plays out",
+        "values": [
+          [
+            "Verbal deactivation"
+          ],
+          [
+            "Ordinary confrontation"
+          ]
+        ],
+        "sources": [
+          "FO-S33",
+          "FO-S34"
+        ]
+      },
+      {
+        "dimension": "world",
+        "horizon": "later",
+        "label": "Chip recovered after completing the quest",
+        "values": [
+          [
+            "Chip recovered"
+          ],
+          [
+            "Chip recovered"
+          ]
+        ],
+        "sources": [
+          "FO-S33",
+          "FO-S34"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "FO16",
+    "game": "fo",
+    "title": "Someone in the locked room",
+    "quest": "Hunter/Hunted",
+    "phase": "middle",
+    "visibility": "implicit",
+    "context": "The courser is defeated, and you have the chip needed to progress. A captive in a nearby room asks for help. Compare releasing her before leaving with departing while the door is still locked. Continue to the chip investigation in both cases.",
+    "prompt": "Do you release the captive before you leave?",
+    "tags": [
+      "K1-98",
+      "Institute",
+      "Character fate",
+      "Convergence"
+    ],
+    "sources": [
+      "FO-S33",
+      "FO-S35",
+      "FO-S09"
+    ],
+    "validation": "cross-checked",
+    "uncertainty": "Leaving is a deferral. It does not establish that she dies or that the door stays locked forever. The later status of K1-98 elsewhere in the Commonwealth is outside the observation window.",
+    "alternatives": [
+      {
+        "id": "a",
+        "label": "Open the room",
+        "immediate": "K1-98 can explain why she was being hunted and leave the room.",
+        "later": "Your investigation can continue with the recovered chip."
+      },
+      {
+        "id": "b",
+        "label": "Leave her there for now",
+        "immediate": "She remains behind the locked door at your departure.",
+        "later": "Your investigation can continue with the same chip. This comparison stops before a possible return visit."
+      }
+    ],
+    "observations": [
+      {
+        "dimension": "character",
+        "horizon": "now",
+        "label": "Captive's status as you leave",
+        "values": [
+          [
+            "Released"
+          ],
+          [
+            "Still captive"
+          ]
+        ],
+        "sources": [
+          "FO-S33",
+          "FO-S35"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "now",
+        "label": "Opportunity to hear her explanation during this visit",
+        "values": [
+          [
+            "Conversation with K1-98"
+          ],
+          [
+            "Left without the conversation"
+          ]
+        ],
+        "sources": [
+          "FO-S33"
+        ]
+      },
+      {
+        "dimension": "route",
+        "horizon": "later",
+        "label": "Next main investigation",
+        "values": [
+          [
+            "Trace the chip"
+          ],
+          [
+            "Trace the chip"
+          ]
+        ],
+        "sources": [
+          "FO-S33",
+          "FO-S35",
+          "FO-S09"
+        ]
+      }
+    ]
+  }
+]

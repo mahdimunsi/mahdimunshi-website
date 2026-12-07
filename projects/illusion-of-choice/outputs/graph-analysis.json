@@ -1,0 +1,6588 @@
+{
+  "cp": {
+    "authoredNodes": 30,
+    "authoredEdges": 38,
+    "reachableLocations": 30,
+    "reachableConfigurations": 550,
+    "reachableTransitions": 549,
+    "guardedEdges": 5,
+    "unreachableNodes": [],
+    "unreachableEdgeIndices": [],
+    "deadEnds": [],
+    "declaredTerminalCount": 6,
+    "reachableTerminalCount": 6,
+    "terminals": [
+      {
+        "id": "CP-A-devil-r",
+        "label": "The Devil · return",
+        "flagConfigurations": 36,
+        "shortestAtlasSteps": 12
+      },
+      {
+        "id": "CP-A-devil-s",
+        "label": "The Devil · sign",
+        "flagConfigurations": 36,
+        "shortestAtlasSteps": 12
+      },
+      {
+        "id": "CP-A-least",
+        "label": "Path of Least Resistance",
+        "flagConfigurations": 36,
+        "shortestAtlasSteps": 9
+      },
+      {
+        "id": "CP-A-star",
+        "label": "The Star",
+        "flagConfigurations": 18,
+        "shortestAtlasSteps": 11
+      },
+      {
+        "id": "CP-A-sun",
+        "label": "The Sun",
+        "flagConfigurations": 36,
+        "shortestAtlasSteps": 13
+      },
+      {
+        "id": "CP-A-temp",
+        "label": "Temperance",
+        "flagConfigurations": 54,
+        "shortestAtlasSteps": 11
+      }
+    ],
+    "bottlenecks": [
+      {
+        "id": "CP-A-ambush",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s",
+          "CP-A-least",
+          "CP-A-star",
+          "CP-A-sun",
+          "CP-A-temp"
+        ],
+        "all": true
+      },
+      {
+        "id": "CP-A-before",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s",
+          "CP-A-least",
+          "CP-A-star",
+          "CP-A-sun",
+          "CP-A-temp"
+        ],
+        "all": true
+      },
+      {
+        "id": "CP-A-camp",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s",
+          "CP-A-least",
+          "CP-A-star",
+          "CP-A-sun",
+          "CP-A-temp"
+        ],
+        "all": true
+      },
+      {
+        "id": "CP-A-clan",
+        "requiredFor": [
+          "CP-A-star"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-contract",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-corp",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-date",
+        "requiredFor": [
+          "CP-A-sun"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-miko-a",
+        "requiredFor": [
+          "CP-A-star"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-miko-b",
+        "requiredFor": [
+          "CP-A-sun"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-oil",
+        "requiredFor": [
+          "CP-A-sun"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-queen",
+        "requiredFor": [
+          "CP-A-star"
+        ],
+        "all": false
+      },
+      {
+        "id": "CP-A-rescue",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s",
+          "CP-A-least",
+          "CP-A-star",
+          "CP-A-sun",
+          "CP-A-temp"
+        ],
+        "all": true
+      },
+      {
+        "id": "CP-A-roof",
+        "requiredFor": [
+          "CP-A-devil-r",
+          "CP-A-devil-s",
+          "CP-A-least",
+          "CP-A-star",
+          "CP-A-sun",
+          "CP-A-temp"
+        ],
+        "all": true
+      }
+    ],
+    "stateSpecificOptions": [
+      {
+        "node": "CP-A-start",
+        "state": {},
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 0,
+            "label": "Start as a Nomad",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 1,
+            "label": "Start as a Streetkid",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 2,
+            "label": "Start as a Corpo",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-camp",
+        "state": {
+          "background": "Nomad"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Keep the plan private and help",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Disclose the plan to Saul",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-camp",
+        "state": {
+          "background": "Streetkid"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Keep the plan private and help",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Disclose the plan to Saul",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-camp",
+        "state": {
+          "background": "Corpo"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Keep the plan private and help",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Disclose the plan to Saul",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-ambush",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 11,
+            "label": "Go back upstairs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 12,
+            "label": "Take the marked exit",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-before",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 15,
+            "label": "Follow Johnny to the oil fields",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 16,
+            "label": "Head for Embers without Johnny’s side jobs",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.4
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-star",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-oil",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 17,
+            "label": "Challenge Johnny and offer a last chance",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 18,
+            "label": "Acknowledge shared progress and invite Rogue",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s",
+              "CP-A-least",
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 5,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 21,
+            "label": "Ask Panam for help",
+            "terminals": [
+              "CP-A-star",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.9444444444444444
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 4,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Wait for Johnny’s solo proposal and accept",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.8333333333333334
+      },
+      {
+        "node": "CP-A-roof",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 20,
+            "label": "Take Hanako’s offer",
+            "terminals": [
+              "CP-A-devil-r",
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 22,
+            "label": "Ask Rogue to go with Johnny",
+            "terminals": [
+              "CP-A-sun",
+              "CP-A-temp"
+            ]
+          },
+          {
+            "edge": 24,
+            "label": "End the fight on the rooftop",
+            "terminals": [
+              "CP-A-least"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": false,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-a",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Aldecaldos",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 32,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-star"
+            ]
+          },
+          {
+            "edge": 33,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Solo",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-miko-b",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Rogue",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 36,
+            "label": "V takes the body",
+            "terminals": [
+              "CP-A-sun"
+            ]
+          },
+          {
+            "edge": 37,
+            "label": "Johnny takes the body",
+            "terminals": [
+              "CP-A-temp"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Nomad",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Streetkid",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": true,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": true,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "CP-A-contract",
+        "state": {
+          "aldecaldosReady": false,
+          "background": "Corpo",
+          "raid": "Arasaka",
+          "rogueReady": true,
+          "soloOffer": false,
+          "takemuraAlive": false
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 29,
+            "label": "Sign",
+            "terminals": [
+              "CP-A-devil-s"
+            ]
+          },
+          {
+            "edge": 30,
+            "label": "Return to Earth",
+            "terminals": [
+              "CP-A-devil-r"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      }
+    ]
+  },
+  "fo": {
+    "authoredNodes": 31,
+    "authoredEdges": 39,
+    "reachableLocations": 31,
+    "reachableConfigurations": 193,
+    "reachableTransitions": 201,
+    "guardedEdges": 13,
+    "unreachableNodes": [],
+    "unreachableEdgeIndices": [],
+    "deadEnds": [],
+    "declaredTerminalCount": 4,
+    "reachableTerminalCount": 4,
+    "terminals": [
+      {
+        "id": "fo-brotherhood-end",
+        "label": "Brotherhood ending",
+        "flagConfigurations": 9,
+        "shortestAtlasSteps": 9
+      },
+      {
+        "id": "fo-institute-end",
+        "label": "Institute ending",
+        "flagConfigurations": 9,
+        "shortestAtlasSteps": 8
+      },
+      {
+        "id": "fo-militia-end",
+        "label": "Minutemen ending",
+        "flagConfigurations": 12,
+        "shortestAtlasSteps": 12
+      },
+      {
+        "id": "fo-railroad-end",
+        "label": "Railroad ending",
+        "flagConfigurations": 9,
+        "shortestAtlasSteps": 8
+      }
+    ],
+    "bottlenecks": [
+      {
+        "id": "fo-aftermath",
+        "requiredFor": [
+          "fo-militia-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-alarm",
+        "requiredFor": [
+          "fo-militia-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-bunker",
+        "requiredFor": [
+          "fo-brotherhood-end",
+          "fo-institute-end",
+          "fo-militia-end",
+          "fo-railroad-end"
+        ],
+        "all": true
+      },
+      {
+        "id": "fo-child",
+        "requiredFor": [
+          "fo-militia-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-cross",
+        "requiredFor": [
+          "fo-brotherhood-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-flight",
+        "requiredFor": [
+          "fo-brotherhood-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-fusion",
+        "requiredFor": [
+          "fo-brotherhood-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-hq",
+        "requiredFor": [
+          "fo-railroad-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-inside",
+        "requiredFor": [
+          "fo-brotherhood-end",
+          "fo-institute-end",
+          "fo-militia-end",
+          "fo-railroad-end"
+        ],
+        "all": true
+      },
+      {
+        "id": "fo-militia",
+        "requiredFor": [
+          "fo-militia-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-roof",
+        "requiredFor": [
+          "fo-militia-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-standing",
+        "requiredFor": [
+          "fo-brotherhood-end",
+          "fo-institute-end",
+          "fo-railroad-end"
+        ],
+        "all": false
+      },
+      {
+        "id": "fo-uprising",
+        "requiredFor": [
+          "fo-railroad-end"
+        ],
+        "all": false
+      }
+    ],
+    "stateSpecificOptions": [
+      {
+        "node": "fo-plans",
+        "state": {},
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 0,
+            "label": "Ask the Minutemen",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 1,
+            "label": "Ask the Railroad",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 2,
+            "label": "Ask the Brotherhood",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-bunker",
+        "state": {
+          "builder": "Minutemen",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Return all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Free all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 9,
+            "label": "Kill all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "fo-bunker",
+        "state": {
+          "builder": "Railroad",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Return all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Free all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 9,
+            "label": "Kill all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "fo-bunker",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 3,
+        "branches": [
+          {
+            "edge": 7,
+            "label": "Return all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 8,
+            "label": "Free all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-militia-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 9,
+            "label": "Kill all four synths",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.16666666666666666
+      },
+      {
+        "node": "fo-roof",
+        "state": {
+          "builder": "Minutemen",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 12,
+            "label": "Explain it as an ambush",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 13,
+            "label": "Own the decision and break with Father",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-roof",
+        "state": {
+          "builder": "Railroad",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 12,
+            "label": "Explain it as an ambush",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 13,
+            "label": "Own the decision and break with Father",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-roof",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 12,
+            "label": "Explain it as an ambush",
+            "terminals": [
+              "fo-brotherhood-end",
+              "fo-institute-end",
+              "fo-railroad-end"
+            ]
+          },
+          {
+            "edge": 13,
+            "label": "Own the decision and break with Father",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Minutemen",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Minutemen",
+          "crossing": "Institute",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Minutemen",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Minutemen",
+          "crossing": "Institute",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-alarm",
+        "state": {
+          "builder": "Minutemen",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 27,
+            "label": "Issue the evacuation order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 28,
+            "label": "Continue without the order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Minutemen",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Minutemen",
+          "crossing": "Institute",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Railroad",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Railroad",
+          "crossing": "Institute",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Railroad",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Railroad",
+          "crossing": "Institute",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-alarm",
+        "state": {
+          "builder": "Railroad",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 27,
+            "label": "Issue the evacuation order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 28,
+            "label": "Continue without the order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Railroad",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Railroad",
+          "crossing": "Institute",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Brotherhood of Steel",
+          "crossing": "Institute",
+          "fugitives": "returned",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Brotherhood of Steel",
+          "crossing": "Institute",
+          "fugitives": "freed",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-alarm",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 27,
+            "label": "Issue the evacuation order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 28,
+            "label": "Continue without the order",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-cross",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "leadership gone"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 16,
+            "label": "Confirm the Institute relay",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 17,
+            "label": "Board the Brotherhood aircraft",
+            "terminals": [
+              "fo-brotherhood-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-hq",
+        "state": {
+          "brotherhood_hostile": true,
+          "builder": "Brotherhood of Steel",
+          "crossing": "Institute",
+          "fugitives": "dead",
+          "institute_standing": "member",
+          "network_scan": true,
+          "railroad_status": "undercover"
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 22,
+            "label": "Carry out the order",
+            "terminals": [
+              "fo-institute-end"
+            ]
+          },
+          {
+            "edge": 23,
+            "label": "Warn Desdemona and continue her operation",
+            "terminals": [
+              "fo-railroad-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 1.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Minutemen",
+          "evacuation": "issued",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Minutemen",
+          "evacuation": "withheld",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Railroad",
+          "evacuation": "issued",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Railroad",
+          "evacuation": "withheld",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "evacuation": "issued",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      },
+      {
+        "node": "fo-child",
+        "state": {
+          "builder": "Brotherhood of Steel",
+          "evacuation": "withheld",
+          "fugitives": "freed",
+          "institute_standing": "expelled",
+          "network_scan": true
+        },
+        "enabled": 2,
+        "branches": [
+          {
+            "edge": 31,
+            "label": "Bring him out",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          },
+          {
+            "edge": 32,
+            "label": "Leave him in the facility",
+            "terminals": [
+              "fo-militia-end"
+            ]
+          }
+        ],
+        "meanEndpointSetDistance": 0.0
+      }
+    ]
+  }
+}

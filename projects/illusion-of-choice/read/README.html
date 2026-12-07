@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Illusion of Choice · The Illusion of Choice</title><link rel="icon" href="../assets/branch.svg">
+<link rel="stylesheet" href="../style.css"></head><body>
+<a class="skip" href="#document">Skip to document</a>
+<nav class="reader-top" aria-label="Research navigation"><div class="wrap"><a href="../index.html#research">← Research desk</a><a href="../index.html#essay">The Illusion of Choice</a></div></nav>
+<main id="document" class="reader-main"><p class="crumb">Research edition · Mahdi Munshi</p>
+<h1>The Illusion of Choice</h1><p>An interactive game-studies essay by Mahdi Munshi comparing selected decisions in <em>Cyberpunk 2077</em> and <em>Fallout 4</em>. The opening is designed for people who have never played either game.</p>
+<h2 id="open-it">Open it</h2>
+<p>Extract the entire ZIP. Open <strong>projects/illusion-of-choice/index.html</strong> in a modern browser. The extracted site includes an offline edition, both illustrations, both fonts, and its own data. Keep the directory together. External source links require an internet connection.</p>
+<p>For local HTTP preview, open a terminal in the extracted directory <strong>containing</strong> <code>projects/</code> and run the following command. On Windows, <code>py -m http.server 8000</code> is an alternative.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> http.server 8000</span></code></pre></div>
+<p>Open <a href="http://localhost:8000/projects/illusion-of-choice/">the local project</a>. Stop the server with Ctrl+C.</p>
+<h2 id="install-in-the-existing-repository">Install in the existing repository</h2>
+<ol type="1">
+<li>Extract the archive outside the website repository. The archive begins with <code>projects/illusion-of-choice/</code>.</li>
+<li>In your own checkout of <code>mahdimunsi/mahdimunshi-website</code>, replace the existing <code>projects/illusion-of-choice/</code> directory with the extracted directory of that name. Check that <code>index.html</code> sits directly inside it. If using GitHub’s upload UI, upload the contents of that directory into the existing project directory. The old prototype’s separate <code>script.js</code> is no longer referenced.</li>
+<li>Preview the nested path and review your changes. When ready, commit through your normal workflow to the branch that currently publishes the site. The existing homepage, domain and Pages settings can stay as configured.</li>
+<li>After your chosen host completes deployment, visit <a href="https://mahdimunshi.com/projects/illusion-of-choice/">the project URL</a>. Test a case, a weight slider, an atlas step and a research download. All site and data URLs are relative to the project folder. Deployment needs no build, secret, API key or backend.</li>
+</ol>
+<h3 id="hosting-this-directory">Hosting this directory</h3>
+<p>The repository includes a Cloudflare Wrangler configuration with its static assets directory set to <code>./</code>. Placing the project at the path above fits that configuration. For the existing domain, use the repository’s established deployment workflow when you are ready to publish. <a href="https://github.com/mahdimunsi/mahdimunshi-website/blob/main/wrangler.jsonc">Repository configuration</a></p>
+<p>For a GitHub Pages deployment from a branch, open <strong>Settings → Pages</strong>, choose <strong>Deploy from a branch</strong>, select the branch containing the website and choose <strong>/(root)</strong>. Save, wait for the Pages deployment, then append <code>projects/illusion-of-choice/</code> to the published repository-site URL. The project keeps working when the repository name appears in the base path. Readers and research downloads include their own assets. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">GitHub Pages publishing instructions</a></p>
+<h2 id="a-five-minute-presentation-route">A five-minute presentation route</h2>
+<ul>
+<li>Open <strong>Essay → Make your first choice</strong>. Compare two origins. Pause before revealing whether the next contract changes. Switch the counterfactual and inspect the outcome graph.</li>
+<li>With the audience’s permission, enable spoilers. Play <strong>Taking a side</strong> in Fallout. Ask separately about a destination and access to a faction. The story record names the continuation assumed for later events.</li>
+<li>Open <strong>Analysis</strong>. Compare documented differences with unobserved weight. Switch from <strong>Equal weights</strong> to <strong>Ending emphasis</strong>; inspect a dimension–time cell and its evidence coverage.</li>
+<li>Open <strong>Atlas</strong>. Take a branch, inspect which endpoints remain reachable, then undo and explore the alternative. Use <strong>Decision explorer</strong> for observation-level sources. The <strong>Research</strong> section contains the method, full findings and downloads.</li>
+</ul>
+<h2 id="package-guide">Package guide</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>index.html</code>, <code>style.css</code>, <code>js/</code></td>
+<td>Static essay, case player, comparative lab, directed atlas, two local data-loading modes</td>
+</tr>
+<tr class="even">
+<td><code>data/</code></td>
+<td>Coded decisions, observations, alternatives, quest inventories, source registers, state graphs and academic bibliography</td>
+</tr>
+<tr class="odd">
+<td><code>assets/</code></td>
+<td>Original editorial illustrations, vector site mark, two locally bundled typefaces, licenses and media manifest</td>
+</tr>
+<tr class="even">
+<td><code>analysis/</code></td>
+<td>Standard-library scoring, input validation, uncertainty, graph reachability, figure/report generation and notebook execution</td>
+</tr>
+<tr class="odd">
+<td><code>notebooks/</code></td>
+<td>Two executable notebooks with saved tables and figures</td>
+</tr>
+<tr class="even">
+<td><code>outputs/</code></td>
+<td>Per-cell/decision tables, aggregates, sensitivity results, route analysis and printable vector charts</td>
+</tr>
+<tr class="odd">
+<td><code>research/</code>, <code>read/</code></td>
+<td>Editable Markdown research documents and offline HTML editions with native MathML</td>
+</tr>
+<tr class="even">
+<td><code>tests/</code></td>
+<td>Numerical regression, data integrity, frontend parity and browser interaction checks</td>
+</tr>
+<tr class="odd">
+<td><code>tools/</code></td>
+<td>Local packaging and reader generation</td>
+</tr>
+<tr class="even">
+<td><code>downloads/research-kit.zip</code></td>
+<td>Portable subset for readers who want the data and analytical work without the website</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reproduce-the-analysis">Reproduce the analysis</h2>
+<p>From the extracted <code>projects/illusion-of-choice/</code> directory, use Python 3.10 or later. Numeric calculations, tables and the findings report require only the standard library. Regenerating the SVG figures also requires Matplotlib. The parity check uses Node.js when available.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> analysis/run.py</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> analysis/report.py</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-p</span> <span class="st">&quot;test_*.py&quot;</span> <span class="at">-v</span></span></code></pre></div>
+<p>Install the notebook extras into your chosen Python environment, then rerun the notebooks.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install <span class="at">-r</span> analysis/requirements-notebooks.txt</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> analysis/figures.py</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> analysis/execute_notebooks.py</span></code></pre></div>
+<p>The same runner accepts <code>--in-process</code> for environments where local kernel sockets are unavailable. To rerun browser interactions, install Python Playwright, install its browsers, and run <code>python tests/browser_smoke.py</code>. Its command-line help lists engine selection, file-mode and optional accessibility checks.</p>
+<h2 id="update-the-site-after-editing-data">Update the site after editing data</h2>
+<p>HTTP mode reads the canonical JSON and source modules. Re-run the analytical commands after editing data. To update the offline script, research readers, and research ZIP, install Pandoc 3.x and esbuild 0.25.12 on your path, then run <code>python tools/build_release.py</code>. An explicit esbuild executable can be passed with <code>--esbuild</code>. The shipped derivative files are ready to use.</p>
+<h2 id="scope-of-this-edition">Scope of this edition</h2>
+<p>The pilot codes 37 decisions, 81 alternatives, 127 observation cells and 114 quest or subquest inventory entries. Its 91 game-source records document its evidence. Each of the 22 academic review references links to a DOI, publisher or archive. Research on the metric also draws on two methodological references in the mathematical documentation and a forecast-scoring reference in the proposed player study.</p>
+<p>All gameplay descriptions are paraphrased. The two landscapes are original illustrations. The atlas models selected, conditional routes. The project includes no player-response dataset or direct game-build replication. See the <a href="limitations.html">limitations</a>, <a href="quality.html">release tests</a>, <a href="project-log.html">project log</a>, and <a href="../assets/manifest.json">media manifest</a>.</p>
+<p>Predictions, path history and custom weights live in memory and disappear on reload. The spoiler preference is remembered within the tab when the browser supports session storage.</p>
+
+<p class="small"><a href="data:text/markdown;charset=utf-8;base64,IyBUaGUgSWxsdXNpb24gb2YgQ2hvaWNlCgpBbiBpbnRlcmFjdGl2ZSBnYW1lLXN0dWRpZXMgZXNzYXkgYnkgTWFoZGkgTXVuc2hpIGNvbXBhcmluZyBzZWxlY3RlZCBkZWNpc2lvbnMgaW4gKkN5YmVycHVuayAyMDc3KiBhbmQgKkZhbGxvdXQgNCouIFRoZSBvcGVuaW5nIGlzIGRlc2lnbmVkIGZvciBwZW9wbGUgd2hvIGhhdmUgbmV2ZXIgcGxheWVkIGVpdGhlciBnYW1lLgoKIyMgT3BlbiBpdAoKRXh0cmFjdCB0aGUgZW50aXJlIFpJUC4gT3BlbiAqKnByb2plY3RzL2lsbHVzaW9uLW9mLWNob2ljZS9pbmRleC5odG1sKiogaW4gYSBtb2Rlcm4gYnJvd3Nlci4gVGhlIGV4dHJhY3RlZCBzaXRlIGluY2x1ZGVzIGFuIG9mZmxpbmUgZWRpdGlvbiwgYm90aCBpbGx1c3RyYXRpb25zLCBib3RoIGZvbnRzLCBhbmQgaXRzIG93biBkYXRhLiBLZWVwIHRoZSBkaXJlY3RvcnkgdG9nZXRoZXIuIEV4dGVybmFsIHNvdXJjZSBsaW5rcyByZXF1aXJlIGFuIGludGVybmV0IGNvbm5lY3Rpb24uCgpGb3IgbG9jYWwgSFRUUCBwcmV2aWV3LCBvcGVuIGEgdGVybWluYWwgaW4gdGhlIGV4dHJhY3RlZCBkaXJlY3RvcnkgKipjb250YWluaW5nKiogYHByb2plY3RzL2AgYW5kIHJ1biB0aGUgZm9sbG93aW5nIGNvbW1hbmQuIE9uIFdpbmRvd3MsIGBweSAtbSBodHRwLnNlcnZlciA4MDAwYCBpcyBhbiBhbHRlcm5hdGl2ZS4KCmBgYHNoCnB5dGhvbiAtbSBodHRwLnNlcnZlciA4MDAwCmBgYAoKT3BlbiBbdGhlIGxvY2FsIHByb2plY3RdKGh0dHA6Ly9sb2NhbGhvc3Q6ODAwMC9wcm9qZWN0cy9pbGx1c2lvbi1vZi1jaG9pY2UvKS4gU3RvcCB0aGUgc2VydmVyIHdpdGggQ3RybCtDLgoKIyMgSW5zdGFsbCBpbiB0aGUgZXhpc3RpbmcgcmVwb3NpdG9yeQoKMS4gRXh0cmFjdCB0aGUgYXJjaGl2ZSBvdXRzaWRlIHRoZSB3ZWJzaXRlIHJlcG9zaXRvcnkuIFRoZSBhcmNoaXZlIGJlZ2lucyB3aXRoIGBwcm9qZWN0cy9pbGx1c2lvbi1vZi1jaG9pY2UvYC4KMi4gSW4geW91ciBvd24gY2hlY2tvdXQgb2YgYG1haGRpbXVuc2kvbWFoZGltdW5zaGktd2Vic2l0ZWAsIHJlcGxhY2UgdGhlIGV4aXN0aW5nIGBwcm9qZWN0cy9pbGx1c2lvbi1vZi1jaG9pY2UvYCBkaXJlY3Rvcnkgd2l0aCB0aGUgZXh0cmFjdGVkIGRpcmVjdG9yeSBvZiB0aGF0IG5hbWUuIENoZWNrIHRoYXQgYGluZGV4Lmh0bWxgIHNpdHMgZGlyZWN0bHkgaW5zaWRlIGl0LiBJZiB1c2luZyBHaXRIdWLigJlzIHVwbG9hZCBVSSwgdXBsb2FkIHRoZSBjb250ZW50cyBvZiB0aGF0IGRpcmVjdG9yeSBpbnRvIHRoZSBleGlzdGluZyBwcm9qZWN0IGRpcmVjdG9yeS4gVGhlIG9sZCBwcm90b3R5cGUncyBzZXBhcmF0ZSBgc2NyaXB0LmpzYCBpcyBubyBsb25nZXIgcmVmZXJlbmNlZC4KMy4gUHJldmlldyB0aGUgbmVzdGVkIHBhdGggYW5kIHJldmlldyB5b3VyIGNoYW5nZXMuIFdoZW4gcmVhZHksIGNvbW1pdCB0aHJvdWdoIHlvdXIgbm9ybWFsIHdvcmtmbG93IHRvIHRoZSBicmFuY2ggdGhhdCBjdXJyZW50bHkgcHVibGlzaGVzIHRoZSBzaXRlLiBUaGUgZXhpc3RpbmcgaG9tZXBhZ2UsIGRvbWFpbiBhbmQgUGFnZXMgc2V0dGluZ3MgY2FuIHN0YXkgYXMgY29uZmlndXJlZC4KNC4gQWZ0ZXIgeW91ciBjaG9zZW4gaG9zdCBjb21wbGV0ZXMgZGVwbG95bWVudCwgdmlzaXQgW3RoZSBwcm9qZWN0IFVSTF0oaHR0cHM6Ly9tYWhkaW11bnNoaS5jb20vcHJvamVjdHMvaWxsdXNpb24tb2YtY2hvaWNlLykuIFRlc3QgYSBjYXNlLCBhIHdlaWdodCBzbGlkZXIsIGFuIGF0bGFzIHN0ZXAgYW5kIGEgcmVzZWFyY2ggZG93bmxvYWQuIEFsbCBzaXRlIGFuZCBkYXRhIFVSTHMgYXJlIHJlbGF0aXZlIHRvIHRoZSBwcm9qZWN0IGZvbGRlci4gRGVwbG95bWVudCBuZWVkcyBubyBidWlsZCwgc2VjcmV0LCBBUEkga2V5IG9yIGJhY2tlbmQuCgojIyMgSG9zdGluZyB0aGlzIGRpcmVjdG9yeQoKVGhlIHJlcG9zaXRvcnkgaW5jbHVkZXMgYSBDbG91ZGZsYXJlIFdyYW5nbGVyIGNvbmZpZ3VyYXRpb24gd2l0aCBpdHMgc3RhdGljIGFzc2V0cyBkaXJlY3Rvcnkgc2V0IHRvIGAuL2AuIFBsYWNpbmcgdGhlIHByb2plY3QgYXQgdGhlIHBhdGggYWJvdmUgZml0cyB0aGF0IGNvbmZpZ3VyYXRpb24uIEZvciB0aGUgZXhpc3RpbmcgZG9tYWluLCB1c2UgdGhlIHJlcG9zaXRvcnnigJlzIGVzdGFibGlzaGVkIGRlcGxveW1lbnQgd29ya2Zsb3cgd2hlbiB5b3UgYXJlIHJlYWR5IHRvIHB1Ymxpc2guIFtSZXBvc2l0b3J5IGNvbmZpZ3VyYXRpb25dKGh0dHBzOi8vZ2l0aHViLmNvbS9tYWhkaW11bnNpL21haGRpbXVuc2hpLXdlYnNpdGUvYmxvYi9tYWluL3dyYW5nbGVyLmpzb25jKQoKRm9yIGEgR2l0SHViIFBhZ2VzIGRlcGxveW1lbnQgZnJvbSBhIGJyYW5jaCwgb3BlbiAqKlNldHRpbmdzIOKGkiBQYWdlcyoqLCBjaG9vc2UgKipEZXBsb3kgZnJvbSBhIGJyYW5jaCoqLCBzZWxlY3QgdGhlIGJyYW5jaCBjb250YWluaW5nIHRoZSB3ZWJzaXRlIGFuZCBjaG9vc2UgKiovKHJvb3QpKiouIFNhdmUsIHdhaXQgZm9yIHRoZSBQYWdlcyBkZXBsb3ltZW50LCB0aGVuIGFwcGVuZCBgcHJvamVjdHMvaWxsdXNpb24tb2YtY2hvaWNlL2AgdG8gdGhlIHB1Ymxpc2hlZCByZXBvc2l0b3J5LXNpdGUgVVJMLiBUaGUgcHJvamVjdCBrZWVwcyB3b3JraW5nIHdoZW4gdGhlIHJlcG9zaXRvcnkgbmFtZSBhcHBlYXJzIGluIHRoZSBiYXNlIHBhdGguIFJlYWRlcnMgYW5kIHJlc2VhcmNoIGRvd25sb2FkcyBpbmNsdWRlIHRoZWlyIG93biBhc3NldHMuIFtHaXRIdWIgUGFnZXMgcHVibGlzaGluZyBpbnN0cnVjdGlvbnNdKGh0dHBzOi8vZG9jcy5naXRodWIuY29tL2VuL3BhZ2VzL2dldHRpbmctc3RhcnRlZC13aXRoLWdpdGh1Yi1wYWdlcy9jb25maWd1cmluZy1hLXB1Ymxpc2hpbmctc291cmNlLWZvci15b3VyLWdpdGh1Yi1wYWdlcy1zaXRlKQoKIyMgQSBmaXZlLW1pbnV0ZSBwcmVzZW50YXRpb24gcm91dGUKCi0gT3BlbiAqKkVzc2F5IOKGkiBNYWtlIHlvdXIgZmlyc3QgY2hvaWNlKiouIENvbXBhcmUgdHdvIG9yaWdpbnMuIFBhdXNlIGJlZm9yZSByZXZlYWxpbmcgd2hldGhlciB0aGUgbmV4dCBjb250cmFjdCBjaGFuZ2VzLiBTd2l0Y2ggdGhlIGNvdW50ZXJmYWN0dWFsIGFuZCBpbnNwZWN0IHRoZSBvdXRjb21lIGdyYXBoLgotIFdpdGggdGhlIGF1ZGllbmNl4oCZcyBwZXJtaXNzaW9uLCBlbmFibGUgc3BvaWxlcnMuIFBsYXkgKipUYWtpbmcgYSBzaWRlKiogaW4gRmFsbG91dC4gQXNrIHNlcGFyYXRlbHkgYWJvdXQgYSBkZXN0aW5hdGlvbiBhbmQgYWNjZXNzIHRvIGEgZmFjdGlvbi4gVGhlIHN0b3J5IHJlY29yZCBuYW1lcyB0aGUgY29udGludWF0aW9uIGFzc3VtZWQgZm9yIGxhdGVyIGV2ZW50cy4KLSBPcGVuICoqQW5hbHlzaXMqKi4gQ29tcGFyZSBkb2N1bWVudGVkIGRpZmZlcmVuY2VzIHdpdGggdW5vYnNlcnZlZCB3ZWlnaHQuIFN3aXRjaCBmcm9tICoqRXF1YWwgd2VpZ2h0cyoqIHRvICoqRW5kaW5nIGVtcGhhc2lzKio7IGluc3BlY3QgYSBkaW1lbnNpb27igJN0aW1lIGNlbGwgYW5kIGl0cyBldmlkZW5jZSBjb3ZlcmFnZS4KLSBPcGVuICoqQXRsYXMqKi4gVGFrZSBhIGJyYW5jaCwgaW5zcGVjdCB3aGljaCBlbmRwb2ludHMgcmVtYWluIHJlYWNoYWJsZSwgdGhlbiB1bmRvIGFuZCBleHBsb3JlIHRoZSBhbHRlcm5hdGl2ZS4gVXNlICoqRGVjaXNpb24gZXhwbG9yZXIqKiBmb3Igb2JzZXJ2YXRpb24tbGV2ZWwgc291cmNlcy4gVGhlICoqUmVzZWFyY2gqKiBzZWN0aW9uIGNvbnRhaW5zIHRoZSBtZXRob2QsIGZ1bGwgZmluZGluZ3MgYW5kIGRvd25sb2Fkcy4KCiMjIFBhY2thZ2UgZ3VpZGUKCnwgUGF0aCB8IENvbnRlbnRzIHwKfCAtLS0gfCAtLS0gfAp8IGBpbmRleC5odG1sYCwgYHN0eWxlLmNzc2AsIGBqcy9gIHwgU3RhdGljIGVzc2F5LCBjYXNlIHBsYXllciwgY29tcGFyYXRpdmUgbGFiLCBkaXJlY3RlZCBhdGxhcywgdHdvIGxvY2FsIGRhdGEtbG9hZGluZyBtb2RlcyB8CnwgYGRhdGEvYCB8IENvZGVkIGRlY2lzaW9ucywgb2JzZXJ2YXRpb25zLCBhbHRlcm5hdGl2ZXMsIHF1ZXN0IGludmVudG9yaWVzLCBzb3VyY2UgcmVnaXN0ZXJzLCBzdGF0ZSBncmFwaHMgYW5kIGFjYWRlbWljIGJpYmxpb2dyYXBoeSB8CnwgYGFzc2V0cy9gIHwgT3JpZ2luYWwgZWRpdG9yaWFsIGlsbHVzdHJhdGlvbnMsIHZlY3RvciBzaXRlIG1hcmssIHR3byBsb2NhbGx5IGJ1bmRsZWQgdHlwZWZhY2VzLCBsaWNlbnNlcyBhbmQgbWVkaWEgbWFuaWZlc3QgfAp8IGBhbmFseXNpcy9gIHwgU3RhbmRhcmQtbGlicmFyeSBzY29yaW5nLCBpbnB1dCB2YWxpZGF0aW9uLCB1bmNlcnRhaW50eSwgZ3JhcGggcmVhY2hhYmlsaXR5LCBmaWd1cmUvcmVwb3J0IGdlbmVyYXRpb24gYW5kIG5vdGVib29rIGV4ZWN1dGlvbiB8CnwgYG5vdGVib29rcy9gIHwgVHdvIGV4ZWN1dGFibGUgbm90ZWJvb2tzIHdpdGggc2F2ZWQgdGFibGVzIGFuZCBmaWd1cmVzIHwKfCBgb3V0cHV0cy9gIHwgUGVyLWNlbGwvZGVjaXNpb24gdGFibGVzLCBhZ2dyZWdhdGVzLCBzZW5zaXRpdml0eSByZXN1bHRzLCByb3V0ZSBhbmFseXNpcyBhbmQgcHJpbnRhYmxlIHZlY3RvciBjaGFydHMgfAp8IGByZXNlYXJjaC9gLCBgcmVhZC9gIHwgRWRpdGFibGUgTWFya2Rvd24gcmVzZWFyY2ggZG9jdW1lbnRzIGFuZCBvZmZsaW5lIEhUTUwgZWRpdGlvbnMgd2l0aCBuYXRpdmUgTWF0aE1MIHwKfCBgdGVzdHMvYCB8IE51bWVyaWNhbCByZWdyZXNzaW9uLCBkYXRhIGludGVncml0eSwgZnJvbnRlbmQgcGFyaXR5IGFuZCBicm93c2VyIGludGVyYWN0aW9uIGNoZWNrcyB8CnwgYHRvb2xzL2AgfCBMb2NhbCBwYWNrYWdpbmcgYW5kIHJlYWRlciBnZW5lcmF0aW9uIHwKfCBgZG93bmxvYWRzL3Jlc2VhcmNoLWtpdC56aXBgIHwgUG9ydGFibGUgc3Vic2V0IGZvciByZWFkZXJzIHdobyB3YW50IHRoZSBkYXRhIGFuZCBhbmFseXRpY2FsIHdvcmsgd2l0aG91dCB0aGUgd2Vic2l0ZSB8CgojIyBSZXByb2R1Y2UgdGhlIGFuYWx5c2lzCgpGcm9tIHRoZSBleHRyYWN0ZWQgYHByb2plY3RzL2lsbHVzaW9uLW9mLWNob2ljZS9gIGRpcmVjdG9yeSwgdXNlIFB5dGhvbiAzLjEwIG9yIGxhdGVyLiBOdW1lcmljIGNhbGN1bGF0aW9ucywgdGFibGVzIGFuZCB0aGUgZmluZGluZ3MgcmVwb3J0IHJlcXVpcmUgb25seSB0aGUgc3RhbmRhcmQgbGlicmFyeS4gUmVnZW5lcmF0aW5nIHRoZSBTVkcgZmlndXJlcyBhbHNvIHJlcXVpcmVzIE1hdHBsb3RsaWIuIFRoZSBwYXJpdHkgY2hlY2sgdXNlcyBOb2RlLmpzIHdoZW4gYXZhaWxhYmxlLgoKYGBgc2gKcHl0aG9uIGFuYWx5c2lzL3J1bi5weQpweXRob24gYW5hbHlzaXMvcmVwb3J0LnB5CnB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtcCAidGVzdF8qLnB5IiAtdgpgYGAKCkluc3RhbGwgdGhlIG5vdGVib29rIGV4dHJhcyBpbnRvIHlvdXIgY2hvc2VuIFB5dGhvbiBlbnZpcm9ubWVudCwgdGhlbiByZXJ1biB0aGUgbm90ZWJvb2tzLgoKYGBgc2gKcHl0aG9uIC1tIHBpcCBpbnN0YWxsIC1yIGFuYWx5c2lzL3JlcXVpcmVtZW50cy1ub3RlYm9va3MudHh0CnB5dGhvbiBhbmFseXNpcy9maWd1cmVzLnB5CnB5dGhvbiBhbmFseXNpcy9leGVjdXRlX25vdGVib29rcy5weQpgYGAKClRoZSBzYW1lIHJ1bm5lciBhY2NlcHRzIGAtLWluLXByb2Nlc3NgIGZvciBlbnZpcm9ubWVudHMgd2hlcmUgbG9jYWwga2VybmVsIHNvY2tldHMgYXJlIHVuYXZhaWxhYmxlLiBUbyByZXJ1biBicm93c2VyIGludGVyYWN0aW9ucywgaW5zdGFsbCBQeXRob24gUGxheXdyaWdodCwgaW5zdGFsbCBpdHMgYnJvd3NlcnMsIGFuZCBydW4gYHB5dGhvbiB0ZXN0cy9icm93c2VyX3Ntb2tlLnB5YC4gSXRzIGNvbW1hbmQtbGluZSBoZWxwIGxpc3RzIGVuZ2luZSBzZWxlY3Rpb24sIGZpbGUtbW9kZSBhbmQgb3B0aW9uYWwgYWNjZXNzaWJpbGl0eSBjaGVja3MuCgojIyBVcGRhdGUgdGhlIHNpdGUgYWZ0ZXIgZWRpdGluZyBkYXRhCgpIVFRQIG1vZGUgcmVhZHMgdGhlIGNhbm9uaWNhbCBKU09OIGFuZCBzb3VyY2UgbW9kdWxlcy4gUmUtcnVuIHRoZSBhbmFseXRpY2FsIGNvbW1hbmRzIGFmdGVyIGVkaXRpbmcgZGF0YS4gVG8gdXBkYXRlIHRoZSBvZmZsaW5lIHNjcmlwdCwgcmVzZWFyY2ggcmVhZGVycywgYW5kIHJlc2VhcmNoIFpJUCwgaW5zdGFsbCBQYW5kb2MgMy54IGFuZCBlc2J1aWxkIDAuMjUuMTIgb24geW91ciBwYXRoLCB0aGVuIHJ1biBgcHl0aG9uIHRvb2xzL2J1aWxkX3JlbGVhc2UucHlgLiBBbiBleHBsaWNpdCBlc2J1aWxkIGV4ZWN1dGFibGUgY2FuIGJlIHBhc3NlZCB3aXRoIGAtLWVzYnVpbGRgLiBUaGUgc2hpcHBlZCBkZXJpdmF0aXZlIGZpbGVzIGFyZSByZWFkeSB0byB1c2UuCgojIyBTY29wZSBvZiB0aGlzIGVkaXRpb24KClRoZSBwaWxvdCBjb2RlcyAzNyBkZWNpc2lvbnMsIDgxIGFsdGVybmF0aXZlcywgMTI3IG9ic2VydmF0aW9uIGNlbGxzIGFuZCAxMTQgcXVlc3Qgb3Igc3VicXVlc3QgaW52ZW50b3J5IGVudHJpZXMuIEl0cyA5MSBnYW1lLXNvdXJjZSByZWNvcmRzIGRvY3VtZW50IGl0cyBldmlkZW5jZS4gRWFjaCBvZiB0aGUgMjIgYWNhZGVtaWMgcmV2aWV3IHJlZmVyZW5jZXMgbGlua3MgdG8gYSBET0ksIHB1Ymxpc2hlciBvciBhcmNoaXZlLiBSZXNlYXJjaCBvbiB0aGUgbWV0cmljIGFsc28gZHJhd3Mgb24gdHdvIG1ldGhvZG9sb2dpY2FsIHJlZmVyZW5jZXMgaW4gdGhlIG1hdGhlbWF0aWNhbCBkb2N1bWVudGF0aW9uIGFuZCBhIGZvcmVjYXN0LXNjb3JpbmcgcmVmZXJlbmNlIGluIHRoZSBwcm9wb3NlZCBwbGF5ZXIgc3R1ZHkuCgpBbGwgZ2FtZXBsYXkgZGVzY3JpcHRpb25zIGFyZSBwYXJhcGhyYXNlZC4gVGhlIHR3byBsYW5kc2NhcGVzIGFyZSBvcmlnaW5hbCBpbGx1c3RyYXRpb25zLiBUaGUgYXRsYXMgbW9kZWxzIHNlbGVjdGVkLCBjb25kaXRpb25hbCByb3V0ZXMuIFRoZSBwcm9qZWN0IGluY2x1ZGVzIG5vIHBsYXllci1yZXNwb25zZSBkYXRhc2V0IG9yIGRpcmVjdCBnYW1lLWJ1aWxkIHJlcGxpY2F0aW9uLiBTZWUgdGhlIFtsaW1pdGF0aW9uc10ocmVzZWFyY2gvbGltaXRhdGlvbnMubWQpLCBbcmVsZWFzZSB0ZXN0c10ocmVzZWFyY2gvcXVhbGl0eS5tZCksIFtwcm9qZWN0IGxvZ10ocmVzZWFyY2gvcHJvamVjdC1sb2cubWQpLCBhbmQgW21lZGlhIG1hbmlmZXN0XShhc3NldHMvbWFuaWZlc3QuanNvbikuCgpQcmVkaWN0aW9ucywgcGF0aCBoaXN0b3J5IGFuZCBjdXN0b20gd2VpZ2h0cyBsaXZlIGluIG1lbW9yeSBhbmQgZGlzYXBwZWFyIG9uIHJlbG9hZC4gVGhlIHNwb2lsZXIgcHJlZmVyZW5jZSBpcyByZW1lbWJlcmVkIHdpdGhpbiB0aGUgdGFiIHdoZW4gdGhlIGJyb3dzZXIgc3VwcG9ydHMgc2Vzc2lvbiBzdG9yYWdlLgo=" download="README.md">Download the Markdown source</a></p></main>
+</body></html>
