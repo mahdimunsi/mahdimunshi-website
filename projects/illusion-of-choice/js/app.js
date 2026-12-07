@@ -1,4 +1,9 @@
-import { byId, fetchJSON, flash } from './common.js';
+import {
+  byId,
+  fetchJSON,
+  flash,
+  configureSourceLinks
+} from './common.js';
 import { createStory } from './story.js';
 import { createAnalysis } from './analysis.js';
 import { createAtlas } from './atlas.js';
@@ -75,6 +80,7 @@ async function init() {
   const initialToggle = byId('spoiler-toggle');
   initialToggle.setAttribute('aria-pressed', String(app.spoilers));
   initialToggle.querySelector('span').textContent = app.spoilers ? 'Spoilers on' : 'Spoilers off';
+  configureSourceLinks(app.sources, FEATURES.research);
   const story = createStory(app),
     analysis = createAnalysis(app),
     atlas = createAtlas(app),
