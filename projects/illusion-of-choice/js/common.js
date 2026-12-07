@@ -34,11 +34,39 @@ export const opts = (entries, selected) =>
     )
     .join('');
 export const titleFor = (d, app) => (app.spoilers || SAFE.has(d.id) ? d.title : 'Decision ' + d.id);
+let sourceRegistry = new Map();
+let researchLinksEnabled = false;
+
+export function configureSourceLinks(sources, enabled = false) {
+  sourceRegistry = new Map(
+    sources.map((source) => [source.id, source])
+  );
+
+  researchLinksEnabled = enabled;
+}
+
 export const sourceLinks = (ids) =>
   [...new Set(ids)]
-    .map(
-      (id) => '<a class="source-id" href="#source/' + encodeURIComponent(id) + '">' + escape(id) + '</a>'
-    )
+    .map((id) => {
+      const source = sourceRegistry.get(id);
+
+      if (researchLinksEnabled) {
+        return '<a class="source-id" href="#source/' +
+          encodeURIComponent(id) + '">' +
+          escape(id) + '</a>';
+      }
+
+      if (!source || !source.url) {
+        return '<span class="source-id">' +
+          escape(id) + '</span>';
+      }
+
+      return '<a class="source-id" href="' +
+        escape(source.url) +
+        '" title="' + escape(source.title) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        escape(id) + ' ↗</a>';
+    })
     .join(' ');
 export const action = (label, cls = 'secondary', attrs = '') =>
   '<button class="btn ' + cls + '" ' + attrs + '>' + escape(label) + '</button>';
