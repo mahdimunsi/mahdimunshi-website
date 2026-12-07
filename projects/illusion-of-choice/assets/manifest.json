@@ -4,11 +4,11 @@
   "images": [
     {
       "id": "illustration-night-city",
-      "path": "night-city.webp",
+      "path": "night-city.png",
       "title": "Rails at dusk",
       "alt": "Elevated tracks curve through a rain-dark coastal city toward a distant train and a coral-lit skyline.",
       "scene": "A fictional megacity used to introduce the Cyberpunk 2077 case.",
-      "type": "image/webp",
+      "type": "image/png",
       "width": 1440,
       "height": 810,
       "purpose": "Editorial atmosphere. The scene depicts an imagined setting and supplies no evidence about the games.",
@@ -21,11 +21,11 @@
     },
     {
       "id": "illustration-commonwealth",
-      "path": "commonwealth.webp",
+      "path": "commonwealth.png",
       "title": "Roads through the Commonwealth",
       "alt": "Cracked roads fork beside an abandoned diner and a rusting water tower, with a distant New England skyline.",
       "scene": "An imagined New England suburb used to introduce the Fallout 4 case.",
-      "type": "image/webp",
+      "type": "image/png",
       "width": 1440,
       "height": 810,
       "purpose": "Editorial atmosphere. The scene depicts an imagined setting and supplies no evidence about the games.",
